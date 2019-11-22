@@ -1,7 +1,3 @@
-![Mphasis Logo](https://github.com/PaulDuvall/aws-encryption-workshop/wiki/img/0/mphasis-logo.png)
-
-Welcome to the Continuous Security on AWS Workshop. 
-
 * [**Introduction**](0.0)
 * [**The Current State of Security**](0.1)
 * [**Setup Development Environment**](0.2)

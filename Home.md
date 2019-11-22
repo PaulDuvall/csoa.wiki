@@ -1,6 +1,6 @@
 ![Mphasis Logo](https://github.com/PaulDuvall/aws-encryption-workshop/wiki/img/0/mphasis-logo.png)
 
-Welcome to the Continuous Sedcurity on AWS Workshop. 
+Welcome to the Continuous Security on AWS Workshop. 
 
 <!-- TOC -->
 - [**Introduction**](0.0) - **4 mins**

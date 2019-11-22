@@ -48,6 +48,26 @@ Welcome to the Continuous Sedcurity on AWS Workshop.
     - [8.1 Amazon GuardDuty](8.1) - 15 mins 
     - [8.2 Automating IP Addresses Blocking with AWS CloudFormation and Amazon GuardDuty](8.2) - 15 mins 
     - [Lesson 8 Quiz](8.q) - 3 mins
-- [**Course Summary**](9.0) - **3 mins**
+- [**Lesson 9: Web Application Firewall and DDOS Protection**](9.0) - **35 mins**
+    - [Learning objectives](9.0a) - 1 min
+    - [9.1 AWS WAF and AWS Shield](9.1) - 15 mins 
+    - [9.2 Automating AWS WAF and Shield provisioning](9.2) - 15 mins 
+    - [Lesson 9 Quiz](9.q) - 3 mins
+- [**Lesson 10: Identity and Access Management**](10.0) - **35 mins**
+    - [Learning objectives](10.0a) - 1 min
+    - [10.1 AWS IAM](10.1) - 15 mins 
+    - [10.2 Creating an IAM Policy and Role using AWS CloudFormation](10.2) - 15 mins 
+    - [Lesson 9 Quiz](10.q) - 3 mins
+- [**Lesson 11: AWS Key Management**](11.0) - **35 mins**
+    - [Learning objectives](11.0a) - 1 min
+    - [11.1 AWS KMS](11.1) - 15 mins 
+    - [11.2 Automating AWS KMS provisioning using AWS CloudFormation](11.2) - 15 mins 
+    - [Lesson 11 Quiz](11.q) - 3 mins
+- [**Lesson 12: Putting it All Together: Continuous Security**](12.0) - **35 mins**
+    - [Learning objectives](12.0a) - 1 min
+    - [12.1 Continuous Delivery for Security using AWS Console](12.1) - 15 mins 
+    - [12.2 Continuous Delivery for Security using AWS CloudFormation and AWS CodePipeline](12.2) - 15 mins 
+    - [Lesson 12 Quiz](12.q) - 3 mins
+- [**Course Summary**](13.0) - **3 mins**
 
 <!-- /TOC -->

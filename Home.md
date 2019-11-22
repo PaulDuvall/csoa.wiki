@@ -48,7 +48,6 @@ Welcome to the Continuous Sedcurity on AWS Workshop.
     - [8.1 Amazon GuardDuty](8.1) - 15 mins 
     - [8.2 Automating IP Addresses Blocking with AWS CloudFormation and Amazon GuardDuty](8.2) - 15 mins 
     - [Lesson 8 Quiz](8.q) - 3 mins
-<<<<<<< HEAD
 - [**Lesson 9: Web Application Firewall and DDOS Protection**](9.0) - **35 mins**
     - [Learning objectives](9.0a) - 1 min
     - [9.1 AWS WAF and AWS Shield](9.1) - 15 mins 
@@ -72,6 +71,5 @@ Welcome to the Continuous Sedcurity on AWS Workshop.
 - [**Course Summary**](13.0) - **3 mins**
 =======
 - [**Course Summary**](9.0) - **3 mins**
->>>>>>> 4176b3d6d1282f0aeb8d9ead342fc9b2def98034
 
 <!-- /TOC -->

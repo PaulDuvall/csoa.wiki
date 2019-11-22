@@ -69,7 +69,4 @@ Welcome to the Continuous Sedcurity on AWS Workshop.
     - [12.2 Continuous Delivery for Security using AWS CloudFormation and AWS CodePipeline](12.2) - 15 mins 
     - [Lesson 12 Quiz](12.q) - 3 mins
 - [**Course Summary**](13.0) - **3 mins**
-=======
-- [**Course Summary**](9.0) - **3 mins**
-
 <!-- /TOC -->

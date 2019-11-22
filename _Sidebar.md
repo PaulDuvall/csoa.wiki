@@ -63,5 +63,4 @@
   * [12.1 Continuous Delivery for Security using AWS Console](12.1) 
   * [12.2 Continuous Delivery for Security using AWS CloudFormation and AWS CodePipeline](12.2) 
   * [Lesson 12 Quiz](12.q)
-* [**Course Summary**](13.0) **3 mins**
-<!-* /TOC -->
+* [**Course Summary**](13.0)

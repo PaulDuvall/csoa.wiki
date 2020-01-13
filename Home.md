@@ -17,8 +17,8 @@ Welcome to the Continuous Security on AWS Workshop.
     - [2.1 AWS IAM](2.1) - 15 mins 
     - [2.2 Creating an IAM Policy and Role using AWS CloudFormation](2.2) - 15 mins 
     - [Lesson 2 Quiz](2.q) - 3 mins
-- Q&A - **5 mins**
-- Break - **10 mins**
+Q&A - **5 mins**
+Break - **10 mins**
 - [**Lesson 3: AWS Key Management**](3.0) - **35 mins**
     - [Learning objectives](3.0a) - 1 min
     - [3.1 AWS KMS](3.1) - 15 mins 

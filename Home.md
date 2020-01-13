@@ -15,7 +15,8 @@ Welcome to the Continuous Security on AWS Workshop.
 - [**Lesson 2: Identity and Access Management**](2.0) - **35 mins**
     - [Learning objectives](2.0a) - 1 min
     - [2.1 AWS IAM](2.1) - 15 mins 
-    - [2.2 Creating an IAM Policy and Role using AWS CloudFormation](2.2) - 15 mins 
+    - [2.2 Creating an IAM Policy and Role using AWS CloudFormation](2.2) - 10 mins 
+    - [2.3 Automating IAM Access Key Analyzer](2.3) - 10 mins
     - [Lesson 2 Quiz](2.q) - 3 mins
 - **Q&A** - **5 mins**
 - **Break** - **10 mins**
@@ -38,7 +39,7 @@ Welcome to the Continuous Security on AWS Workshop.
 - **Break** - **10 mins**
 - [**Lesson 6: Security Assessments**](6.0) - **35 mins**
     - [Learning objectives](6.0a) - 1 min
-    - [6.1 AWS Inspector in Console](6.1) - 15 mins
+    - [6.1 Amazon Inspector in Console](6.1) - 15 mins
     - [6.2 Automating Security Assessments with Amazon Inspector and AWS CloudFormation](6.2) - 15 mins
     - [Lesson 6 Quiz](6.q) - 3 mins
 - [**Lesson 7: Logging and Monitoring**](7.0) - **30 mins**
@@ -62,7 +63,8 @@ Welcome to the Continuous Security on AWS Workshop.
 - [**Lesson 10: Intelligent Threat Detection**](10.0) - **35 mins**
     - [Learning objectives](10.0a) - 1 min
     - [10.1 Amazon GuardDuty](10.1) - 15 mins 
-    - [10.2 Automating IP Address Blocking with AWS CloudFormation and Amazon GuardDuty](10.2) - 15 mins 
+    - [10.2 Automating IP Address Blocking with AWS CloudFormation and Amazon GuardDuty](10.2) - 10 mins 
+    - [10.3 Automating Amazon Detective](10.3) - 10 mins 
     - [Lesson 10 Quiz](10.q) - 3 mins
 - **Q&A** - **5 mins**
 - **Break** - **10 mins**

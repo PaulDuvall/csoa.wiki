@@ -19,7 +19,7 @@
   * [Lesson 3 Quiz](3.q)
 * [**Lesson 4: Security Assessments**](4.0)
   * [Learning objectives](4.0a)
-  * [4.1 AWS Inspector in Console](4.1)
+  * [4.1 Amazon Inspector in Console](4.1)
   * [4.2 Automating Security Assessments with Amazon Inspector and AWS CloudFormation](4.2)
   * [Lesson 4 Quiz](4.q)
 * [**Lesson 5: Logging and Monitoring**](5.0)

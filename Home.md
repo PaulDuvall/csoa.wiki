@@ -12,56 +12,58 @@ Welcome to the Continuous Security on AWS Workshop.
     - [1.2 AWS CodePipeline](1.2) - 10 mins
     - [1.3 Launch a deployment pipeline stack](1.3) - 10 mins
 - [Lesson 1 Quiz](1.q) - 3 mins
-- [**Lesson 2: Optimizing Security**](2.0) - **30 mins**
+- [**Lesson 2: Identity and Access Management**](2.0) - **35 mins**
     - [Learning objectives](2.0a) - 1 min
-    - [2.1 AWS Trusted Advisor](2.1) - 10 mins
-    - [2.2 AWS Secrets Manager](2.2) - 15 mins
+    - [2.1 AWS IAM](2.1) - 15 mins 
+    - [2.2 Creating an IAM Policy and Role using AWS CloudFormation](2.2) - 15 mins 
     - [Lesson 2 Quiz](2.q) - 3 mins
-- [**Lesson 3: Detecting unsecure AWS resources**](3.0) - **30 mins**
+- Q&A - **5 mins**
+- Break - **10 mins**
+- [**Lesson 3: AWS Key Management**](3.0) - **35 mins**
     - [Learning objectives](3.0a) - 1 min
-    - [3.1 AWS Config & Config Rules](3.1) - 10 mins
-    - [3.2 Amazon CloudWatch Event Rules](3.2) - 15 mins
+    - [3.1 AWS KMS](3.1) - 15 mins 
+    - [3.2 Automating AWS KMS provisioning using AWS CloudFormation](3.2) - 15 mins 
     - [Lesson 3 Quiz](3.q) - 3 mins
-- [**Lesson 4: Security Assessments**](4.0) - **35 mins**
+- [**Lesson 4: Optimizing Security**](4.0) - **30 mins**
     - [Learning objectives](4.0a) - 1 min
-    - [4.1 AWS Inspector in Console](4.1) - 15 mins
-    - [4.2 Automating Security Assessments with Amazon Inspector and AWS CloudFormation](4.2) - 15 mins
+    - [4.1 AWS Trusted Advisor](4.1) - 10 mins
+    - [4.2 AWS Secrets Manager](4.2) - 15 mins
     - [Lesson 4 Quiz](4.q) - 3 mins
-- [**Lesson 5: Logging and Monitoring**](5.0) - **30 mins**
+- [**Lesson 5: Detecting insecure AWS resources**](5.0) - **30 mins**
     - [Learning objectives](5.0a) - 1 min
-    - [5.1 CloudWatch Monitoring](5.1) - 11 mins
-    - [5.2 CloudWatch Logging](5.2) - 15 mins
-    - [5.3 CloudWatch Event Rules](5.3) - 15 mins
+    - [5.1 AWS Config & Config Rules](5.1) - 10 mins
+    - [5.2 Amazon CloudWatch Event Rules](5.2) - 15 mins
     - [Lesson 5 Quiz](5.q) - 3 mins
-- [**Lesson 6: Logging AWS API Activity**](6.0) - **35 mins**
+- [**Lesson 6: Security Assessments**](6.0) - **35 mins**
     - [Learning objectives](6.0a) - 1 min
-    - [6.1 Create an AWS CloudTrail log in Console](6.1) - 6 mins
-    - [6.2 Provision a CloudTrail log in CloudFormation and view the JSON payload](6.2) - 15 mins 
+    - [6.1 AWS Inspector in Console](6.1) - 15 mins
+    - [6.2 Automating Security Assessments with Amazon Inspector and AWS CloudFormation](6.2) - 15 mins
     - [Lesson 6 Quiz](6.q) - 3 mins
-- [**Lesson 7: Protecting Sensitive Data**](7.0) - **25 mins**
+- [**Lesson 7: Logging and Monitoring**](7.0) - **30 mins**
     - [Learning objectives](7.0a) - 1 min
-    - [7.1 Amazon Macie](7.1) - 6 mins
-    - [7.2 Automating AWS Access Keys Discovery with AWS CloudFormation and Macie](7.2) - 15 mins 
-    - [Lesson 7 Quiz](7.q) - 3 mins 
-- [**Lesson 8: Intelligent Threat Detection**](8.0) - **35 mins**
+    - [7.1 CloudWatch Monitoring](7.1) - 11 mins
+    - [7.2 CloudWatch Logging](7.2) - 15 mins
+    - [7.3 CloudWatch Event Rules](7.3) - 15 mins
+    - [Lesson 7 Quiz](7.q) - 3 mins
+- [**Lesson 8: Logging AWS API Activity**](8.0) - **35 mins**
     - [Learning objectives](8.0a) - 1 min
-    - [8.1 Amazon GuardDuty](8.1) - 15 mins 
-    - [8.2 Automating IP Addresses Blocking with AWS CloudFormation and Amazon GuardDuty](8.2) - 15 mins 
+    - [8.1 Create an AWS CloudTrail log in Console](8.1) - 6 mins
+    - [8.2 Provision a CloudTrail log in CloudFormation and view the JSON payload](8.2) - 15 mins 
     - [Lesson 8 Quiz](8.q) - 3 mins
-- [**Lesson 9: Web Application Firewall and DDOS Protection**](9.0) - **35 mins**
+- [**Lesson 9: Protecting Sensitive Data**](9.0) - **25 mins**
     - [Learning objectives](9.0a) - 1 min
-    - [9.1 AWS WAF and AWS Shield](9.1) - 15 mins 
-    - [9.2 Automating AWS WAF and Shield provisioning](9.2) - 15 mins 
-    - [Lesson 9 Quiz](9.q) - 3 mins
-- [**Lesson 10: Identity and Access Management**](10.0) - **35 mins**
+    - [9.1 Amazon Macie](9.1) - 6 mins
+    - [9.2 Automating AWS Access Keys Discovery with AWS CloudFormation and Macie](9.2) - 15 mins 
+    - [Lesson 9 Quiz](9.q) - 3 mins 
+- [**Lesson 10: Intelligent Threat Detection**](10.0) - **35 mins**
     - [Learning objectives](10.0a) - 1 min
-    - [10.1 AWS IAM](10.1) - 15 mins 
-    - [10.2 Creating an IAM Policy and Role using AWS CloudFormation](10.2) - 15 mins 
-    - [Lesson 9 Quiz](10.q) - 3 mins
-- [**Lesson 11: AWS Key Management**](11.0) - **35 mins**
+    - [10.1 Amazon GuardDuty](10.1) - 15 mins 
+    - [10.2 Automating IP Address Blocking with AWS CloudFormation and Amazon GuardDuty](10.2) - 15 mins 
+    - [Lesson 10 Quiz](10.q) - 3 mins
+- [**Lesson 11: Web Application Firewall and DDOS Protection**](11.0) - **35 mins**
     - [Learning objectives](11.0a) - 1 min
-    - [11.1 AWS KMS](11.1) - 15 mins 
-    - [11.2 Automating AWS KMS provisioning using AWS CloudFormation](11.2) - 15 mins 
+    - [11.1 AWS WAF and AWS Shield](11.1) - 15 mins 
+    - [11.2 Automating AWS WAF and Shield provisioning](11.2) - 15 mins 
     - [Lesson 11 Quiz](11.q) - 3 mins
 - [**Lesson 12: Putting it All Together: Continuous Security**](12.0) - **35 mins**
     - [Learning objectives](12.0a) - 1 min

@@ -17,8 +17,8 @@ Welcome to the Continuous Security on AWS Workshop.
     - [2.1 AWS IAM](2.1) - 15 mins 
     - [2.2 Creating an IAM Policy and Role using AWS CloudFormation](2.2) - 15 mins 
     - [Lesson 2 Quiz](2.q) - 3 mins
-- Q&A - **5 mins**
-- Break - **10 mins**
+- **Q&A** - **5 mins**
+- **Break** - **10 mins**
 - [**Lesson 3: AWS Key Management**](3.0) - **35 mins**
     - [Learning objectives](3.0a) - 1 min
     - [3.1 AWS KMS](3.1) - 15 mins 
@@ -34,6 +34,8 @@ Welcome to the Continuous Security on AWS Workshop.
     - [5.1 AWS Config & Config Rules](5.1) - 10 mins
     - [5.2 Amazon CloudWatch Event Rules](5.2) - 15 mins
     - [Lesson 5 Quiz](5.q) - 3 mins
+- **Q&A** - **5 mins**
+- **Break** - **10 mins**
 - [**Lesson 6: Security Assessments**](6.0) - **35 mins**
     - [Learning objectives](6.0a) - 1 min
     - [6.1 AWS Inspector in Console](6.1) - 15 mins
@@ -50,6 +52,8 @@ Welcome to the Continuous Security on AWS Workshop.
     - [8.1 Create an AWS CloudTrail log in Console](8.1) - 6 mins
     - [8.2 Provision a CloudTrail log in CloudFormation and view the JSON payload](8.2) - 15 mins 
     - [Lesson 8 Quiz](8.q) - 3 mins
+- **Q&A** - **5 mins**
+- **Break** - **10 mins**
 - [**Lesson 9: Protecting Sensitive Data**](9.0) - **25 mins**
     - [Learning objectives](9.0a) - 1 min
     - [9.1 Amazon Macie](9.1) - 6 mins
@@ -60,6 +64,8 @@ Welcome to the Continuous Security on AWS Workshop.
     - [10.1 Amazon GuardDuty](10.1) - 15 mins 
     - [10.2 Automating IP Address Blocking with AWS CloudFormation and Amazon GuardDuty](10.2) - 15 mins 
     - [Lesson 10 Quiz](10.q) - 3 mins
+- **Q&A** - **5 mins**
+- **Break** - **10 mins**
 - [**Lesson 11: Web Application Firewall and DDOS Protection**](11.0) - **35 mins**
     - [Learning objectives](11.0a) - 1 min
     - [11.1 AWS WAF and AWS Shield](11.1) - 15 mins 

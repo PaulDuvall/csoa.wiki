@@ -3,80 +3,53 @@
 Welcome to the Continuous Security on AWS Workshop. 
 
 <!-- TOC -->
-- [**Introduction**](0.0) - **4 mins**
-- [**The Current State of Security**](0.1) - **6 mins**
-- [**Setup Development Environment**](0.2) - **5 mins**
-- [**Lesson 1: Automating AWS Resources**](1.0) - **35 mins**
+- [**Lesson 1: Security**](1.0) - **0 mins**
     - [Learning objectives](1.0a) - 1 min
-    - [1.1 AWS CloudFormation](1.1) - 10 mins
-    - [1.2 AWS CodePipeline](1.2) - 10 mins
-    - [1.3 Launch a deployment pipeline stack](1.3) - 10 mins
-- [Lesson 1 Quiz](1.q) - 3 mins
-- [**Lesson 2: Identity and Access Management**](2.0) - **35 mins**
+    - [1.1 Design Principles](1.1) - 5 mins
+    - [1.2 Course Overview](1.2) - 5 mins
+    - [Lesson 1 Quiz](1.q) - 3 mins
+- [**Lesson 2: Developer Tools for DevSecOps**](2.0) - **0 mins**
     - [Learning objectives](2.0a) - 1 min
-    - [2.1 AWS IAM](2.1) - 15 mins 
-    - [2.2 Creating an IAM Policy and Role using AWS CloudFormation](2.2) - 10 mins 
-    - [2.3 Automating IAM Access Key Analyzer](2.3) - 10 mins
+    - [2.1 Setting up your Development Environment in AWS Cloud9](2.1) - 10 mins
+    - [2.2 Establishing a Deployment Pipeline Using AWS CodePipeline](2.2) - 15 mins
     - [Lesson 2 Quiz](2.q) - 3 mins
-- **Q&A** - **5 mins**
-- **Break** - **10 mins**
-- [**Lesson 3: AWS Key Management**](3.0) - **35 mins**
+- [**Lesson 3: Identity and Access Management**](3.0) - **0 mins**
     - [Learning objectives](3.0a) - 1 min
-    - [3.1 AWS KMS](3.1) - 15 mins 
-    - [3.2 Automating AWS KMS provisioning using AWS CloudFormation](3.2) - 15 mins 
+    - [3.1 Protecting AWS Credentials using IAM](3.1) - 10 mins
+    - [3.2 Fine-Grained Authorization using IAM and Organizations](3.2) - 15 mins
     - [Lesson 3 Quiz](3.q) - 3 mins
-- [**Lesson 4: Optimizing Security**](4.0) - **30 mins**
+- [**Lesson 4: Detective Controls**](4.0) - **0 mins**
     - [Learning objectives](4.0a) - 1 min
-    - [4.1 AWS Trusted Advisor](4.1) - 10 mins
-    - [4.2 AWS Secrets Manager](4.2) - 15 mins
+    - [4.1 Capture and Analyze Logs using CloudTrail and GuardDuty](4.1) - 10 mins
+    - [4.2 Integrate Auditing Controls with Notification and Workflow with Rules](4.2) - 15 mins
+    - [4.3 Detecting Anomalies with Detector and Macie](4.3) - 15 mins
     - [Lesson 4 Quiz](4.q) - 3 mins
-- [**Lesson 5: Detecting insecure AWS resources**](5.0) - **30 mins**
+- [**Lesson 5: Infrastructure Protection**](5.0) - **0 mins**
     - [Learning objectives](5.0a) - 1 min
-    - [5.1 AWS Config & Config Rules](5.1) - 10 mins
-    - [5.2 Amazon CloudWatch Event Rules](5.2) - 15 mins
+    - [5.1 Protecting Network and Host-Level Boundaries with VPCs](5.1) - 10 mins
+    - [5.2 System Security Configuration and Maintenance with AWS Systems Manager and Inspector](5.2) - 15 mins
+    - [5.3 Enforcing Service-Level Protection with IAM](5.3) - 15 mins
+    - [5.4 Governance Across your AWS Accounts using Control Tower](5.4) - 15 mins
     - [Lesson 5 Quiz](5.q) - 3 mins
-- **Q&A** - **5 mins**
-- **Break** - **10 mins**
-- [**Lesson 6: Security Assessments**](6.0) - **35 mins**
+- [**Lesson 6: Data Protection**](5.0) - **0 mins**
     - [Learning objectives](6.0a) - 1 min
-    - [6.1 Amazon Inspector in Console](6.1) - 15 mins
-    - [6.2 Automating Security Assessments with Amazon Inspector and AWS CloudFormation](6.2) - 15 mins
+    - [6.1 Data Classification with Resource Tagging](6.1) - 10 mins
+    - [6.2 Encryption/Tokenization with KMS](6.2) - 10 mins
+    - [6.3 Protecting Data at Rest with RDS](6.3) - 10 mins
+    - [6.4 Protecting Data in Transit with AWS Certificate Manager](6.4) - 10 mins
+    - [6.5 Data Backup/Replication/Recovery with Amazon](6.5) - 10 mins
+    - [6.6 Secrets Management with AWS Secrets Manager](6.6) - 10 mins
     - [Lesson 6 Quiz](6.q) - 3 mins
-- [**Lesson 7: Logging and Monitoring**](7.0) - **30 mins**
-    - [Learning objectives](7.0a) - 1 min
-    - [7.1 CloudWatch Monitoring](7.1) - 11 mins
-    - [7.2 CloudWatch Logging](7.2) - 15 mins
-    - [7.3 CloudWatch Event Rules](7.3) - 15 mins
+- [**Lesson 7: Incident Response**](7.0) - **0 mins**
+    - [Learning objectives](6.0a) - 1 min
+    - [7.1 Clean Room with IAM, CloudTrail, and Step Functions](7.1) - 10 mins
+    - [7.2 Automating Ticketing Workflows](7.2) - 10 mins
     - [Lesson 7 Quiz](7.q) - 3 mins
-- [**Lesson 8: Logging AWS API Activity**](8.0) - **35 mins**
-    - [Learning objectives](8.0a) - 1 min
-    - [8.1 Create an AWS CloudTrail log in Console](8.1) - 6 mins
-    - [8.2 Provision a CloudTrail log in CloudFormation and view the JSON payload](8.2) - 15 mins 
+- [**Lesson 8: Deployment Architectures**](8.0) - **0 mins**
+    - [Learning objectives](6.0a) - 1 min
+    - [8.1 EC2 Security Example](8.1) - 10 mins
+    - [8.2 Container Security Example](8.2) - 10 mins
+    - [8.3 Serverless Security Example](8.3) - 10 mins
     - [Lesson 8 Quiz](8.q) - 3 mins
-- **Q&A** - **5 mins**
-- **Break** - **10 mins**
-- [**Lesson 9: Protecting Sensitive Data**](9.0) - **25 mins**
-    - [Learning objectives](9.0a) - 1 min
-    - [9.1 Amazon Macie](9.1) - 6 mins
-    - [9.2 Automating AWS Access Keys Discovery with AWS CloudFormation and Macie](9.2) - 15 mins 
-    - [Lesson 9 Quiz](9.q) - 3 mins 
-- [**Lesson 10: Intelligent Threat Detection**](10.0) - **35 mins**
-    - [Learning objectives](10.0a) - 1 min
-    - [10.1 Amazon GuardDuty](10.1) - 15 mins 
-    - [10.2 Automating IP Address Blocking with AWS CloudFormation and Amazon GuardDuty](10.2) - 10 mins 
-    - [10.3 Automating Amazon Detective](10.3) - 10 mins 
-    - [Lesson 10 Quiz](10.q) - 3 mins
-- **Q&A** - **5 mins**
-- **Break** - **10 mins**
-- [**Lesson 11: Web Application Firewall and DDOS Protection**](11.0) - **35 mins**
-    - [Learning objectives](11.0a) - 1 min
-    - [11.1 AWS WAF and AWS Shield](11.1) - 15 mins 
-    - [11.2 Automating AWS WAF and Shield provisioning](11.2) - 15 mins 
-    - [Lesson 11 Quiz](11.q) - 3 mins
-- [**Lesson 12: Putting it All Together: Continuous Security**](12.0) - **35 mins**
-    - [Learning objectives](12.0a) - 1 min
-    - [12.1 Continuous Delivery for Security using AWS Console](12.1) - 15 mins 
-    - [12.2 Continuous Delivery for Security using AWS CloudFormation and AWS CodePipeline](12.2) - 15 mins 
-    - [Lesson 12 Quiz](12.q) - 3 mins
-- [**Course Summary**](13.0) - **3 mins**
+- [**Course Summary**](9.0) - **3 mins**
 <!-- /TOC -->

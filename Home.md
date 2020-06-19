@@ -22,7 +22,7 @@ Welcome to the Continuous Security on AWS Workshop.
     - [Learning objectives](4.0a) - 1 min
     - [4.1 Capture and Analyze Logs using CloudTrail and GuardDuty](4.1) - 10 mins
     - [4.2 Integrate Auditing Controls with Notification and Workflow with Rules](4.2) - 15 mins
-    - [4.3 Detecting Anomalies with Detector and Macie](4.3) - 15 mins
+    - [4.3 Detecting Anomalies with Detective and Macie](4.3) - 15 mins
     - [Lesson 4 Quiz](4.q) - 3 mins
 - [**Lesson 5: Infrastructure Protection**](5.0) - **0 mins**
     - [Learning objectives](5.0a) - 1 min

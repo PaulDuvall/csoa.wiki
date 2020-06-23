@@ -31,7 +31,7 @@ Welcome to the Continuous Security on AWS Workshop.
     - [5.3 Enforcing Service-Level Protection with IAM](5.3)
     - [5.4 Governance Across your AWS Accounts using Control Tower](5.4)
     - [Lesson 5 Quiz](5.q)
-- [**Lesson 6: Data Protection**](5.0)
+- [**Lesson 6: Data Protection**](6.0)
     - [Learning objectives](6.0a)
     - [6.1 Data Classification with Resource Tagging](6.1)
     - [6.2 Encryption/Tokenization with KMS](6.2)

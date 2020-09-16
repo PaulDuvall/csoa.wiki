@@ -8,7 +8,7 @@ Welcome to the Continuous Security on AWS Workshop.
     - [1.1 Design Principles](1.1)
     - [1.2 Course Overview](1.2)
     - [Lesson 1 Quiz](1.q)
-- [**Lesson 2: Developer Tools for DevSecOps**](2.0)
+- [**Lesson 2: Developer Tools for Continuous Security**](2.0)
     - [Learning objectives](2.0a)
     - [2.1 Setting up your Development Environment](2.1)
     - [2.2 Establishing a Deployment Pipeline](2.2)

@@ -1,5 +1,3 @@
-![Mphasis Logo](https://github.com/PaulDuvall/aws-compliance-workshop/wiki/img/mphasis-logo.png)
-
 Welcome to the Continuous Security on AWS Workshop. 
 
 <!-- TOC -->

@@ -1,10 +1,4 @@
-
-
-# Common Tools
-
-
-# 
-
+A list of the demos for the Continuous Security on AWS LiveLessons course.
 
 Category | Example
 ---------- | ------------

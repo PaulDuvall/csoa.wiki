@@ -3,7 +3,8 @@ A list of the demos for the Continuous Security on AWS LiveLessons course.
 Category | Example
 ---------- | ------------
 **Common Tools** | [Using AWS CodePipeline and open source tools for at-scale infrastructure deployment](https://aws.amazon.com/blogs/opensource/using-aws-codepipeline-and-open-source-tools-for-at-scale-infrastructure-deployment/)
-**Identity and Access Management** | [Automate account creation, and resource provisioning using AWS Service Catalog, AWS Organizations, and AWS Lambda](https://aws.amazon.com/blogs/mt/automate-account-creation-and-resource-provisioning-using-aws-service-catalog-aws-organizations-and-aws-lambda/)
+**Identity and Access Management** | [Unit testing IAM policies across multiple accounts
+](https://aws.amazon.com/blogs/devops/unit-testing-iam-policies-across-multiple-accounts/)
 **Detection & Incident Response** | [Integrating AWS CloudFormation security tests with AWS Security Hub and AWS CodeBuild reports](https://aws.amazon.com/blogs/security/integrating-aws-cloudformation-security-tests-with-aws-security-hub-and-aws-codebuild-reports/)
 **Infrastructure Protection** | [AWS Centralized WAF and VPC Security Group Management](https://aws.amazon.com/solutions/implementations/aws-centralized-waf-and-vpc-security-group-management/)
 **Data Protection** | [How to use AWS Certificate Manager with AWS CloudFormation](https://aws.amazon.com/blogs/security/how-to-use-aws-certificate-manager-with-aws-cloudformation/)

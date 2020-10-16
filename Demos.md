@@ -2,11 +2,11 @@ A list of the demos for the Continuous Security on AWS LiveLessons course.
 
 Category | Example
 ---------- | ------------
-**Common Tools** | [Using AWS CodePipeline and open source tools for at-scale infrastructure deployment](https://aws.amazon.com/blogs/opensource/using-aws-codepipeline-and-open-source-tools-for-at-scale-infrastructure-deployment/)
+**Common Tools** | [Integrating AWS CloudFormation Guard into CI/CD pipelines](https://aws.amazon.com/blogs/devops/integrating-aws-cloudformation-guard/)
 **Identity and Access Management** | [Unit testing IAM policies across multiple accounts
 ](https://aws.amazon.com/blogs/devops/unit-testing-iam-policies-across-multiple-accounts/)
 **Detection & Incident Response** | [Integrating AWS CloudFormation security tests with AWS Security Hub and AWS CodeBuild reports](https://aws.amazon.com/blogs/security/integrating-aws-cloudformation-security-tests-with-aws-security-hub-and-aws-codebuild-reports/)
-**Infrastructure Protection** | [AWS Centralized WAF and VPC Security Group Management](https://aws.amazon.com/solutions/implementations/aws-centralized-waf-and-vpc-security-group-management/)
+**Infrastructure Protection** | [Automate AWS Firewall Manager onboarding using AWS Centralized WAF and VPC Security Group Management solution](https://aws.amazon.com/blogs/security/automate-aws-firewall-manager-onboarding-using-aws-centralized-waf-and-vpc-security-group-management-solution/)
 **Data Protection** | [How to use AWS Certificate Manager with AWS CloudFormation](https://aws.amazon.com/blogs/security/how-to-use-aws-certificate-manager-with-aws-cloudformation/)
 **Compliance** | [Standardized Architecture for PCI DSS Compliance on AWS](https://aws.amazon.com/quickstart/architecture/compliance-pci/)
 **Container Security** | [Container DevSecOps with AWS CodePipeline using Hadolint and Anchore Engine](https://aws.amazon.com/blogs/containers/container-devsecops-with-aws-codepipeline-using-hadolint-and-anchore-engine/)

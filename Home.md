@@ -13,3 +13,8 @@ Category | Example
 **Container Security** | [Container DevSecOps with AWS CodePipeline using Hadolint and Anchore Engine](https://aws.amazon.com/blogs/containers/container-devsecops-with-aws-codepipeline-using-hadolint-and-anchore-engine/)
 **EC2 Security** | [Automate OS Image Build Pipelines with EC2 Image Builder](https://aws.amazon.com/blogs/aws/automate-os-image-build-pipelines-with-ec2-image-builder/)
 **Serverless Security** | [https://aws.amazon.com/quickstart/architecture/snyk-serverless/](https://aws.amazon.com/quickstart/architecture/snyk-serverless/)
+
+Tool | Description
+---------- | ------------
+[git-secrets](http://github.com/awslabs/git-secrets) | TBD
+[ecs-secrets](https://github.com/awslabs/ecs-secrets) | TBD

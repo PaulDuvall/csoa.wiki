@@ -17,6 +17,9 @@ Create `buildpsec.yml` file:
 touch buildspec.yml
 ```
 
+Open the **buildspec.yml** file inad insert the contents from [buildspec.yml](https://raw.githubusercontent.com/PaulDuvall/csoa/master/lesson2-devtools/buildspec.yml?token=AAMLKOZO26NCARNQQGLNBTC7ZAALS
+).
+
 Save the file.
 
 

@@ -1,5 +1,15 @@
 
 [Integrating AWS CloudFormation Guard into CI/CD pipelines](https://aws.amazon.com/blogs/devops/integrating-aws-cloudformation-guard/)
 
-```aws codecommit create-repository --repository-name cfn-guard-demo --repository-description "CloudFormation Guard Demo"```
 
+# Creating your CodeCommit repository
+
+1. Type the following from your AWS Cloud9 terminal:
+```
+aws codecommit create-repository --repository-name cfn-guard-demo --repository-description "CloudFormation Guard Demo"
+```
+
+
+# Notes
+For more information, see 
+[Install Python, pip on Cloud9](https://docs.aws.amazon.com/elasticbeanstalk/latest/dg/eb-cli3-install-linux.html) and [sample Python install](https://docs.aws.amazon.com/cloud9/latest/user-guide/sample-python.html#sample-python-install)

@@ -7,12 +7,12 @@
 1. Type the following from your AWS Cloud9 terminal:
 
 ```
-aws codecommit create-repository --repository-name cfn-guard-demo --repository-description "CloudFormation Guard Demo"
+aws codecommit create-repository --repository-name csoa-cfn-guard-demo --repository-description "CloudFormation Guard Demo"
 ```
 
 
 ```
-git clone https://git-codecommit.us-east-1.amazonaws.com/v1/repos/cfn-guard-demo
+git clone https://git-codecommit.us-east-1.amazonaws.com/v1/repos/csoa-cfn-guard-demo
 cd cfn-guard-demo
 ```
 
@@ -58,7 +58,7 @@ Add and commit files to CodeCommit
 
 ```
 git add .
-git commit -am "cfn-guard demo files" && git push
+git commit -am "csoa cfn-guard demo files" && git push
 ```
 
 

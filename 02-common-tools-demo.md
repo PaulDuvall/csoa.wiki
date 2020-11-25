@@ -5,11 +5,20 @@
 # Creating your CodeCommit repository
 
 1. Type the following from your AWS Cloud9 terminal:
+
 ```
 aws codecommit create-repository --repository-name cfn-guard-demo --repository-description "CloudFormation Guard Demo"
 ```
 
+
+```
+git clone https://git-codecommit.us-east-1.amazonaws.com/v1/repos/cfn-guard-demo
+cd cfn-guard-demo
+```
+
+
 ## Populating the CodeCommit repository
+
 
 Create `buildpsec.yml` file:
 
@@ -17,10 +26,34 @@ Create `buildpsec.yml` file:
 touch buildspec.yml
 ```
 
-Open the **buildspec.yml** file inad insert the contents from [buildspec.yml](https://raw.githubusercontent.com/PaulDuvall/csoa/master/lesson2-devtools/buildspec.yml?token=AAMLKOZO26NCARNQQGLNBTC7ZAALS
+Open the **buildspec.yml** file and insert the contents from [buildspec.yml](https://raw.githubusercontent.com/PaulDuvall/csoa/master/lesson2-devtools/buildspec.yml?token=AAMLKOZO26NCARNQQGLNBTC7ZAALS
 ).
 
 Save the file.
+
+Create `cfn_guard_ruleset_example` file:
+
+```
+touch cfn_guard_ruleset_example
+```
+
+Open the **cfn_guard_ruleset_example** file and insert the contents from [cfn_guard_ruleset_example(https://raw.githubusercontent.com/PaulDuvall/csoa/master/lesson2-devtools/cfn_guard_ruleset_example?token=AAMLKOZLXW65QDUOULNYKVC7ZAA2O).
+
+Save the file.
+
+
+Create `cfn_template_file_example.yaml` file:
+
+```
+touch cfn_template_file_example.yaml
+```
+
+Open the **cfn_template_file_example.yaml** file and insert the contents from [cfn_guard_ruleset_example(https://raw.githubusercontent.com/PaulDuvall/csoa/master/lesson2-devtools/cfn_template_file_example.yaml?token=AAMLKO2GSZFO2G6JJ53NCKS7ZABBK).
+
+Save the file.
+
+## Push files to CodeCommit
+@todo
 
 
 # Creating a CodeBuild project
@@ -98,7 +131,7 @@ Create your role for AWS CloudFormation with the following CLI command:
 aws iam create-role --role-name CF-Cfn-Guard-Demo-Role --assume-role-policy-document file://RoleTrustPolicy_CloudFormation.json
 ```
 
-Finally, attach the permissions policies created in the previous step to the IAM roles you created:
+Finally, attach the permissions policies created in the previous step to the IAM roles you created (replacing `<AWS Account Id >` with your AWS Account Id:
 
 ```
 aws iam attach-role-policy --role-name CodePipeline-Cfn-Guard-Demo-Role  --policy-arn "arn:aws:iam::<AWS Account Id >:policy/CodePipeline-Cfn-Guard-Demo"

@@ -9,6 +9,16 @@
 aws codecommit create-repository --repository-name cfn-guard-demo --repository-description "CloudFormation Guard Demo"
 ```
 
+## Populating the CodeCommit repository
+
+Create `buildpsec.yml` file:
+
+```
+touch buildspec.yml
+```
+
+Save the file.
+
 
 # Notes
 For more information, see 

@@ -91,7 +91,7 @@ Save the file.
 To create your policy for CodePipeline, run the following CLI command:
 
 ```
-aws iam create-policy --policy-name CodePipeline-Cfn-Guard-Demo --policy-document file://CodePipelineServiceRolePolicy_example.json
+aws iam create-policy --policy-name csoa-CodePipeline-Cfn-Guard-Demo --policy-document file://CodePipelineServiceRolePolicy_example.json
 ```
 
 Create `CloudFormationRolePolicy_example.json` file:
@@ -105,7 +105,7 @@ Save the file.
 To create your policy for CloudFormation, run the following CLI command:
 
 ```
-aws iam create-policy --policy-name CloudFormation-Cfn-Guard-Demo --policy-document file://CloudFormationRolePolicy_example.json
+aws iam create-policy --policy-name csoa-CloudFormation-Cfn-Guard-Demo --policy-document file://CloudFormationRolePolicy_example.json
 ```
 
 Create `RoleTrustPolicy_CodePipeline.json` file:
@@ -119,7 +119,7 @@ Save the file.
 Create your role for CodePipeline with the following CLI command:
 
 ```
-aws iam create-role --role-name CodePipeline-Cfn-Guard-Demo-Role --assume-role-policy-document file://RoleTrustPolicy_CodePipeline.json
+aws iam create-role --role-name csoa-CodePipeline-Cfn-Guard-Demo-Role --assume-role-policy-document file://RoleTrustPolicy_CodePipeline.json
 ```
 
 
@@ -134,7 +134,7 @@ Save the file.
 Create your role for AWS CloudFormation with the following CLI command:
 
 ```
-aws iam create-role --role-name CF-Cfn-Guard-Demo-Role --assume-role-policy-document file://RoleTrustPolicy_CloudFormation.json
+aws iam create-role --role-name csoa-CF-Cfn-Guard-Demo-Role --assume-role-policy-document file://RoleTrustPolicy_CloudFormation.json
 ```
 
 Finally, attach the permissions policies created in the previous step to the IAM roles you created (replacing `<AWS Account Id >` with your AWS Account Id:
@@ -144,14 +144,14 @@ aws iam attach-role-policy --role-name CodePipeline-Cfn-Guard-Demo-Role  --polic
 ```
 
 ```
-aws iam attach-role-policy --role-name CF-Cfn-Guard-Demo-Role  --policy-arn "arn:aws:iam::<AWS Account Id>:policy/CloudFormation-Cfn-Guard-Demo"
+aws iam attach-role-policy --role-name csoa-CF-Cfn-Guard-Demo-Role  --policy-arn "arn:aws:iam::<AWS Account Id>:policy/CloudFormation-Cfn-Guard-Demo"
 ```
 
 # Creating a pipeline
 
 1. On the [CodePipeline Console](https://console.aws.amazon.com/codepipeline), choose **Pipelines**.
 1. Choose **Create new pipeline**.
-1. For **Pipeline name**, enter a name.
+1. For **Pipeline name**, enter a name beginning with `csoa-`.
 1. For **Service role**, select **Existing service role**.
 1. For **Role ARN**, choose the service role you created in the previous step.
 1. Choose **Next**.

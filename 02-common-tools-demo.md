@@ -37,7 +37,7 @@ Create `cfn_guard_ruleset_example` file:
 touch cfn_guard_ruleset_example
 ```
 
-Open the **cfn_guard_ruleset_example** file and insert the contents from [cfn_guard_ruleset_example(https://raw.githubusercontent.com/PaulDuvall/csoa/master/lesson2-devtools/cfn_guard_ruleset_example?token=AAMLKOZLXW65QDUOULNYKVC7ZAA2O).
+Open the **cfn_guard_ruleset_example** file and insert the contents from [cfn_guard_ruleset_example](https://raw.githubusercontent.com/PaulDuvall/csoa/master/lesson2-devtools/cfn_guard_ruleset_example?token=AAMLKOZLXW65QDUOULNYKVC7ZAA2O).
 
 Save the file.
 
@@ -48,12 +48,18 @@ Create `cfn_template_file_example.yaml` file:
 touch cfn_template_file_example.yaml
 ```
 
-Open the **cfn_template_file_example.yaml** file and insert the contents from [cfn_guard_ruleset_example(https://raw.githubusercontent.com/PaulDuvall/csoa/master/lesson2-devtools/cfn_template_file_example.yaml?token=AAMLKO2GSZFO2G6JJ53NCKS7ZABBK).
+Open the **cfn_template_file_example.yaml** file and insert the contents from [cfn_template_file_example.yaml](https://raw.githubusercontent.com/PaulDuvall/csoa/master/lesson2-devtools/cfn_template_file_example.yaml?token=AAMLKO2GSZFO2G6JJ53NCKS7ZABBK).
 
 Save the file.
 
 ## Push files to CodeCommit
-@todo
+
+Add and commit files to CodeCommit
+
+```
+git add .
+git commit -am "cfn-guard demo files" && git push
+```
 
 
 # Creating a CodeBuild project

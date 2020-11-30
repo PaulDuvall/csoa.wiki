@@ -44,9 +44,7 @@ Tool | Description
 
 # Videos
 
-Video | Description
----------- | ------------
-
+* [Amazon Detective Overview and Demonstration](https://www.youtube.com/watch?v=fmm4PXhg8BY)
 
 # Blog Posts and Articles
 

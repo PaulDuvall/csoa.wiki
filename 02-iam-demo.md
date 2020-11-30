@@ -22,3 +22,9 @@ git commit -am "Initialize the Sample Lambda repository"
 
 git push AWSCodeCommit master
 ```
+
+
+
+```
+chmod +x single-click-cross-account-pipeline.sh && ./single-click-cross-account-pipeline.sh
+```

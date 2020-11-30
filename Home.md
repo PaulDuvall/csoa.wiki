@@ -5,7 +5,7 @@ A list of the demos for the Continuous Security on AWS LiveLessons course.
 
 Category | Example
 ---------- | ------------
-**Common Tools** | [Integrating AWS CloudFormation Guard into CI/CD pipelines](./01-common-tools-demo)
+**Common Tools** | [Integrating AWS CloudFormation Guard into CI/CD pipelines](./01-common-tools-demo.md)
 **Identity and Access Management** | [Unit testing IAM policies across multiple accounts](./02-iam-demo)
 **Detection & Incident Response** | [Integrating AWS CloudFormation security tests with AWS Security Hub and AWS CodeBuild reports](./03-detection-demo)
 **Infrastructure Protection** | [Automate AWS Firewall Manager onboarding using AWS Centralized WAF and VPC Security Group Management solution](./04-infrastructure-protection-demo.md)

@@ -39,7 +39,7 @@ Document | Description
 [AWS Labs](https://github.com/awslabs) | AWS Labs solutions on GitHub (often associated with AWS blog posts)
 [AWS Quick Start](https://aws.amazon.com/quickstart/) | Quick Start Solutions on AWS
 [AWS Security Documentation](https://docs.aws.amazon.com/security/) | Security Documentation for each AWS Service
-[AWS Serverless Application Repository](https://serverlessrepo.aws.amazon.com/applications) | TBD
+[AWS Serverless Application Repository](https://serverlessrepo.aws.amazon.com/applications) | Access Serverless Applications published by AWS and Community
 [AWS Well-Architected Framework](https://aws.amazon.com/architecture/well-architected/) | AWS Well-Architected Framework Documentation
 [Security Pillar](https://wa.aws.amazon.com/wat.pillar.security.en.html) | The Security Pillar of the AWS Well-Architected Framework
 

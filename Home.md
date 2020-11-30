@@ -46,8 +46,6 @@ Tool | Description
 
 Video | Description
 ---------- | ------------
-[git-secrets](http://github.com/awslabs/git-secrets) | TBD
-[ecs-secrets](https://github.com/awslabs/ecs-secrets) | TBD
 
 
 # Blog Posts and Articles
@@ -63,8 +61,7 @@ Video | Description
 
 ## Detection & Incident Response
 
-* [Integrating AWS CloudFormation security tests with AWS Security Hub and AWS CodeBuild reports](https://aws.amazon.com/blogs/security/integrating-aws-cloudformation-security-tests-with-aws-security-hub-and-aws-codebuild-reports/)
-
+* [Automated Response and Remediation with AWS Security Hub](https://aws.amazon.com/blogs/security/automated-response-and-remediation-with-aws-security-hub/)
 
 ## Infrastructure Protection
 

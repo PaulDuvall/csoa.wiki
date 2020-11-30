@@ -29,6 +29,20 @@ Category | Example
 **EC2 Security** | [Automate OS Image Build Pipelines with EC2 Image Builder](https://aws.amazon.com/blogs/aws/automate-os-image-build-pipelines-with-ec2-image-builder/)
 **Serverless Security** | [Snyk Serverless CI/CD for the Enterprise on AWS](https://aws.amazon.com/quickstart/architecture/snyk-serverless/)
 
+# AWS Documentation
+
+## Introduction 
+
+Document | Description
+---------- | ------------
+[AWS Solutions](https://aws.amazon.com/solutions/) | AWS-vetted Solutions
+[AWS Labs](https://github.com/awslabs) | AWS Labs solutions on GitHub (often associated with AWS blog posts)
+[AWS Quick Start](https://aws.amazon.com/quickstart/) | Quick Start Solutions on AWS
+[AWS Security Documentation](https://docs.aws.amazon.com/security/) | Security Documentation for each AWS Service
+[AWS Serverless Application Repository](https://serverlessrepo.aws.amazon.com/applications) | TBD
+[AWS Well-Architected Framework](https://aws.amazon.com/architecture/well-architected/) | AWS Well-Architected Framework Documentation
+[Security Pillar](https://wa.aws.amazon.com/wat.pillar.security.en.html) | The Security Pillar of the AWS Well-Architected Framework
+
 # Tools
 
 Tool | Description

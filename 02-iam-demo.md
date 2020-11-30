@@ -13,6 +13,7 @@ aws codecommit create-repository --repository-name sample-lambda --repository-de
 git init && git remote add AWSCodeCommit https://git-codecommit.us-east-1.amazonaws.com/v1/repos/sample-lambda
 ```
 
+You need to specify the user, group, or role whose policies you want to include in the simulation. To do this, within the `sample-lambda` directory, modify the value in `scripts/source.txt` file.
 
 ```
 git add *

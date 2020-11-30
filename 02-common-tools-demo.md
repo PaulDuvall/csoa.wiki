@@ -174,7 +174,3 @@ Now we will create a deploy stage in our CodePipeline to deploy CloudFormation t
 1. For **File name**, enter the CloudFormation template name in your CodeCommit repository (In case of our demo it is cfn_template_file_example.yaml).
 1. For **Role name**, choose the role you created earlier for CloudFormation.
 1. In the next step review your selections for the pipeline to be created. The stages and action providers in each stage are shown in the order that they will be created. Click Create pipeline. Our CodePipeline is ready.
-
-# Notes
-For more information, see 
-[Install Python, pip on Cloud9](https://docs.aws.amazon.com/elasticbeanstalk/latest/dg/eb-cli3-install-linux.html) and [sample Python install](https://docs.aws.amazon.com/cloud9/latest/user-guide/sample-python.html#sample-python-install)

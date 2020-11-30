@@ -8,7 +8,7 @@ Category | Example
 **Common Tools** | [Integrating AWS CloudFormation Guard into CI/CD pipelines](./01-common-tools-demo)
 **Identity and Access Management** | [Unit testing IAM policies across multiple accounts](./02-iam-demo)
 **Detection & Incident Response** | [Integrating AWS CloudFormation security tests with AWS Security Hub and AWS CodeBuild reports](./03-detection-demo)
-**Infrastructure Protection** | [Automate AWS Firewall Manager onboarding using AWS Centralized WAF and VPC Security Group Management solution](./04-infrastructure-protection-demo.md)
+**Infrastructure Protection** | [Automate AWS Firewall Manager onboarding using AWS Centralized WAF and VPC Security Group Management solution](./04-infrastructure-protection-demo)
 **Data Protection** | [Serving SSE-KMS encrypted content from S3 using CloudFront](./05-data-protection-demo)
 **Compliance** | [Standardized Architecture for PCI DSS Compliance on AWS](./06-compliance-demo)
 **Container Security** | [Container DevSecOps with AWS CodePipeline using Hadolint and Anchore Engine](./07-container-demo)

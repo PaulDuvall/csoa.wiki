@@ -41,6 +41,17 @@ Tool | Description
 ## Videos
 
 * [Amazon Detective Overview and Demonstration](https://www.youtube.com/watch?v=fmm4PXhg8BY)
+* [The New Amazon Macie - Demonstration](https://www.youtube.com/watch?v=8piwEQJJXdo)
+* [Introduction to Amazon GuardDuty](https://www.youtube.com/watch?v=ocZjGirQT9A)
+* [Introducing Amazon Inspector](https://www.youtube.com/watch?v=xxvrmBPbNPs)
+* [The AWS Web Application Firewall (WAF)](https://www.youtube.com/watch?v=SmF_wQuZ7z4)
+* [Introduction to AWS Step Functions](https://www.youtube.com/watch?v=Dh7h3lkpeP4)
+* [Intro to Amazon EventBridge](https://www.youtube.com/watch?v=TXh5oU_yo9M)
+* [Deploy CloudFormation using AWS CodePipeline](https://www.youtube.com/watch?v=LHz04uN-wI0)
+* [Streamline Your Software Release Process Using AWS CodePipeline](https://www.youtube.com/watch?v=zMa5gTLrzmQ)
+
+
+
 
 ## Blog Posts and Articles
 

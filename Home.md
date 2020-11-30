@@ -52,12 +52,13 @@ Video | Description
 
 ## Common Tools
 
-* [Integrating AWS CloudFormation Guard into CI/CD pipelines](https://aws.amazon.com/blogs/devops/integrating-aws-cloudformation-guard/)
+* [Continuous Compliance on AWS Workflow](https://stelligent.com/2019/08/29/continuous-compliance-on-aws-workflow/)
 
 ## Identity and Access Management
 
 * [Unit testing IAM policies across multiple accounts](https://aws.amazon.com/blogs/devops/unit-testing-iam-policies-across-multiple-accounts/)
 * [Automate account creation, and resource provisioning using AWS Service Catalog, AWS Organizations, and AWS Lambda](https://aws.amazon.com/blogs/mt/automate-account-creation-and-resource-provisioning-using-aws-service-catalog-aws-organizations-and-aws-lambda/)
+* [Managing AWS Organizations using the open source org-formation tool — Part 3](https://aws.amazon.com/blogs/opensource/managing-aws-organizations-using-the-open-source-org-formation-tool-part-3/)
 
 ## Detection & Incident Response
 

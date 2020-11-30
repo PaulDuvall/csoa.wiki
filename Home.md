@@ -17,13 +17,9 @@ Category | Example
 
 A list of the demos for the Continuous Security on AWS LiveLessons course.
 
-Category | Example
----------- | ------------
+## AWS Documentation
 
-
-# AWS Documentation
-
-## Introduction 
+### Introduction 
 
 Document | Description
 ---------- | ------------
@@ -35,54 +31,54 @@ Document | Description
 [AWS Well-Architected Framework](https://aws.amazon.com/architecture/well-architected/) | AWS Well-Architected Framework Documentation
 [Security Pillar](https://wa.aws.amazon.com/wat.pillar.security.en.html) | The Security Pillar of the AWS Well-Architected Framework
 
-# Tools
+## Tools
 
 Tool | Description
 ---------- | ------------
 [git-secrets](http://github.com/awslabs/git-secrets) | Prevents you from committing secrets and credentials into git repositories
 [ecs-secrets](https://github.com/awslabs/ecs-secrets) | Runtime secrets management solution for ECS using Task IAM Roles
 
-# Videos
+## Videos
 
 * [Amazon Detective Overview and Demonstration](https://www.youtube.com/watch?v=fmm4PXhg8BY)
 
-# Blog Posts and Articles
+## Blog Posts and Articles
 
-## Common Tools
+### Common Tools
 
 * [Continuous Compliance on AWS Workflow](https://stelligent.com/2019/08/29/continuous-compliance-on-aws-workflow/)
 
-## Identity and Access Management
+### Identity and Access Management
 
 * [Unit testing IAM policies across multiple accounts](https://aws.amazon.com/blogs/devops/unit-testing-iam-policies-across-multiple-accounts/)
 * [Automate account creation, and resource provisioning using AWS Service Catalog, AWS Organizations, and AWS Lambda](https://aws.amazon.com/blogs/mt/automate-account-creation-and-resource-provisioning-using-aws-service-catalog-aws-organizations-and-aws-lambda/)
 * [Managing AWS Organizations using the open source org-formation tool — Part 3](https://aws.amazon.com/blogs/opensource/managing-aws-organizations-using-the-open-source-org-formation-tool-part-3/)
 
-## Detection & Incident Response
+### Detection & Incident Response
 
 * [Automated Response and Remediation with AWS Security Hub](https://aws.amazon.com/blogs/security/automated-response-and-remediation-with-aws-security-hub/)
 * [How to deploy the AWS Solution for Security Hub Automated Response and Remediation](https://aws.amazon.com/blogs/security/how-to-deploy-the-aws-solution-for-security-hub-automated-response-and-remediation/)
 * [Enabling AWS Security Hub integration with AWS Chatbot](https://aws.amazon.com/blogs/security/enabling-aws-security-hub-integration-with-aws-chatbot/)
 * [Orchestrating a security incident response with AWS Step Functions](https://aws.amazon.com/blogs/compute/orchestrating-a-security-incident-response-with-aws-step-functions/)
 
-## Infrastructure Protection
+### Infrastructure Protection
 
 * [Automate AWS Firewall Manager onboarding using AWS Centralized WAF and VPC Security Group Management solution](https://aws.amazon.com/blogs/security/automate-aws-firewall-manager-onboarding-using-aws-centralized-waf-and-vpc-security-group-management-solution/)
 * [Defense in depth using AWS Managed Rules for AWS WAF (part 1)](https://aws.amazon.com/blogs/security/defense-in-depth-using-aws-managed-rules-for-aws-waf-part-1/), [Defense in depth using AWS Managed Rules for AWS WAF (part 2)](https://aws.amazon.com/blogs/security/deploying-defense-in-depth-using-aws-managed-rules-for-aws-waf-part-2/)
 * [How to use AWS Certificate Manager with AWS CloudFormation](https://aws.amazon.com/blogs/security/how-to-use-aws-certificate-manager-with-aws-cloudformation/)
 * [Solution: AWS WAF Security Automations](https://aws.amazon.com/solutions/implementations/aws-waf-security-automations/)
 
-## Data Protection
+### Data Protection
 
 * [Serving SSE-KMS encrypted content from S3 using CloudFront](https://aws.amazon.com/blogs/networking-and-content-delivery/serving-sse-kms-encrypted-content-from-s3-using-cloudfront/)
 * [Continuous Encryption on AWS](https://github.com/PaulDuvall/aws-encryption-workshop/wiki)
 
-## Compliance
+### Compliance
 
 * [Standardized Architecture for PCI DSS Compliance on AWS](https://aws.amazon.com/quickstart/architecture/compliance-pci/)
 * [Reference Architecture for HITRUST on AWS](https://aws.amazon.com/quickstart/architecture/compliance-hitrust/)
 
-## Continuous Security Solutions
+### Continuous Security Solutions
 
 * [Automate OS Image Build Pipelines with EC2 Image Builder](https://aws.amazon.com/blogs/aws/automate-os-image-build-pipelines-with-ec2-image-builder/)
 * [Snyk Serverless CI/CD for the Enterprise on AWS](https://aws.amazon.com/quickstart/architecture/snyk-serverless/)

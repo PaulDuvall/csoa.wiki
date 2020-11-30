@@ -4,6 +4,9 @@
 git clone https://github.com/aws-samples/iam-policy-tester-pipeline
 
 cd iam-policy-tester-pipeline
+
+aws codecommit create-repository --repository-name sample-lambda --repository-description "Sample Lambda Function"
+
 ```
 
 ```

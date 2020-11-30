@@ -35,9 +35,9 @@ Category | Example
 
 Document | Description
 ---------- | ------------
-[AWS Solutions](https://aws.amazon.com/solutions/) | AWS-vetted Solutions
+[AWS Solutions](https://aws.amazon.com/solutions/) | AWS-vetted solutions launched via CloudFormation
 [AWS Labs](https://github.com/awslabs) | AWS Labs solutions on GitHub (often associated with AWS blog posts)
-[AWS Quick Start](https://aws.amazon.com/quickstart/) | Quick Start Solutions on AWS
+[AWS Quick Start](https://aws.amazon.com/quickstart/) | Quick Start Solutions on AWS launched via CloudFormation
 [AWS Security Documentation](https://docs.aws.amazon.com/security/) | Security Documentation for each AWS Service
 [AWS Serverless Application Repository](https://serverlessrepo.aws.amazon.com/applications) | Access Serverless Applications published by AWS and Community
 [AWS Well-Architected Framework](https://aws.amazon.com/architecture/well-architected/) | AWS Well-Architected Framework Documentation

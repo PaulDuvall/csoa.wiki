@@ -1,7 +1,6 @@
 [Unit testing IAM policies across multiple accounts](https://aws.amazon.com/blogs/devops/unit-testing-iam-policies-across-multiple-accounts/)
 
-```
-git clone https://github.com/aws-samples/iam-policy-tester-pipeline
+```git clone https://github.com/PaulDuvall/iam-policy-tester-pipeline
 
 cd iam-policy-tester-pipeline
 

@@ -31,9 +31,12 @@ git push AWSCodeCommit master
 NOTE: `https://git-codecommit.us-east-1.amazonaws.com/v1/repos/cfn_nag_examples`
 
 ```
-aws iam create-instance-profile --instance-profile-name cfn-security-scan-profile
+aws s3 mb s3://csoa-lesson3
 
+aws iam create-instance-profile --instance-profile-name cfn-security-scan-profile
 aws iam add-role-to-instance-profile --role-name S3Access --instance-profile-name cfn-security-scan-profile
+
+./deploy.sh csoa-lesson3 my-demo-cloud9-instance-profile us-east-1
 
 git clone https://github.com/aws-samples/cfn-security-scan-integration.git
 ```

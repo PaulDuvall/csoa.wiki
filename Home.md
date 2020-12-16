@@ -7,7 +7,7 @@ Category | Example | Status
 ---------- | ------------ | ------------
 **Lesson 1: Common Tools** | [Integrating AWS CloudFormation Guard into CI/CD pipelines](./01-common-tools-demo)| Documented. Execution Failed.
 **Lesson 2: Identity and Access Management** | [Unit testing IAM policies across multiple accounts](./02-iam-demo)| TBD
-**Lesson 3: Detection & Incident Response** | [Integrating AWS CloudFormation security tests with AWS Security Hub and AWS CodeBuild reports](./03-detection-demo)| TBD
+**Lesson 3: Detection & Incident Response** | [Integrating AWS CloudFormation security tests with AWS Security Hub and AWS CodeBuild reports](./03-detection-demo)| Documented. Execution Failed.
 **Lesson 4: Infrastructure Protection** | [Automate AWS Firewall Manager onboarding using AWS Centralized WAF and VPC Security Group Management solution](./04-infrastructure-protection-demo)| TBD
 **Lesson 5: Data Protection** | [Amazon Macie Demo](./05-data-protection-demo)| Tested and Documented
 **Lesson 6: Compliance** | [Standardized Architecture for PCI DSS Compliance on AWS](./06-compliance-demo)| TBD

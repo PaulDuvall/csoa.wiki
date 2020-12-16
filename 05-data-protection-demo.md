@@ -19,9 +19,8 @@ aws cloudformation create-stack --stack-name amazon-macie-demo \
    --capabilities CAPABILITY_IAM
 ```
 
-* Go to the [AWS CloudFormation Console](https://console.aws.amazon.com/cloudformation/)
-* Go to the [Amazon Macie Console](https://console.aws.amazon.com/macie/)
-
+* Ensure the CloudFormation stack is complete by going to the [AWS CloudFormation Console](https://console.aws.amazon.com/cloudformation/)
+* Then, go to the [Amazon Macie Console](https://console.aws.amazon.com/macie/) and click on **Findings** to see the sensitive data found by Macie. 
 
 # Deploy a CloudFront distribution pointing to an S3 bucket with SSE-KMS enabled
 

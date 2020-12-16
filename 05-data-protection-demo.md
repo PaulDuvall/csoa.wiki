@@ -1,5 +1,21 @@
 [Serving SSE-KMS encrypted content from S3 using CloudFront](https://aws.amazon.com/blogs/networking-and-content-delivery/serving-sse-kms-encrypted-content-from-s3-using-cloudfront/)
 
+[Amazon Macie Demo](https://github.com/aws-samples/amazon-macie-demo-with-sample-data)
+
+
+```
+git clone https://github.com/aws-samples/amazon-macie-demo-with-sample-data.git
+```
+
+```
+aws cloudformation create-stack --stack-name amazon-macie-demo \
+   --template-body file://macie.yaml \
+   --capabilities CAPABILITY_IAM
+```
+
+Go to the [Amazon Macie Console](https://console.aws.amazon.com/macie/)
+
+
 # Deploy a CloudFront distribution pointing to an S3 bucket with SSE-KMS enabled
 
 ```
@@ -7,6 +23,10 @@ touch csoa-5-cloudfront.yml
 ```
 
 Open the **csoa-5-cloudfront.yml** file and insert the contents from [csoa-5-cloudfront.yml](https://raw.githubusercontent.com/PaulDuvall/csoa/master/lesson5-data-protection/csoa-5-cloudfront.yml?token=AAMLKOYTML25F6FD2KT3G6272POQO).
+
+```
+aws cloudformation create-stack --stack-name csoa-5-data-protection --capabilities CAPABILITY_NAMED_IAM --disable-rollback --template-body file://csoa-5-cloudfront.yml
+```
 
 # Add an object to the S3 bucket
 

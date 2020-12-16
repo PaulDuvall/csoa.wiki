@@ -14,13 +14,17 @@ cd amazon-macie-demo-with-sample-data
 
 
 ```
-aws cloudformation create-stack --stack-name amazon-macie-demo \
+aws cloudformation create-stack --stack-name csoa-5-macie-demo \
    --template-body file://macie.yaml \
    --capabilities CAPABILITY_IAM
 ```
 
 * Ensure the CloudFormation stack is complete by going to the [AWS CloudFormation Console](https://console.aws.amazon.com/cloudformation/)
 * Then, go to the [Amazon Macie Console](https://console.aws.amazon.com/macie/) and click on **Findings** to see the sensitive data found by Macie. 
+
+```
+aws cloudformation delete-stack --stack-name csoa-5-macie-demo
+```
 
 # Deploy a CloudFront distribution pointing to an S3 bucket with SSE-KMS enabled
 

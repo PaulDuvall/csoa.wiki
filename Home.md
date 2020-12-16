@@ -3,8 +3,8 @@ Welcome to the Continuous Security on AWS Workshop.
 
 A list of the demos for the Continuous Security on AWS LiveLessons course.
 
-Category | Example
----------- | ------------
+Category | Example | Status
+---------- | ------------ | ------------
 **Lesson 1: Common Tools** | [Integrating AWS CloudFormation Guard into CI/CD pipelines](./01-common-tools-demo)| TBD
 **Lesson 2: Identity and Access Management** | [Unit testing IAM policies across multiple accounts](./02-iam-demo)| TBD
 **Lesson 3: Detection & Incident Response** | [Integrating AWS CloudFormation security tests with AWS Security Hub and AWS CodeBuild reports](./03-detection-demo)| TBD

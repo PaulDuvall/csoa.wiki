@@ -14,7 +14,9 @@ aws cloudformation create-stack --stack-name amazon-macie-demo \
    --capabilities CAPABILITY_IAM
 ```
 
-Go to the [Amazon Macie Console](https://console.aws.amazon.com/macie/)
+
+1. Go to the [AWS CloudFormation Console](https://console.aws.amazon.com/cloudformation/)
+1. Go to the [Amazon Macie Console](https://console.aws.amazon.com/macie/)
 
 
 # Deploy a CloudFront distribution pointing to an S3 bucket with SSE-KMS enabled

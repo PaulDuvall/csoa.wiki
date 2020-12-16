@@ -3,14 +3,14 @@
 [Amazon Macie Demo](https://github.com/aws-samples/amazon-macie-demo-with-sample-data)
 
 
-1. Get the latest code from AWS Samples by running the command below. 
+* Get the latest code from AWS Samples by running the command below. 
 
 ```
 git clone https://github.com/aws-samples/amazon-macie-demo-with-sample-data.git
 cd amazon-macie-demo-with-sample-data
 ```
 
-1. Launch a CloudFormation stack by running the command below. 
+* Launch a CloudFormation stack by running the command below. 
 
 
 ```
@@ -19,8 +19,8 @@ aws cloudformation create-stack --stack-name amazon-macie-demo \
    --capabilities CAPABILITY_IAM
 ```
 
-1. Go to the [AWS CloudFormation Console](https://console.aws.amazon.com/cloudformation/)
-1. Go to the [Amazon Macie Console](https://console.aws.amazon.com/macie/)
+* Go to the [AWS CloudFormation Console](https://console.aws.amazon.com/cloudformation/)
+* Go to the [Amazon Macie Console](https://console.aws.amazon.com/macie/)
 
 
 # Deploy a CloudFront distribution pointing to an S3 bucket with SSE-KMS enabled

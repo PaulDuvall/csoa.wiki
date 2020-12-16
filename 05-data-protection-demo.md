@@ -5,6 +5,7 @@
 
 ```
 git clone https://github.com/aws-samples/amazon-macie-demo-with-sample-data.git
+cd amazon-macie-demo-with-sample-data
 ```
 
 ```

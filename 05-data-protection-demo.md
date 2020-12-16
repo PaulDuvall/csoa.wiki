@@ -1,5 +1,3 @@
-[Serving SSE-KMS encrypted content from S3 using CloudFront](https://aws.amazon.com/blogs/networking-and-content-delivery/serving-sse-kms-encrypted-content-from-s3-using-cloudfront/)
-
 [Amazon Macie Demo](https://github.com/aws-samples/amazon-macie-demo-with-sample-data)
 
 
@@ -27,6 +25,9 @@ aws cloudformation delete-stack --stack-name csoa-5-macie-demo
 ```
 
 # Deploy a CloudFront distribution pointing to an S3 bucket with SSE-KMS enabled
+
+[Serving SSE-KMS encrypted content from S3 using CloudFront](https://aws.amazon.com/blogs/networking-and-content-delivery/serving-sse-kms-encrypted-content-from-s3-using-cloudfront/)
+
 
 ```
 touch csoa-5-cloudfront.yml

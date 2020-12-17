@@ -2,6 +2,16 @@
 
 [Managing AWS Organizations using the open source org-formation tool — Part 1](https://aws.amazon.com/blogs/opensource/managing-aws-organizations-using-the-open-source-org-formation-tool-part-1/)
 
+
+
+# Managing AWS Organizations using the open source org-formation too
+
+```
+npm i aws-organization-formation -g
+```
+
+# Unit testing IAM policies across multiple accounts
+
 ```git clone https://github.com/PaulDuvall/iam-policy-tester-pipeline
 
 cd iam-policy-tester-pipeline

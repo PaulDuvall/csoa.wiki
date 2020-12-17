@@ -20,12 +20,7 @@ cd aws-security-hub-workshop/templates
 
 
 ```
-aws cloudformation create-stack --stack-name csoa-3-securityhub \
-   --template-body file://sechub-workshop-setup-template.json \ 
-   --capabilities CAPABILITY_IAM --disable-rollback --parameters \ 
-   ParameterKey=EnableGuardDuty,ParameterValue=No-GuardDuty is already enabled  \  
-   ParameterKey=EnableSecurityHub,ParameterValue=No-Security Hub is already enabled  \ 
-   ParameterKey=EnableConfig,ParameterValue=No-Config is already enabled
+aws cloudformation create-stack --stack-name csoa-3-securityhub --template-body file://sechub-workshop-setup-template.json --capabilities CAPABILITY_IAM --disable-rollback --parameters ParameterKey=EnableGuardDuty,ParameterValue=No-GuardDuty is already enabled ParameterKey=EnableSecurityHub,ParameterValue=No-Security Hub is already enabled ParameterKey=EnableConfig,ParameterValue=No-Config is already enabled
 ```
 
 

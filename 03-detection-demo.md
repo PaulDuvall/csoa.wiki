@@ -2,6 +2,30 @@
 
 [Automated Response and Remediation with AWS Security Hub](https://aws.amazon.com/blogs/security/automated-response-and-remediation-with-aws-security-hub/)
 
+https://github.com/aws-samples/aws-security-hub-workshop/blob/master/templates/sechub-workshop-setup-template.json
+
+
+# Security Hub Workshop
+
+* Get the latest code from AWS Samples by running the command below. 
+
+```
+git clone https://github.com/aws-samples/aws-security-hub-workshop.git
+cd aws-security-hub-workshop/templates
+```
+
+* Launch a CloudFormation stack by running the command below. 
+
+
+```
+aws cloudformation create-stack --stack-name csoa-3-securityhub \
+   --template-body file://sechub-workshop-setup-template.json \ 
+   --capabilities CAPABILITY_IAM --disable-rollback --parameters \ 
+   ParameterKey=EnableGuardDuty,ParameterValue=No-GuardDuty is already enabled  \  
+   ParameterKey=EnableSecurityHub,ParameterValue=No-Security Hub is already enabled  \ 
+   ParameterKey=EnableConfig,ParameterValue=No-Config is already enabled
+```
+
 
 **NOTE: Getting a CodeBuild failure on the _Integrating AWS CloudFormation security tests with AWS Security Hub and AWS CodeBuild reports_ example and the _Automated Response and Remediation with AWS Security Hub_ seems too superficial for what I'm seeking
 

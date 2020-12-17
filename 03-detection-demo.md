@@ -16,12 +16,15 @@ cd aws-security-hub-workshop/templates
 aws cloudformation create-stack --stack-name csoa-3-securityhub --capabilities CAPABILITY_IAM CAPABILITY_AUTO_EXPAND --disable-rollback --template-body file://sechub-workshop-setup-template.json --parameters ParameterKey=EnableGuardDuty,ParameterValue="No-GuardDuty is already enabled" ParameterKey=EnableSecurityHub,ParameterValue="No-Security Hub is already enabled" ParameterKey=EnableConfig,ParameterValue="Yes-Enable Config"
 ```
 
+## Access Consoles
+
+After the CloudFormation stacks (main and nested stacks) are complete, go to the web consoles for Securty Hub, Config, GuardDuty, Inspector, and Secrets Manager to see the resources that were created when launching the stack. See the links below. 
+
 * [AWS Security Hub Console](https://console.aws.amazon.com/securityhub/)
 * [AWS Config Console](https://console.aws.amazon.com/config/)
 * [AWS GuardDuty Console](https://console.aws.amazon.com/guardduty/)
 * [AWS Inspector Console](https://console.aws.amazon.com/inspector/)
 * [AWS Secrets Manager Console](https://console.aws.amazon.com/secretsmanager/)
- 
 
 
 # Integrating AWS CloudFormation security tests with AWS Security Hub and AWS CodeBuild reports

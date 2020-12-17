@@ -7,6 +7,7 @@ https://github.com/aws-samples/aws-container-devsecops-workshop
 
 https://www.slideshare.net/AmazonWebServices/integrating-security-testing-into-your-container-build-pipeline-sdd308-aws-reinforce-2019
 
+Ensure you're running in the `us-east-2` region.
 
 ```
 git clone https://github.com/aws-samples/aws-container-devsecops-workshop.git

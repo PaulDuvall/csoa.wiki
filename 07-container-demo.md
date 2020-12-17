@@ -6,3 +6,14 @@ https://container-devsecops.awssecworkshops.com/
 https://github.com/aws-samples/aws-container-devsecops-workshop
 
 https://www.slideshare.net/AmazonWebServices/integrating-security-testing-into-your-container-build-pipeline-sdd308-aws-reinforce-2019
+
+
+```
+git clone https://github.com/aws-samples/aws-container-devsecops-workshop.git
+cd aws-container-devsecops-workshop
+```
+
+```
+aws cloudformation create-stack --stack-name csoa-7-docker --capabilities CAPABILITY_IAM CAPABILITY_AUTO_EXPAND --disable-rollback --template-body file://container-devsecops-workshop.yml
+```
+

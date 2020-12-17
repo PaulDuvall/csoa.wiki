@@ -10,6 +10,8 @@ https://github.com/aws-samples/aws-security-hub-workshop/blob/master/templates/s
 * Get the latest code from AWS Samples by running the command below. 
 
 ```
+mkdir security-hub
+cd security-hub
 git clone https://github.com/aws-samples/aws-security-hub-workshop.git
 cd aws-security-hub-workshop/templates
 ```

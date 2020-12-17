@@ -1,10 +1,3 @@
-[Integrating AWS CloudFormation security tests with AWS Security Hub and AWS CodeBuild reports](https://aws.amazon.com/blogs/security/integrating-aws-cloudformation-security-tests-with-aws-security-hub-and-aws-codebuild-reports/)
-
-[Automated Response and Remediation with AWS Security Hub](https://aws.amazon.com/blogs/security/automated-response-and-remediation-with-aws-security-hub/)
-
-https://github.com/aws-samples/aws-security-hub-workshop/blob/master/templates/sechub-workshop-setup-template.json
-
-
 # Security Hub Workshop
 
 * Get the latest code from AWS Samples by running the command below. 
@@ -28,6 +21,13 @@ aws cloudformation create-stack --stack-name csoa-3-securityhub --capabilities C
 * [AWS GuardDuty Console](https://console.aws.amazon.com/guardduty/)
 * [AWS Inspector Console](https://console.aws.amazon.com/inspector/)
 * [AWS Secrets Manager Console](https://console.aws.amazon.com/secretsmanager/)
+ 
+
+
+# Integrating AWS CloudFormation security tests with AWS Security Hub and AWS CodeBuild reports
+
+[Integrating AWS CloudFormation security tests with AWS Security Hub and AWS CodeBuild reports](https://aws.amazon.com/blogs/security/integrating-aws-cloudformation-security-tests-with-aws-security-hub-and-aws-codebuild-reports/)
+
 
 
 **NOTE: Getting a CodeBuild failure on the _Integrating AWS CloudFormation security tests with AWS Security Hub and AWS CodeBuild reports_ example and the _Automated Response and Remediation with AWS Security Hub_ seems too superficial for what I'm seeking
@@ -71,7 +71,10 @@ git clone https://github.com/aws-samples/cfn-security-scan-integration.git
 # Resources
 
 * [https://github.com/PaulDuvall/cfn_nag_examples](https://github.com/PaulDuvall/cfn_nag_examples)
+* [https://github.com/aws-samples/aws-security-hub-workshop/blob/master/templates/sechub-workshop-setup-template.json](https://github.com/aws-samples/aws-security-hub-workshop/blob/master/templates/sechub-workshop-setup-template.json)
 * [https://github.com/aws-samples/cfn-security-scan-integration](https://github.com/aws-samples/cfn-security-scan-integration)
+* [Automated Response and Remediation with AWS Security Hub](https://aws.amazon.com/blogs/security/automated-response-and-remediation-with-aws-security-hub/)
+
 
 ```
 git clone https://github.com/aws-samples/cfn-security-scan-integration.git

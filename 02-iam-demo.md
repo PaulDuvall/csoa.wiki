@@ -8,6 +8,7 @@
 
 ```
 npm i aws-organization-formation -g
+org-formation init organization.yml --region us-east-1
 ```
 
 # Unit testing IAM policies across multiple accounts

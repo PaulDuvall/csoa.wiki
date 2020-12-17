@@ -7,7 +7,7 @@
 touch csoa-4-waf.yml
 ```
 
-Open the **csoa-4-waf.yml** file and insert the contents from [csoa-4-waf.yml](https://raw.githubusercontent.com/PaulDuvall/csoa/master/lesson5-data-protection/csoa-5-cloudfront.yml?token=AAMLKOYTML25F6FD2KT3G6272POQO).
+Open the **csoa-4-waf.yml** file and insert the contents from [csoa-4-waf.yml](https://raw.githubusercontent.com/PaulDuvall/csoa/master/lesson4-infra-protection/csoa-4-waf.yml?token=AAMLKO5ONWV7CO6NMK45OV274S63G).
 
 * Launch a CloudFormation stack by running the command below. 
 

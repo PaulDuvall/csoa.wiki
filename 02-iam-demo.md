@@ -22,12 +22,13 @@ org-formation init organization.yml --region us-east-1
 
 ```
 org-formation create-change-set organization.yml --change-set-name iot-acct-change-set
-org-formation execute-change-set iot-acct-change-set
+org-formation execute-change-set iot-acct-change-set --print-stack
 ```
 
 # Unit testing IAM policies across multiple accounts
 
-```git clone https://github.com/PaulDuvall/iam-policy-tester-pipeline
+```
+git clone https://github.com/PaulDuvall/iam-policy-tester-pipeline
 
 cd iam-policy-tester-pipeline
 

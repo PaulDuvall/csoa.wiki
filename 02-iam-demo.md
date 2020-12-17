@@ -21,7 +21,8 @@ org-formation init organization.yml --region us-east-1
 ## Make changes to the organization.yml
 
 ```
-org-formation update organization.yml
+org-formation create-change-set organization.yml --change-set-name iot-acct-change-set
+org-formation execute-change-set iot-acct-change-set
 ```
 
 # Unit testing IAM policies across multiple accounts

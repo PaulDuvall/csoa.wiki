@@ -10,7 +10,7 @@ Category | Services | Example | Status
 **Lesson 3: Detection & Incident Response** | AWS Security Hub, Amazon GuardDuty, Amazon Inspector, AWS Config, Amazon Detective, CloudEndure Disaster Recovery, AWS IoT Device Defender, AWS CloudTrail| [Integrating AWS CloudFormation security tests with AWS Security Hub and AWS CodeBuild reports](./03-detection-demo)| SUCCESS. Tested and Documented.
 **Lesson 4: Infrastructure Protection** | AWS Shield, AWS WAF, AWS Firewall Manager, Amazon VPC | [AWS WAF Security Automations](./04-infrastructure-protection-demo)| Attempted. Failed. Too Complex.
 **Lesson 5: Data Protection** | Amazon Macie, AWS KMS, AWS CloudHSM, AWS Certificate Manager, AWS Secrets Manager | [Amazon Macie Demo](./05-data-protection-demo)| SUCCESS. Tested and Documented.
-**Lesson 6: Compliance** | AWS Artifact, AWS Audit Manager | [Standardized Architecture for PCI DSS Compliance on AWS](./06-compliance-demo)| TBD
+**Lesson 6: Compliance** | AWS Artifact, AWS Audit Manager | [Standardized Architecture for PCI DSS Compliance on AWS](./06-compliance-demo)| SUCCESS. Run AWS Audit Manager from Console
 **Lesson 7: Container Security** | Hadolint, Anchore Engine | [Container DevSecOps with AWS CodePipeline using Hadolint and Anchore Engine](./07-container-demo)| SUCCESS. Tested and Documented.
 
 # Additional Resources

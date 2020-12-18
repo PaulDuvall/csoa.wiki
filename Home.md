@@ -7,7 +7,7 @@ Category | Services | Example | Status
 ---------- | ------------ | ------------ | ------------
 **Lesson 1: Common Tools** | TBD | [Integrating AWS CloudFormation Guard into CI/CD pipelines](./01-common-tools-demo)| Documented. Execution Failed.
 **Lesson 2: Identity and Access Management** | TBD | [Unit testing IAM policies across multiple accounts](./02-iam-demo)| Testing org-formation tool
-**Lesson 3: Detection & Incident Response** | AWS Security Hub, Amazon GuardDuty, Amazon Inspector, AWS Config, Amazon Detective, CloudEndure Disaster Recovery, AWS IoT Device Defender, AWS CloudTrail| TBD | [Integrating AWS CloudFormation security tests with AWS Security Hub and AWS CodeBuild reports](./03-detection-demo)| SUCCESS. Tested and Documented.
+**Lesson 3: Detection & Incident Response** | AWS Security Hub, Amazon GuardDuty, Amazon Inspector, AWS Config, Amazon Detective, CloudEndure Disaster Recovery, AWS IoT Device Defender, AWS CloudTrail| [Integrating AWS CloudFormation security tests with AWS Security Hub and AWS CodeBuild reports](./03-detection-demo)| SUCCESS. Tested and Documented.
 **Lesson 4: Infrastructure Protection** | TBD | [AWS WAF Security Automations](./04-infrastructure-protection-demo)| Attempted. Failed. Too Complex.
 **Lesson 5: Data Protection** | TBD | [Amazon Macie Demo](./05-data-protection-demo)| SUCCESS. Tested and Documented.
 **Lesson 6: Compliance** | TBD | [Standardized Architecture for PCI DSS Compliance on AWS](./06-compliance-demo)| TBD

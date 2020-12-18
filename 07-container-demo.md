@@ -18,3 +18,7 @@ cd aws-container-devsecops-workshop
 aws cloudformation create-stack --stack-name csoa-7-docker --capabilities CAPABILITY_IAM CAPABILITY_AUTO_EXPAND CAPABILITY_NAMED_IAM --disable-rollback --template-body file://container-devsecops-workshop.yml
 ```
 
+https://us-east-2.console.aws.amazon.com/codesuite/codepipeline/pipelines/container-devsecops-wksp-pipeline/view?region=us-east-2
+
+Make changes https://container-devsecops.awssecworkshops.com/01-linting/
+

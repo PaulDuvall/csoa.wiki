@@ -22,3 +22,12 @@ https://us-east-2.console.aws.amazon.com/codesuite/codepipeline/pipelines/contai
 
 Make changes https://container-devsecops.awssecworkshops.com/01-linting/
 
+```
+No lines are selected.
+ignored: 
+  - DL3000 
+  - DL3025 
+  - DL3002
+  - DL3007
+```
+

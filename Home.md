@@ -11,7 +11,7 @@ Category | Example | Status
 **Lesson 4: Infrastructure Protection** | [AWS WAF Security Automations](./04-infrastructure-protection-demo)| Attempted. Failed. Too Complex.
 **Lesson 5: Data Protection** | [Amazon Macie Demo](./05-data-protection-demo)| SUCCESS. Tested and Documented.
 **Lesson 6: Compliance** | [Standardized Architecture for PCI DSS Compliance on AWS](./06-compliance-demo)| TBD
-**Lesson 7: Container Security** | [Container DevSecOps with AWS CodePipeline using Hadolint and Anchore Engine](./07-container-demo)| TBD
+**Lesson 7: Container Security** | [Container DevSecOps with AWS CodePipeline using Hadolint and Anchore Engine](./07-container-demo)| SUCCESS. Tested and Documented.
 
 # Additional Resources
 

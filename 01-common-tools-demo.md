@@ -1,4 +1,81 @@
+# Configuring AWS Cloud9
 
+@todo
+
+# cfn_nag Example
+
+Review and ensure that you have setup your [development environment](#0.2) before going through the steps below.
+
+## Review Files
+
+* **[buildspec.yml](../tree/master/lesson2-preventive/buildspec.yml)** - Build specification that runs from an AWS CodeBuild action in AWS CodePipeline.
+* **[ccoa-2-cfn-nag-pipeline.yml](../tree/master/lesson2-preventive/ccoa-2-cfn-nag-pipeline.yml)** - CloudFormation template that provisions AWS CodePipeline and associated resources to run the cfn_nag security static analysis tool as part of the deployment pipeline.
+* **[volume-encrypted.yml](../tree/master/lesson2-preventive/volume-encrypted.yml)** - CloudFormation template that provisions an _encrypted_ EBS Volume.
+* **[volume.yml](../tree/master/lesson2-preventive/volume.yml)** - CloudFormation template that provisions an _unencrypted_ EBS Volume.
+
+## Sync the files with your S3 bucket
+
+
+From your AWS Cloud9 terminal, type the following to setup your directory structure:
+
+```
+mkdir ~/environment/ccoa/lesson2
+aws s3 mb s3://ccoa-2-$(aws sts get-caller-identity --output text --query 'Account')
+cd ~/environment/ccoa/lesson2
+```
+
+Create empty source files:
+
+```
+touch buildspec.yml
+touch ccoa-2-cfn-nag-pipeline.yml
+touch volume-encrypted.yml
+touch volume.yml
+```
+Save the files.
+
+1. Copy the contents from **[buildspec.yml](https://raw.githubusercontent.com/PaulDuvall/aws-compliance-workshop/master/lesson2-preventive/buildspec.yml)** to your local **buildspec.yml** file in Cloud9 and save it. 
+1. Copy the contents from **[volume.yml](https://raw.githubusercontent.com/PaulDuvall/aws-compliance-workshop/master/lesson2-preventive/volume.yml)** to your local **volume.yml** file in Cloud9 and save it. 
+1. Copy the contents from **[volume-encrypted.yml](https://raw.githubusercontent.com/PaulDuvall/aws-compliance-workshop/master/lesson2-preventive/volume-encrypted.yml)** to your local **volume-encrypted.yml** file in Cloud9 and save it. 
+1. Copy the source contents from the [ccoa-2-cfn-nag-pipeline.yml](https://raw.githubusercontent.com/PaulDuvall/aws-compliance-workshop/master/lesson2-preventive/ccoa-2-cfn-nag-pipeline.yml) file and save it to your local file in your Cloud9 environment called **ccoa-2-cfn-nag-pipeline.yml**. This CloudFormation template provisions a deployment pipeline that runs preventive checks via cfn_nag.
+
+## Launch the CloudFormation stack from the CLI
+
+```
+cd ~/environment/ccoa/lesson2
+zip ccoa-lesson2-examples.zip *.*
+aws s3 sync ~/environment/ccoa/lesson2 s3://ccoa-2-$(aws sts get-caller-identity --output text --query 'Account')
+```
+
+From your Cloud9 terminal, type the following (replacing `you@example.com`):
+
+```
+aws cloudformation create-stack --stack-name ccoa-2-cfn-nag-pipeline --template-body file:///home/ec2-user/environment/ccoa/lesson2/ccoa-2-cfn-nag-pipeline.yml --parameters ParameterKey=EmailAddress,ParameterValue=you@example.com --capabilities CAPABILITY_NAMED_IAM --disable-rollback
+```
+
+## Check the status
+
+From your Cloud9 terminal, type the following:
+
+```aws cloudformation describe-stacks --stack-name ccoa-2-cfn-nag-pipeline```
+
+View the [CodeCommit repo](https://us-east-1.console.aws.amazon.com/codesuite/codecommit/repositories/ccoa-2-cfn-nag-pipeline/browse?region=us-east-1)
+
+## Launch Pipeline
+
+1. Go to the [CloudFormation console](https://console.aws.amazon.com/cloudformation/home?region=us-east-1#/stacks) to see the stack being launched.
+1. Once the CloudFormation stack is successful, select the checkbox next to the stack and click the **Outputs** tab. 
+1. From **Outputs**, click on the **PipelineUrl** output to open the pipeline in AWS CodePipeline
+
+# Fix the build 
+
+1. Go to the [CodeCommit repo](https://us-east-1.console.aws.amazon.com/codesuite/codecommit/repositories/cfn-nag-pipeline/browse?region=us-east-1).
+2. Open `buildspec.yml` and change from `volume.yml` to `volume-encrypted.yml` and commit the changes.
+3. Go back to the [pipeline](https://console.aws.amazon.com/codesuite/codepipeline/pipelines?region=us-east-1) you created and watch the change.
+
+
+
+## Resources
 [Integrating AWS CloudFormation Guard into CI/CD pipelines](https://aws.amazon.com/blogs/devops/integrating-aws-cloudformation-guard/)
 [Write preventive compliance rules for AWS CloudFormation templates the cfn-guard way](https://aws.amazon.com/blogs/mt/write-preventive-compliance-rules-for-aws-cloudformation-templates-the-cfn-guard-way/)
 

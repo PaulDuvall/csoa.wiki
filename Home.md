@@ -6,7 +6,7 @@ A list of the demos for the Continuous Security on AWS LiveLessons course.
 Category | Services | Example | Status
 ---------- | ------------ | ------------ | ------------
 **Lesson 1: Common Tools** | Amazon CloudWatch, AWS CodePipeline, AWS Cloud9, AWS CloudFormation, Amazon EventBridge, AWS Step Functions, AWS Systems Manager, AWS Lambda | [Cloud9 and Creating a Deployment Pipeline with Preventative Security Checks](./01-common-tools-demo)| SUCCESS. Using cfn_nag for now.
-**Lesson 2: Identity and Access Management** | AWS IAM, AWS SSO, Amazon Cognito, AWS Directory Service, AWS Resource Access Manager, AWS Organizations | [Unit testing IAM policies across multiple accounts](./02-iam-demo)| Testing org-formation tool
+**Lesson 2: Identity and Access Management** | AWS IAM, AWS SSO, Amazon Cognito, AWS Directory Service, AWS Resource Access Manager, AWS Organizations | [Deploying AWS Organizations as Code](./02-iam-demo)| Testing org-formation tool
 **Lesson 3: Detection & Incident Response** | AWS Security Hub, Amazon GuardDuty, Amazon Inspector, AWS Config, Amazon Detective, CloudEndure Disaster Recovery, AWS IoT Device Defender, AWS CloudTrail| [Deploying AWS Security Hub, Config Console, GuardDuty, Inspector, and Secrets Manager as Code](./03-detection-demo)| SUCCESS. Tested and Documented.
 **Lesson 4: Infrastructure Protection** | AWS Shield, AWS WAF, AWS Firewall Manager, Amazon VPC | [Amazon VPC QuickStart](./04-infrastructure-protection-demo)| SUCCESS.
 **Lesson 5: Data Protection** | Amazon Macie, AWS KMS, AWS CloudHSM, AWS Certificate Manager, AWS Secrets Manager | [Amazon Macie Demo](./05-data-protection-demo)| SUCCESS. Tested and Documented.

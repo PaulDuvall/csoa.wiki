@@ -15,9 +15,9 @@
 From your AWS Cloud9 terminal, type the following to setup your directory structure:
 
 ```
-mkdir ~/environment/csoa-tmp/csoa/lesson1
+mkdir ~/environment/csoa-lesson1
 aws s3 mb s3://csoa-1-$(aws sts get-caller-identity --output text --query 'Account')
-cd ~/environment/csoa-tmp/csoa/lesson1
+cd ~/environment/csoa-lesson1
 ```
 
 Create empty source files:

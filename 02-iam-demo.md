@@ -1,4 +1,4 @@
-# Managing AWS Organizations using the open source org-formation too
+# Deploying AWS Organizations as Code
 
 From your Cloud9 Terminal, run the following commands: 
 

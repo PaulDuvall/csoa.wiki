@@ -38,15 +38,15 @@ Save the files.
 ## Launch the CloudFormation stack from the CLI
 
 ```
-cd ~/environment/csoa/lesson1
+cd ~/environment/csoa-lesson1
 zip csoa-lesson1-examples.zip *.*
-aws s3 sync ~/environment/csoa/lesson1 s3://csoa-1-$(aws sts get-caller-identity --output text --query 'Account')
+aws s3 sync ~/environment/csoa-lesson1 s3://csoa-1-$(aws sts get-caller-identity --output text --query 'Account')
 ```
 
 From your Cloud9 terminal, type the following (replacing `you@example.com`):
 
 ```
-aws cloudformation create-stack --stack-name csoa-cfn-nag-pipeline --template-body file:///home/ec2-user/environment/csoa/lesson1/csoa-cfn-nag-pipeline.yml --parameters ParameterKey=EmailAddress,ParameterValue=you@example.com --capabilities CAPABILITY_NAMED_IAM --disable-rollback
+aws cloudformation create-stack --stack-name csoa-cfn-nag-pipeline --template-body file:///home/ec2-user/environment/csoa-lesson1/csoa-cfn-nag-pipeline.yml --parameters ParameterKey=EmailAddress,ParameterValue=you@example.com --capabilities CAPABILITY_NAMED_IAM --disable-rollback
 ```
 
 ## Check the status

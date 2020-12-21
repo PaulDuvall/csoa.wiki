@@ -2,16 +2,12 @@
 
 @todo
 
-# cfn_nag Example
-
-Review and ensure that you have setup your [development environment](#0.2) before going through the steps below.
-
 ## Review Files
 
-* **[buildspec.yml](../tree/master/lesson2-preventive/buildspec.yml)** - Build specification that runs from an AWS CodeBuild action in AWS CodePipeline.
-* **[ccoa-2-cfn-nag-pipeline.yml](../tree/master/lesson2-preventive/ccoa-2-cfn-nag-pipeline.yml)** - CloudFormation template that provisions AWS CodePipeline and associated resources to run the cfn_nag security static analysis tool as part of the deployment pipeline.
-* **[volume-encrypted.yml](../tree/master/lesson2-preventive/volume-encrypted.yml)** - CloudFormation template that provisions an _encrypted_ EBS Volume.
-* **[volume.yml](../tree/master/lesson2-preventive/volume.yml)** - CloudFormation template that provisions an _unencrypted_ EBS Volume.
+* **[buildspec.yml](https://raw.githubusercontent.com/PaulDuvall/aws-compliance-workshop/master/lesson2-preventive/buildspec.yml)** - Build specification that runs from an AWS CodeBuild action in AWS CodePipeline.
+* **[csoa-cfn-nag-pipeline.yml](https://raw.githubusercontent.com/PaulDuvall/aws-compliance-workshop/master/lesson2-preventive/ccoa-2-cfn-nag-pipeline.yml)** - CloudFormation template that provisions AWS CodePipeline and associated resources to run the cfn_nag security static analysis tool as part of the deployment pipeline.
+* **[volume-encrypted.yml](https://raw.githubusercontent.com/PaulDuvall/aws-compliance-workshop/master/lesson2-preventive/volume-encrypted.yml)** - CloudFormation template that provisions an _encrypted_ EBS Volume.
+* **[volume.yml](https://raw.githubusercontent.com/PaulDuvall/aws-compliance-workshop/master/lesson2-preventive/volume.yml)** - CloudFormation template that provisions an _unencrypted_ EBS Volume.
 
 ## Sync the files with your S3 bucket
 
@@ -19,16 +15,16 @@ Review and ensure that you have setup your [development environment](#0.2) befor
 From your AWS Cloud9 terminal, type the following to setup your directory structure:
 
 ```
-mkdir ~/environment/ccoa/lesson2
-aws s3 mb s3://ccoa-2-$(aws sts get-caller-identity --output text --query 'Account')
-cd ~/environment/ccoa/lesson2
+mkdir ~/environment/csoa/lesson1
+aws s3 mb s3://csoa-1-$(aws sts get-caller-identity --output text --query 'Account')
+cd ~/environment/csoa/lesson1
 ```
 
 Create empty source files:
 
 ```
 touch buildspec.yml
-touch ccoa-2-cfn-nag-pipeline.yml
+touch csoa-cfn-nag-pipeline.yml
 touch volume-encrypted.yml
 touch volume.yml
 ```
@@ -37,29 +33,29 @@ Save the files.
 1. Copy the contents from **[buildspec.yml](https://raw.githubusercontent.com/PaulDuvall/aws-compliance-workshop/master/lesson2-preventive/buildspec.yml)** to your local **buildspec.yml** file in Cloud9 and save it. 
 1. Copy the contents from **[volume.yml](https://raw.githubusercontent.com/PaulDuvall/aws-compliance-workshop/master/lesson2-preventive/volume.yml)** to your local **volume.yml** file in Cloud9 and save it. 
 1. Copy the contents from **[volume-encrypted.yml](https://raw.githubusercontent.com/PaulDuvall/aws-compliance-workshop/master/lesson2-preventive/volume-encrypted.yml)** to your local **volume-encrypted.yml** file in Cloud9 and save it. 
-1. Copy the source contents from the [ccoa-2-cfn-nag-pipeline.yml](https://raw.githubusercontent.com/PaulDuvall/aws-compliance-workshop/master/lesson2-preventive/ccoa-2-cfn-nag-pipeline.yml) file and save it to your local file in your Cloud9 environment called **ccoa-2-cfn-nag-pipeline.yml**. This CloudFormation template provisions a deployment pipeline that runs preventive checks via cfn_nag.
+1. Copy the source contents from the [csoa-cfn-nag-pipeline.yml](https://raw.githubusercontent.com/PaulDuvall/aws-compliance-workshop/master/lesson2-preventive/csoa-cfn-nag-pipeline.yml) file and save it to your local file in your Cloud9 environment called **csoa-cfn-nag-pipeline.yml**. This CloudFormation template provisions a deployment pipeline that runs preventive checks via cfn_nag.
 
 ## Launch the CloudFormation stack from the CLI
 
 ```
-cd ~/environment/ccoa/lesson2
-zip ccoa-lesson2-examples.zip *.*
-aws s3 sync ~/environment/ccoa/lesson2 s3://ccoa-2-$(aws sts get-caller-identity --output text --query 'Account')
+cd ~/environment/csoa/lesson1
+zip csoa-lesson1-examples.zip *.*
+aws s3 sync ~/environment/csoa/lesson1 s3://csoa-1-$(aws sts get-caller-identity --output text --query 'Account')
 ```
 
 From your Cloud9 terminal, type the following (replacing `you@example.com`):
 
 ```
-aws cloudformation create-stack --stack-name ccoa-2-cfn-nag-pipeline --template-body file:///home/ec2-user/environment/ccoa/lesson2/ccoa-2-cfn-nag-pipeline.yml --parameters ParameterKey=EmailAddress,ParameterValue=you@example.com --capabilities CAPABILITY_NAMED_IAM --disable-rollback
+aws cloudformation create-stack --stack-name csoa-cfn-nag-pipeline --template-body file:///home/ec2-user/environment/csoa/lesson1/csoa-cfn-nag-pipeline.yml --parameters ParameterKey=EmailAddress,ParameterValue=you@example.com --capabilities CAPABILITY_NAMED_IAM --disable-rollback
 ```
 
 ## Check the status
 
 From your Cloud9 terminal, type the following:
 
-```aws cloudformation describe-stacks --stack-name ccoa-2-cfn-nag-pipeline```
+```aws cloudformation describe-stacks --stack-name csoa-cfn-nag-pipeline```
 
-View the [CodeCommit repo](https://us-east-1.console.aws.amazon.com/codesuite/codecommit/repositories/ccoa-2-cfn-nag-pipeline/browse?region=us-east-1)
+View the [CodeCommit repo](https://us-east-1.console.aws.amazon.com/codesuite/codecommit/repositories/csoa-cfn-nag-pipeline/browse?region=us-east-1)
 
 ## Launch Pipeline
 
@@ -103,7 +99,7 @@ Create `buildpsec.yml` file:
 touch buildspec.yml
 ```
 
-Open the **buildspec.yml** file and insert the contents from [buildspec.yml](https://raw.githubusercontent.com/PaulDuvall/csoa/master/lesson2-devtools/buildspec.yml?token=AAMLKOZO26NCARNQQGLNBTC7ZAALS
+Open the **buildspec.yml** file and insert the contents from [buildspec.yml](https://raw.githubusercontent.com/PaulDuvall/csoa/master/lesson1-devtools/buildspec.yml?token=AAMLKOZO26NCARNQQGLNBTC7ZAALS
 ).
 
 Save the file.
@@ -114,7 +110,7 @@ Create `cfn_guard_ruleset_example` file:
 touch cfn_guard_ruleset_example
 ```
 
-Open the **cfn_guard_ruleset_example** file and insert the contents from [cfn_guard_ruleset_example](https://raw.githubusercontent.com/PaulDuvall/csoa/master/lesson2-devtools/cfn_guard_ruleset_example?token=AAMLKOZLXW65QDUOULNYKVC7ZAA2O).
+Open the **cfn_guard_ruleset_example** file and insert the contents from [cfn_guard_ruleset_example](https://raw.githubusercontent.com/PaulDuvall/csoa/master/lesson1-devtools/cfn_guard_ruleset_example?token=AAMLKOZLXW65QDUOULNYKVC7ZAA2O).
 
 Save the file.
 
@@ -125,7 +121,7 @@ Create `cfn_template_file_example.yaml` file:
 touch cfn_template_file_example.yaml
 ```
 
-Open the **cfn_template_file_example.yaml** file and insert the contents from [cfn_template_file_example.yaml](https://raw.githubusercontent.com/PaulDuvall/csoa/master/lesson2-devtools/cfn_template_file_example.yaml?token=AAMLKO2GSZFO2G6JJ53NCKS7ZABBK).
+Open the **cfn_template_file_example.yaml** file and insert the contents from [cfn_template_file_example.yaml](https://raw.githubusercontent.com/PaulDuvall/csoa/master/lesson1-devtools/cfn_template_file_example.yaml?token=AAMLKO2GSZFO2G6JJ53NCKS7ZABBK).
 
 Save the file.
 

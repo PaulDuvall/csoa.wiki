@@ -1,6 +1,14 @@
-# Configuring AWS Cloud9
+# Setup AWS Cloud9
 
-@todo
+1. Go to the [AWS Cloud9 console](https://us-east-1.console.aws.amazon.com/cloud9/) and select **Create environment**.
+1. Enter a **Name** and **Description**.
+1. Select **Next step**.
+1. Select **Create a new instance for environment (EC2)**.
+1. Select **t2.micro**.
+1. Leave the Cost-saving setting at the *After 30-minute (default)*.
+1. Select **Next step**.
+1. Review best practices and select **Create environment**.
+1. Once your Cloud environment has been launched, open a new terminal in Cloud9.
 
 ## Review Files
 
@@ -68,8 +76,6 @@ View the [CodeCommit repo](https://us-east-1.console.aws.amazon.com/codesuite/co
 1. Go to the [CodeCommit repo](https://us-east-1.console.aws.amazon.com/codesuite/codecommit/repositories/cfn-nag-pipeline/browse?region=us-east-1).
 2. Open `buildspec.yml` and change from `volume.yml` to `volume-encrypted.yml` and commit the changes.
 3. Go back to the [pipeline](https://console.aws.amazon.com/codesuite/codepipeline/pipelines?region=us-east-1) you created and watch the change.
-
-
 
 ## Resources
 [Integrating AWS CloudFormation Guard into CI/CD pipelines](https://aws.amazon.com/blogs/devops/integrating-aws-cloudformation-guard/)

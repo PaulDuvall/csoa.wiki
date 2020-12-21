@@ -1,5 +1,7 @@
 # Deploying AWS Organizations as Code
 
+This example is based on [Managing AWS Organizations using the open source org-formation tool — Part 1](https://aws.amazon.com/blogs/opensource/managing-aws-organizations-using-the-open-source-org-formation-tool-part-1/0).
+
 From your Cloud9 Terminal, run the following commands: 
 
 ## Install org-formation

@@ -37,7 +37,12 @@ It will launch a CloudFormation stack that automatically provisions CodeCommit, 
 
 ## Make Changes to the AWS Organization
 
-@todo - Make a code change to add a new AWS Account to the Organization
+1. Select the `organization-formation` repository in the [AWS CodeCommit](https://console.aws.amazon.com/codecommit/) console. 
+1. Edit the `organization.yml` file. 
+1. Commit the changes.
+1. View the changes get deployed in the [AWS CodePipeline](https://console.aws.amazon.com/codepipeline/) `organization-formation` pipeline. 
+1. Go back to [AWS Organizations](https://console.aws.amazon.com/organizations/) and find the changes you made in your AWS account. 
+
 
 
 

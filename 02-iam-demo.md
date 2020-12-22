@@ -21,7 +21,13 @@ npm i aws-organization-formation -g
 org-formation init-pipeline organization.yml --region us-east-1
 ```
 
-### Add a new AWS Account to the AWS Organization
+### View Provisioned AWS Developer Tools
+
+* [AWS CodeCommit](https://console.aws.amazon.com/codecommit/)
+* [AWS CodePipeline](https://console.aws.amazon.com/codepipeline/)
+* [AWS CodeBuild](https://console.aws.amazon.com/codebuild/)
+
+### View the Organization
 
 @todo
 
@@ -29,8 +35,12 @@ org-formation init-pipeline organization.yml --region us-east-1
 
 @todo
 
+Go to [AWS Organizations](https://console.aws.amazon.com/organizations/)
 
-### View the Organization
+## Make Changes to the AWS Organization
 
-@todo
+@todo - Make a code change to add a new AWS Account to the Organization
+
+
+
 

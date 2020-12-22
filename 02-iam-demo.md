@@ -5,9 +5,9 @@ This example is based on [Managing AWS Organizations using the open source org-f
 
 ## Enable AWS Organizations
 
-@TODO
+To begin, go to [AWS Organizations](https://console.aws.amazon.com/organizations/) and enable it for your AWS Account. 
 
-From your Cloud9 Terminal, run the following commands: 
+From your [Cloud9](https://console.aws.amazon.com/cloud9/) terminal, run the following commands: 
 
 ## Install org-formation
 
@@ -21,7 +21,7 @@ npm i aws-organization-formation -g
 org-formation init-pipeline organization.yml --region us-east-1
 ```
 
-### View Provisioned AWS Developer Tools
+It will launch a CloudFormation stack that automatically provisions CodeCommit, CodePipeline, and CodeBuild resources. Once the CloudFormation stack is complete, view the provisioned AWS Developer Tools by going to each of the service links below and finding the `organization-formation` resources in each of the services. 
 
 * [AWS CodeCommit](https://console.aws.amazon.com/codecommit/)
 * [AWS CodePipeline](https://console.aws.amazon.com/codepipeline/)
@@ -29,13 +29,11 @@ org-formation init-pipeline organization.yml --region us-east-1
 
 ### View the Organization
 
-@todo
-
-### Reset the Root Account Password
-
-@todo
-
-Go to [AWS Organizations](https://console.aws.amazon.com/organizations/)
+1. Go to [AWS Organizations](https://console.aws.amazon.com/organizations/) to view the newly provisioned AWS account. 
+1. Go to the [AWS Website](https://aws.amazon.com/) and click the **Sign In to the Console** button.
+1. With the **Root User** radio button selected, enter the **RootEmail** you entered in the `organization.yml` file.
+1. Click on the **Forgot Password** link. AWS will automatically send you an email to the address provided. 
+1. In your email, click on the  _Confirm Password_ link. This will bring you to an AWS page to create a password and setup your account. 
 
 ## Make Changes to the AWS Organization
 

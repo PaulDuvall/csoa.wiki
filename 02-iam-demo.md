@@ -1,6 +1,11 @@
-# Deploying AWS Organizations as Code
+# Deploying AWS Organizations as Code through a Deployment Pipeline
 
-This example is based on [Managing AWS Organizations using the open source org-formation tool — Part 1](https://aws.amazon.com/blogs/opensource/managing-aws-organizations-using-the-open-source-org-formation-tool-part-1/0).
+This example is based on [Managing AWS Organizations using the open source org-formation tool — Part 2
+](https://aws.amazon.com/blogs/opensource/managing-aws-organizations-using-the-open-source-org-formation-tool-part-2/).
+
+## Enable AWS Organizations
+
+@TODO
 
 From your Cloud9 Terminal, run the following commands: 
 
@@ -10,30 +15,22 @@ From your Cloud9 Terminal, run the following commands:
 npm i aws-organization-formation -g
 ```
 
-## Initialize an organization.yml
-
-Create an `organization.yml` file:
+## Provision a Deployment Pipeline for AWS Organizations
 
 ```
-touch organization.yml
+org-formation init-pipeline organization.yml --region us-east-1
 ```
 
-Open the **organization.yml** file and insert the contents from [organization.yml](https://raw.githubusercontent.com/PaulDuvall/csoa/master/lesson2-iam/organization.yml?token=AAMLKO464TTQORZ4IKARY7S75IZT4).
+### Add a new AWS Account to the AWS Organization
 
-Save the file.
+@todo
 
-Run this command: 
+### Reset the Root Account Password
 
-```
-org-formation init organization.yml --region us-east-1
-```
+@todo
 
-## Make changes to the organization.yml
 
-Run these commands: 
+### View the Organization
 
-```
-org-formation create-change-set organization.yml --change-set-name my-change-set
-org-formation execute-change-set my-change-set --print-stack
-```
+@todo
 

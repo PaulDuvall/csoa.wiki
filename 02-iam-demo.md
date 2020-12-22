@@ -27,6 +27,10 @@ It will launch a CloudFormation stack (called `organization-formation-build`) th
 * [AWS CodePipeline](https://console.aws.amazon.com/codepipeline/)
 * [AWS CodeBuild](https://console.aws.amazon.com/codebuild/)
 
+
+![AWS CodeBuild](https://github.com/PaulDuvall/csoa/wiki/img/csoa-2-org-formation-codebuild.png)
+
+
 ### View the Organization
 
 1. Go to [AWS Organizations](https://console.aws.amazon.com/organizations/) to view the newly provisioned AWS account. 

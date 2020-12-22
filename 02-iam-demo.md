@@ -21,7 +21,7 @@ npm i aws-organization-formation -g
 org-formation init-pipeline organization.yml --region us-east-1
 ```
 
-It will launch a CloudFormation stack that automatically provisions CodeCommit, CodePipeline, and CodeBuild resources. Once the CloudFormation stack is complete, view the provisioned AWS Developer Tools by going to each of the service links below and finding the `organization-formation` resources in each of the services. 
+It will launch a CloudFormation stack (called `organization-formation-build`) that automatically provisions CodeCommit, CodePipeline, and CodeBuild resources. Once the CloudFormation stack is complete, view the provisioned AWS Developer Tools by going to each of the service links below and finding the `organization-formation*` resources in each of the services. 
 
 * [AWS CodeCommit](https://console.aws.amazon.com/codecommit/)
 * [AWS CodePipeline](https://console.aws.amazon.com/codepipeline/)

@@ -21,6 +21,10 @@ The Audit Manager assessment begins. You will need to wait up to 24 hours to vie
 ## Provision AWS Audit Manager with CloudFormation
 * [Audit Manager Assessment](https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-auditmanager-assessment.html)
 
+```
+aws cloudformation create-stack --stack-name csoa-6-auditmanager --capabilities CAPABILITY_IAM CAPABILITY_AUTO_EXPAND --disable-rollback --template-body file://audit.yml
+```
+
 # Other Resources
 
 [Standardized Architecture for PCI DSS Compliance on AWS](https://aws.amazon.com/quickstart/architecture/compliance-pci/)

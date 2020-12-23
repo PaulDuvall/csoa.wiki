@@ -42,8 +42,31 @@ It will launch a [CloudFormation](https://console.aws.amazon.com/cloudformation/
 ## Make Changes to the AWS Organization
 
 1. Select the `organization-formation` repository in the [AWS CodeCommit](https://console.aws.amazon.com/codecommit/) console. 
-1. Edit the `organization.yml` file. 
-1. Commit the changes.
+1. Edit the `organization.yml` file by adding the code snippet below to the bottom of the file (you will want to change the values for `RootEmail` and `AccountOwnerEmail` to your email address):
+```
+MyNewAccount:
+    Type: OC::ORG::Account
+    Properties:
+      AccountName: My New Account
+      RootEmail: aws-accounts+new@myorg.com
+      SupportLevel: enterprise
+      Alias: org-newacc
+      PasswordPolicy: !Ref PasswordPolicy
+      Tags:
+        BudgetThreshold: 100
+        AccountOwnerEmail: youremail@myorg.com
+
+  PasswordPolicy:
+    Type: OC::ORG::PasswordPolicy
+    Properties:
+      MinimumPasswordLength: 12
+      RequireLowercaseCharacters: true
+      RequireNumbers: true
+      RequireSymbols: true
+      RequireUppercaseCharacters: true
+      AllowUsersToChangePassword: true
+```
+1. Commit the changes to CodeCommit.
 1. View the changes get deployed in the [AWS CodePipeline](https://console.aws.amazon.com/codepipeline/) `organization-formation` pipeline. 
 1. Go back to [AWS Organizations](https://console.aws.amazon.com/organizations/) and find the changes you made in your AWS account. 
 

@@ -32,17 +32,16 @@ It will launch a [CloudFormation](https://console.aws.amazon.com/cloudformation/
 1. Select the `organization-formation` repository in the [AWS CodeCommit](https://console.aws.amazon.com/codecommit/) console. 
 1. Edit the `organization.yml` file by adding the code snippet below to the bottom of the file (change the values for `RootEmail` and `AccountOwnerEmail` to your email address):
 ```
-MyNewAccount:
+  MyNewAccount:
     Type: OC::ORG::Account
     Properties:
-      AccountName: My New Account
-      RootEmail: aws-accounts+new@myorg.com
-      SupportLevel: enterprise
-      Alias: org-newacc
+      AccountName: csoa1-acct
+      RootEmail: YOUREMAIL+csoa1@youremaildomain.com
+      Alias: org-csoa1
       PasswordPolicy: !Ref PasswordPolicy
       Tags:
         BudgetThreshold: 100
-        AccountOwnerEmail: youremail@myorg.com
+        AccountOwnerEmail: YOUREMAIL+csoa1@youremaildomain.com
 
   PasswordPolicy:
     Type: OC::ORG::PasswordPolicy

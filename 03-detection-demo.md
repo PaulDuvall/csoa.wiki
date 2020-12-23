@@ -1,6 +1,6 @@
 # Security Hub Workshop
 
-The code in this demo is from the [AWS Security Hub Workshop](https://security-hub-workshop.awssecworkshops.com/) from AWS. 
+The code in this demo is from the [AWS Security Hub Workshop](https://security-hub-workshop.awssecworkshops.com/) authored by AWS. 
 
 ## Launch a CloudFormation Stack
 

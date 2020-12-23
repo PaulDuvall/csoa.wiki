@@ -2,13 +2,6 @@
 
 This demo is based on [Container DevSecOps with AWS CodePipeline using Hadolint and Anchore Engine](https://aws.amazon.com/blogs/containers/container-devsecops-with-aws-codepipeline-using-hadolint-and-anchore-engine/) published by AWS.
 
-https://github.com/aws-samples/amazon-ecs-fargate-workshop-dev-ops-data/tree/master/labs/fargate-dev-workshop
-
-https://container-devsecops.awssecworkshops.com/
-https://github.com/aws-samples/aws-container-devsecops-workshop
-
-https://www.slideshare.net/AmazonWebServices/integrating-security-testing-into-your-container-build-pipeline-sdd308-aws-reinforce-2019
-
 Ensure you're running in the `us-east-2` region.
 
 ```
@@ -33,3 +26,9 @@ ignored:
   - DL3007
 ```
 
+# Additional Resources
+
+* [fargate-dev-workshop](https://github.com/aws-samples/amazon-ecs-fargate-workshop-dev-ops-data/tree/master/labs/fargate-dev-workshop)
+* [aws-container-devsecops-workshop](https://container-devsecops.awssecworkshops.com/)
+* [aws-container-devsecops-workshop](https://github.com/aws-samples/aws-container-devsecops-workshop)
+* [integrating-security-testing-into-your-container-build-pipeline-sdd308-aws-reinforce-2019](https://www.slideshare.net/AmazonWebServices/integrating-security-testing-into-your-container-build-pipeline-sdd308-aws-reinforce-2019)

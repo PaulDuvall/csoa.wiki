@@ -1,6 +1,10 @@
 # Security Hub Workshop
 
-* Get the latest code from AWS Samples by running the command below. 
+The code in this demo is from the [AWS Security Hub Workshop](https://security-hub-workshop.awssecworkshops.com/) from AWS. 
+
+## Launch a CloudFormation Stack
+
+* Run the following commands to get the latest code from the AWS Security Hub Workshop.
 
 ```
 mkdir ~/environment/csoa-3
@@ -9,8 +13,7 @@ git clone https://github.com/aws-samples/aws-security-hub-workshop.git
 cd ~/environment/csoa-3/aws-security-hub-workshop/templates
 ```
 
-* Launch a CloudFormation stack by running the command below. 
-
+* Launch the CloudFormation stack by running the command below.
 
 ```
 aws cloudformation create-stack --stack-name csoa-3-securityhub --capabilities CAPABILITY_IAM CAPABILITY_AUTO_EXPAND --disable-rollback --template-body file://sechub-workshop-setup-template.json --parameters ParameterKey=EnableGuardDuty,ParameterValue="No-GuardDuty is already enabled" ParameterKey=EnableSecurityHub,ParameterValue="No-Security Hub is already enabled" ParameterKey=EnableConfig,ParameterValue="Yes-Enable Config"
@@ -18,12 +21,13 @@ aws cloudformation create-stack --stack-name csoa-3-securityhub --capabilities C
 
 ## Access Consoles
 
-After the CloudFormation stacks (main and nested stacks) are complete, go to the web consoles for Securty Hub, Config, GuardDuty, Inspector, and Secrets Manager to see the resources that were created when launching the stack. See the links below. 
+After the CloudFormation stacks (main and nested stacks) are complete, go to the web consoles for Security Hub, Config, GuardDuty, Inspector, and Secrets Manager to see the resources that were created when launching the stack. See the links below. 
 
-* [AWS Security Hub Console](https://console.aws.amazon.com/securityhub/)
-* [AWS Config Console](https://console.aws.amazon.com/config/)
-* [Amazon GuardDuty Console](https://console.aws.amazon.com/guardduty/)
-* [Amazon Inspector Console](https://console.aws.amazon.com/inspector/)
-* [AWS Secrets Manager Console](https://console.aws.amazon.com/secretsmanager/)
+* Go to the [AWS CloudFormation Console](https://console.aws.amazon.com/cloudformation/) (search for the stacks beginning with `csoa-3-`). There is one main stack and five nested stacks. These nested stacks provision the Security Hub, Config, GuardDuty, Inspector, and Secrets Manager resources.
+* Go to the [AWS Security Hub Console](https://console.aws.amazon.com/securityhub/).
+* Go to the [AWS Config Console](https://console.aws.amazon.com/config/).
+* Go to the [Amazon GuardDuty Console](https://console.aws.amazon.com/guardduty/).
+* Go to the [Amazon Inspector Console](https://console.aws.amazon.com/inspector/).
+* Go to the [AWS Secrets Manager Console](https://console.aws.amazon.com/secretsmanager/).
 
 

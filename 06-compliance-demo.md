@@ -1,7 +1,7 @@
 # AWS Audit Manager
 
 ## Use the Console
-1. Go to the [AWS Audit Manager console](https://console.aws.amazon.com/auditmanager).
+1. Go to the [AWS Audit Manager console](https://console.aws.amazon.com/auditmanager/).
 1. Enter a **Name** and **Description** (such as `csoa-` and your intitials).
 1. Select **Next step**.
 1. Select **Create a new instance for environment (EC2)**.

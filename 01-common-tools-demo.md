@@ -10,6 +10,24 @@
 1. Review best practices and select **Create environment**.
 1. Once your Cloud environment has been launched, open a new terminal in Cloud9.
 
+
+# Configure Cloud9 to use Temporary managed credentials
+1. Sign in to the [IAM console](https://console.aws.amazon.com/iam).
+1. In the navigation bar, choose **Roles**.
+1. Choose **Create role**.
+1. On the *Select type of trusted entity* page, with AWS service already chosen, for Choose the service that will use this role, choose EC2.
+1. For Select your use case, choose **EC2**.
+1. Choose **Next: Permissions**.
+1. On the *Attach permissions policies* page, in the list of policies, select the box next to **AdministratorAccess**, and then choose **Next: Review**.
+1. On the *Review* page, for Role Name, *type a name for the role* (for example my-demo-cloud9-instance-profile).
+1. Choose **Create Role**.
+1. Sign in to the [Amazon EC2 console](https://console.aws.amazon.com/ec2), at .
+1. In the navigation bar, be sure the region selector displays the AWS Region that matches the one for your environment.
+1. Choose the Running Instances link or, in the navigation pane, expand Instances, and then choose Instances.
+1. In the list of instances, choose the instance with the Name that includes your environment name.
+1. Choose **Actions**, **Security**, **Attach/Replace IAM Role**.
+1. On the **Attach/Replace IAM Role** page, for IAM role, choose the name of the role you identified or that you created in the previous procedure, and then choose **Apply**.
+
 ## Review Files
 
 * **[buildspec.yml](https://raw.githubusercontent.com/PaulDuvall/aws-compliance-workshop/master/lesson2-preventive/buildspec.yml)** - Build specification that runs from an AWS CodeBuild action in AWS CodePipeline.

@@ -24,8 +24,8 @@ aws cloudformation create-stack --stack-name csoa-3-securityhub --capabilities C
 After the CloudFormation stacks (main and nested stacks) are complete, go to the web consoles for Security Hub, Config, GuardDuty, Inspector, and Secrets Manager to see the resources that were created when launching the stack. See the links below. 
 
 * Go to the [AWS CloudFormation Console](https://console.aws.amazon.com/cloudformation/) (search for the stacks beginning with `csoa-3-`). There is one main stack and five nested stacks. These nested stacks provision the Security Hub, Config, GuardDuty, Inspector, and Secrets Manager resources.
-* Go to the [AWS Security Hub Console](https://console.aws.amazon.com/securityhub/).
-* Go to the [AWS Config Console](https://console.aws.amazon.com/config/).
+* Go to the [AWS Security Hub Console](https://console.aws.amazon.com/securityhub/) and click on the **Summary**, **Security standards**, **Insights**, **Findings**, and **Integrations** links.
+* Go to the [AWS Config Console](https://console.aws.amazon.com/config/) and click on the Conformance packs, Rules, Resources, Aggregators, Rules, Resources, Authorizations, Advanced queries, and Settings links.
 * Go to the [Amazon GuardDuty Console](https://console.aws.amazon.com/guardduty/).
 * Go to the [Amazon Inspector Console](https://console.aws.amazon.com/inspector/).
 * Go to the [AWS Secrets Manager Console](https://console.aws.amazon.com/secretsmanager/).

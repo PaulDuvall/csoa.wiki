@@ -1,6 +1,6 @@
 # Deploying AWS Organizations as Code through a Deployment Pipeline
 
-This example is based on [Managing AWS Organizations using the open source org-formation tool — Part 2
+This demo is based on [Managing AWS Organizations using the open source org-formation tool — Part 2
 ](https://aws.amazon.com/blogs/opensource/managing-aws-organizations-using-the-open-source-org-formation-tool-part-2/) published by AWS.
 
 ## Enable AWS Organizations

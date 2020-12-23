@@ -17,19 +17,45 @@ aws cloudformation create-stack --stack-name csoa-7-docker --capabilities CAPABI
 ```
 
 * Go to the [AWS CloudFormation console](https://console.aws.amazon.com/cloudformation/). 
-
-https://us-east-2.console.aws.amazon.com/codesuite/codepipeline/pipelines/container-devsecops-wksp-pipeline/view?region=us-east-2
-
-Make changes https://container-devsecops.awssecworkshops.com/01-linting/
-
+* Go to [AWS CodeCommit](https://console.aws.amazon.com/codecommit/) (repository name is `TBD`).
+* Double click on the **configurations** folder and open `buildspec_dockerfile.yml`. Add the following code and commit the changes.
 ```
-No lines are selected.
+version: 0.2
+
+phases:
+    pre_build:
+        commands:
+        - echo "Copying hadolint.yml to the application directory"
+        - cp hadolint.yml $CODEBUILD_SRC_DIR_AppSource/hadolint.yml
+        - echo "Switching to the application directory"
+        - cd $CODEBUILD_SRC_DIR_AppSource
+        - echo "Pulling the hadolint docker image"
+        - docker pull hadolint/hadolint:v1.16.2
+    build:
+        commands:
+        - echo "Build started on $(date)"
+        - echo "Scanning with Hadolint..."        
+        - result=`docker run --rm -i -v ${PWD}/hadolint.yml:/.hadolint.yaml hadolint/hadolint:v1.16.2 hadolint -f json - < Dockerfile`
+    post_build:
+        commands:
+        - echo "Lint Results:"
+        - echo $result | jq . 
+        - aws ssm put-parameter --name "codebuild-dockerfile-results" --type "String" --value "$result" --overwrite
+        - echo Build completed on `date
+```
+
+* Double click on the **configurations** folder and open `hadolint.yml`. Add the following code and commit the changes.
+```
 ignored: 
   - DL3000 
   - DL3025 
   - DL3002
   - DL3007
 ```
+
+https://us-east-2.console.aws.amazon.com/codesuite/codepipeline/pipelines/container-devsecops-wksp-pipeline/view?region=us-east-2
+
+Make changes https://container-devsecops.awssecworkshops.com/01-linting/
 
 # Additional Resources
 

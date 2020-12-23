@@ -31,15 +31,7 @@ It will launch a [CloudFormation](https://console.aws.amazon.com/cloudformation/
 ![AWS CodeBuild](https://github.com/PaulDuvall/csoa/wiki/img/csoa-2-org-formation-codebuild.png)
 
 
-### View the Organization
-
-1. Go to [AWS Organizations](https://console.aws.amazon.com/organizations/) to view the newly provisioned AWS account. 
-1. Go to the [AWS Website](https://aws.amazon.com/) and click the **Sign In to the Console** button.
-1. With the **Root User** radio button selected, enter the **RootEmail** you entered in the `organization.yml` file.
-1. Click on the **Forgot Password** link. AWS will automatically send you an email to the address provided. 
-1. In your email, click on the  _Confirm Password_ link. This will bring you to an AWS page to create a password and setup your account. 
-
-## Make Changes to the AWS Organization
+## Add a new Member AWS Account to the AWS Organization
 
 1. Select the `organization-formation` repository in the [AWS CodeCommit](https://console.aws.amazon.com/codecommit/) console. 
 1. Edit the `organization.yml` file by adding the code snippet below to the bottom of the file (change the values for `RootEmail` and `AccountOwnerEmail` to your email address):
@@ -68,8 +60,15 @@ MyNewAccount:
 ```
 1. Commit the changes to CodeCommit.
 1. View the changes get deployed in the [AWS CodePipeline](https://console.aws.amazon.com/codepipeline/) `organization-formation` pipeline. 
-1. Go back to [AWS Organizations](https://console.aws.amazon.com/organizations/) and find the changes you made in your AWS account. 
+1. Go back to [AWS Organizations](https://console.aws.amazon.com/organizations/) and find the new AWS Account you have configured to be added in your AWS Organization.
 
+### View the Organization
+
+1. Go to [AWS Organizations](https://console.aws.amazon.com/organizations/) to view the newly provisioned AWS account. 
+1. Go to the [AWS Website](https://aws.amazon.com/) and click the **Sign In to the Console** button.
+1. With the **Root User** radio button selected, enter the **RootEmail** you entered in the `organization.yml` file.
+1. Click on the **Forgot Password** link. AWS will automatically send you an email to the address provided. 
+1. In your email, click on the  _Confirm Password_ link. This will bring you to an AWS page to create a password and setup your account. Change your password. 
 
 # Delete CloudFormation Stacks
 

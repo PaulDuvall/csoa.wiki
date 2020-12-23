@@ -5,7 +5,7 @@ This example is based on [Managing AWS Organizations using the open source org-f
 
 ## Enable AWS Organizations
 
-To begin, go to [AWS Organizations](https://console.aws.amazon.com/organizations/) and enable it for your AWS Account. 
+To begin, go to [AWS Organizations](https://console.aws.amazon.com/organizations/) and enable Organizations for your AWS Account. 
 
 From your [Cloud9](https://console.aws.amazon.com/cloud9/) terminal, run the following commands: 
 

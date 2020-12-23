@@ -25,7 +25,7 @@
 1. In the navigation bar, be sure the region selector displays the AWS Region that matches the one for your environment.
 1. Choose the **Running Instances** link or, in the navigation pane, expand **Instances**, and then choose **Instances**.
 1. In the list of instances, choose the instance with the Name that includes your environment name.
-1. Choose **Actions**, **Security**, **Attach/Replace IAM Role**.
+1. Choose **Actions**, **Security**, **Modify IAM Role**, find the IAM Role you created earlier and choose **Save**.
 1. On the **Attach/Replace IAM Role** page, for IAM role, choose the name of the role you identified or that you created in the previous procedure, and then choose **Apply**.
 
 ## Review Files

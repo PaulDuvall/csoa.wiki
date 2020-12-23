@@ -1,7 +1,7 @@
 # Deploying AWS Organizations as Code through a Deployment Pipeline
 
 This example is based on [Managing AWS Organizations using the open source org-formation tool — Part 2
-](https://aws.amazon.com/blogs/opensource/managing-aws-organizations-using-the-open-source-org-formation-tool-part-2/).
+](https://aws.amazon.com/blogs/opensource/managing-aws-organizations-using-the-open-source-org-formation-tool-part-2/) published by AWS.
 
 ## Enable AWS Organizations
 
@@ -46,6 +46,15 @@ It will launch a [CloudFormation](https://console.aws.amazon.com/cloudformation/
 1. Commit the changes.
 1. View the changes get deployed in the [AWS CodePipeline](https://console.aws.amazon.com/codepipeline/) `organization-formation` pipeline. 
 1. Go back to [AWS Organizations](https://console.aws.amazon.com/organizations/) and find the changes you made in your AWS account. 
+
+
+# Delete CloudFormation Stacks
+
+* Once you've completed the demo, delete the CloudFormation stack with the command below. 
+
+```
+aws cloudformation delete-stack --stack-name organization-formation-build
+```
 
 
 

@@ -1,6 +1,7 @@
-[Amazon VPC Quick Start Reference Deployment](https://github.com/aws-quickstart/quickstart-aws-vpc)
-
 # Amazon VPC QuickStart
+
+The code in this demo is from the [Amazon VPC Quick Start Reference Deployment](https://github.com/aws-quickstart/quickstart-aws-vpc)
+
 
 * Run the following commands to get the latest code from the Amazon VPC QuickStart.
 

@@ -27,10 +27,6 @@ It will launch a [CloudFormation](https://console.aws.amazon.com/cloudformation/
 * [AWS CodePipeline](https://console.aws.amazon.com/codepipeline/)
 * [AWS CodeBuild](https://console.aws.amazon.com/codebuild/)
 
-
-![AWS CodeBuild](https://github.com/PaulDuvall/csoa/wiki/img/csoa-2-org-formation-codebuild.png)
-
-
 ## Add a new Member AWS Account to the AWS Organization
 
 1. Select the `organization-formation` repository in the [AWS CodeCommit](https://console.aws.amazon.com/codecommit/) console. 

@@ -2,12 +2,15 @@
 
 This demo is based on [Container DevSecOps with AWS CodePipeline using Hadolint and Anchore Engine](https://aws.amazon.com/blogs/containers/container-devsecops-with-aws-codepipeline-using-hadolint-and-anchore-engine/) published by AWS.
 
-Ensure you're running in the `us-east-2` region.
+* Go to the [AWS Console](https://console.aws.amazon.com/console/home) and choose `us-east-2` in the Region selector. The demo only works in **us-east-2**.
+* Go to the [AWS CloudShell Console](https://console.aws.amazon.com/cloudshell/home?region=us-east-2#) and enter the following commands:
 
 ```
 git clone https://github.com/aws-samples/aws-container-devsecops-workshop.git
 cd aws-container-devsecops-workshop
 ```
+
+Now, run the commands to launch the CloudFormation stack.
 
 ```
 aws cloudformation create-stack --stack-name csoa-7-docker --capabilities CAPABILITY_IAM CAPABILITY_AUTO_EXPAND CAPABILITY_NAMED_IAM --disable-rollback --template-body file://container-devsecops-workshop.yml

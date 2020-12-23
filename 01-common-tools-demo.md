@@ -31,6 +31,8 @@
 1. Choose **Actions**, **Security**, **Modify IAM Role**.
 1. On the **Modify IAM Role** page, for IAM role, choose the name of the role you identified or that you created in the previous procedure, and then choose **Save**.
 
+# Provision Deployment Pipeline for Preventative Checks
+
 ## Review Files
 
 * **[buildspec.yml](https://raw.githubusercontent.com/PaulDuvall/aws-compliance-workshop/master/lesson2-preventive/buildspec.yml)** - Build specification that runs from an AWS CodeBuild action in AWS CodePipeline.

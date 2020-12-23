@@ -12,6 +12,9 @@
 
 
 # Configure Cloud9 to use Temporary managed credentials
+1. From your [Cloud9](https://console.aws.amazon.com/cloud9/) environment, go to Preferences (the gear icon).
+1. Scroll and choose **AWS Settings**.
+1. Deselect the toggle for **AWS Managed temporary credentials**.
 1. Sign in to the [IAM console](https://console.aws.amazon.com/iam).
 1. In the navigation bar, choose **Roles**.
 1. Choose **Create role**.

@@ -23,9 +23,9 @@ org-formation init-pipeline organization.yml --region us-east-1
 
 It will launch a [CloudFormation](https://console.aws.amazon.com/cloudformation/) stack (called `organization-formation-build`) that automatically provisions CodeCommit, CodePipeline, and CodeBuild resources. Once the CloudFormation stack is complete, view the provisioned AWS Developer Tools by going to each of the service links below and finding the `organization-formation*` resources in each of the services. 
 
-* [AWS CodeCommit](https://console.aws.amazon.com/codecommit/)
-* [AWS CodePipeline](https://console.aws.amazon.com/codepipeline/)
-* [AWS CodeBuild](https://console.aws.amazon.com/codebuild/)
+* Go to [AWS CodeCommit](https://console.aws.amazon.com/codecommit/) (repository name is `organization-formation`).
+* Go to [AWS CodePipeline](https://console.aws.amazon.com/codepipeline/) (pipeline name is `orgformation-pipeline`).
+* Go to [AWS CodeBuild](https://console.aws.amazon.com/codebuild/) (build project name is `orgformation-build`).
 
 ## Add a new Member AWS Account to the AWS Organization
 

@@ -21,7 +21,7 @@
 1. On the *Attach permissions policies* page, in the list of policies, select the box next to **AdministratorAccess**, and then choose **Next: Review**.
 1. On the *Review* page, for Role Name, *type a name for the role* (for example my-demo-cloud9-instance-profile).
 1. Choose **Create Role**.
-1. Sign in to the [Amazon EC2 console](https://console.aws.amazon.com/ec2), at .
+1. Sign in to the [Amazon EC2 console](https://console.aws.amazon.com/ec2).
 1. In the navigation bar, be sure the region selector displays the AWS Region that matches the one for your environment.
 1. Choose the Running Instances link or, in the navigation pane, expand Instances, and then choose Instances.
 1. In the list of instances, choose the instance with the Name that includes your environment name.

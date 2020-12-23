@@ -31,3 +31,13 @@ After the CloudFormation stacks (main and nested stacks) are complete, go to the
 * Go to the [AWS Secrets Manager Console](https://console.aws.amazon.com/secretsmanager/).
 
 
+# Delete CloudFormation Stacks
+
+
+* Once finished reviewing, delete the CloudFormation stacks with the command below.
+
+```
+aws cloudformation delete-stack --stack-name csoa-3-securityhub
+```
+
+

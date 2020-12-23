@@ -13,7 +13,7 @@
 ## Review Files
 
 * **[buildspec.yml](https://raw.githubusercontent.com/PaulDuvall/aws-compliance-workshop/master/lesson2-preventive/buildspec.yml)** - Build specification that runs from an AWS CodeBuild action in AWS CodePipeline.
-* **[csoa-cfn-nag-pipeline.yml](https://raw.githubusercontent.com/PaulDuvall/aws-compliance-workshop/master/lesson2-preventive/ccoa-2-cfn-nag-pipeline.yml)** - CloudFormation template that provisions AWS CodePipeline and associated resources to run the cfn_nag security static analysis tool as part of the deployment pipeline.
+* **[csoa-1-cfn-nag-pipeline.yml](https://raw.githubusercontent.com/PaulDuvall/aws-compliance-workshop/master/lesson2-preventive/ccoa-2-cfn-nag-pipeline.yml)** - CloudFormation template that provisions AWS CodePipeline and associated resources to run the cfn_nag security static analysis tool as part of the deployment pipeline.
 * **[volume-encrypted.yml](https://raw.githubusercontent.com/PaulDuvall/aws-compliance-workshop/master/lesson2-preventive/volume-encrypted.yml)** - CloudFormation template that provisions an _encrypted_ EBS Volume.
 * **[volume.yml](https://raw.githubusercontent.com/PaulDuvall/aws-compliance-workshop/master/lesson2-preventive/volume.yml)** - CloudFormation template that provisions an _unencrypted_ EBS Volume.
 
@@ -32,7 +32,7 @@ Create empty source files:
 
 ```
 touch buildspec.yml
-touch csoa-cfn-nag-pipeline.yml
+touch csoa-1-cfn-nag-pipeline.yml
 touch volume-encrypted.yml
 touch volume.yml
 ```
@@ -41,7 +41,7 @@ Save the files.
 1. Copy the contents from **[buildspec.yml](https://raw.githubusercontent.com/PaulDuvall/aws-compliance-workshop/master/lesson2-preventive/buildspec.yml)** to your local **buildspec.yml** file in Cloud9 and save it. 
 1. Copy the contents from **[volume.yml](https://raw.githubusercontent.com/PaulDuvall/aws-compliance-workshop/master/lesson2-preventive/volume.yml)** to your local **volume.yml** file in Cloud9 and save it. 
 1. Copy the contents from **[volume-encrypted.yml](https://raw.githubusercontent.com/PaulDuvall/aws-compliance-workshop/master/lesson2-preventive/volume-encrypted.yml)** to your local **volume-encrypted.yml** file in Cloud9 and save it. 
-1. Copy the source contents from the [csoa-cfn-nag-pipeline.yml](https://raw.githubusercontent.com/PaulDuvall/aws-compliance-workshop/master/lesson2-preventive/ccoa-2-cfn-nag-pipeline.yml) file and save it to your local file in your Cloud9 environment called **csoa-cfn-nag-pipeline.yml**. This CloudFormation template provisions a deployment pipeline that runs preventive checks via cfn_nag.
+1. Copy the source contents from the [csoa-1-cfn-nag-pipeline.yml](https://raw.githubusercontent.com/PaulDuvall/aws-compliance-workshop/master/lesson2-preventive/ccoa-2-cfn-nag-pipeline.yml) file and save it to your local file in your Cloud9 environment called **csoa-1-cfn-nag-pipeline.yml**. This CloudFormation template provisions a deployment pipeline that runs preventive checks via cfn_nag.
 
 ## Launch the CloudFormation stack from the CLI
 
@@ -54,16 +54,16 @@ aws s3 sync ~/environment/csoa-lesson1 s3://csoa-1-$(aws sts get-caller-identity
 From your Cloud9 terminal, type the following (replacing `you@example.com`):
 
 ```
-aws cloudformation create-stack --stack-name csoa-cfn-nag-pipeline --template-body file:///home/ec2-user/environment/csoa-lesson1/csoa-cfn-nag-pipeline.yml --parameters ParameterKey=EmailAddress,ParameterValue=you@example.com ParameterKey=CodeCommitS3Bucket,ParameterValue=csoa-1-$(aws sts get-caller-identity --output text --query 'Account') ParameterKey=CodeCommitS3Key,ParameterValue=csoa-lesson1-examples.zip --capabilities CAPABILITY_NAMED_IAM --disable-rollback
+aws cloudformation create-stack --stack-name csoa-1-cfn-nag-pipeline --template-body file:///home/ec2-user/environment/csoa-lesson1/csoa-1-cfn-nag-pipeline.yml --parameters ParameterKey=EmailAddress,ParameterValue=you@example.com ParameterKey=CodeCommitS3Bucket,ParameterValue=csoa-1-$(aws sts get-caller-identity --output text --query 'Account') ParameterKey=CodeCommitS3Key,ParameterValue=csoa-lesson1-examples.zip --capabilities CAPABILITY_NAMED_IAM --disable-rollback
 ```
 
 ## Check the status
 
 From your Cloud9 terminal, type the following:
 
-```aws cloudformation describe-stacks --stack-name csoa-cfn-nag-pipeline```
+```aws cloudformation describe-stacks --stack-name csoa-1-cfn-nag-pipeline```
 
-View the [CodeCommit repo](https://us-east-1.console.aws.amazon.com/codesuite/codecommit/repositories/csoa-cfn-nag-pipeline/browse?region=us-east-1)
+View the [CodeCommit repo](https://us-east-1.console.aws.amazon.com/codesuite/codecommit/repositories/csoa-1-cfn-nag-pipeline/browse?region=us-east-1)
 
 ## Launch Pipeline
 
@@ -76,6 +76,15 @@ View the [CodeCommit repo](https://us-east-1.console.aws.amazon.com/codesuite/co
 1. Go to the [CodeCommit repo](https://us-east-1.console.aws.amazon.com/codesuite/codecommit/repositories/cfn-nag-pipeline/browse?region=us-east-1).
 2. Open `buildspec.yml` and change from `volume.yml` to `volume-encrypted.yml` and commit the changes.
 3. Go back to the [pipeline](https://console.aws.amazon.com/codesuite/codepipeline/pipelines?region=us-east-1) you created and watch the change.
+
+# Delete CloudFormation Stack
+
+* Once finished reviewing, delete the CloudFormation stack with the command below. 
+
+```
+aws cloudformation delete-stack --stack-name csoa-1-cfn-nag-pipeline
+
+```
 
 ## Other Resources
 * [Integrating AWS CloudFormation Guard into CI/CD pipelines](https://aws.amazon.com/blogs/devops/integrating-aws-cloudformation-guard/)

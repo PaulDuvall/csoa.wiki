@@ -1,14 +1,22 @@
 # AWS Audit Manager
 
-## Use the Console
+## Create an Assessment with the Console
 1. From your [Cloud9](https://console.aws.amazon.com/cloud9/) terminal and type: `aws s3 mb s3://csoa-6-$(aws sts get-caller-identity --output text --query 'Account')`.
 1. Go to the [AWS Audit Manager console](https://console.aws.amazon.com/auditmanager/home).
 1. Click the **Launch AWS Audit Manager** button.
 1. Click the **Create assessment** button.
 1. Enter a name in the **Assessment name** field (e.g. `csoa-6`).
 1. Select the **csoa-6-ACCOUNTID** S3 bucket you created from the AWS CLI.
-1. Leave the Cost-saving setting at the *After 30-minute (default)*.
+1. In the **Framework** section, enter `AWS Audit Manager Sample Framework`.
+1. Click the **Next** button.
+1. From the **AWS accounts** pane, choose your current AWS account and click **Next**.
+1. From the **AWS services** pane, select the top checkbox that chooses all AWS services and click **Next**.
+1. From the **Audit owners** pane, select your user and click **Next**.
+1. From the **Review and create** pane, review your selections and click the **Create assessment** button.
 
+The Audit Manager assessment begins. You will need to wait up to 24 hours to view collected evidence.
+
+1. Review the various components in the AWS Audit Manager console. 
 
 ## Provision AWS Audit Manager with CloudFormation
 * [Audit Manager Assessment](https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-auditmanager-assessment.html)

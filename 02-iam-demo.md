@@ -42,7 +42,7 @@ It will launch a [CloudFormation](https://console.aws.amazon.com/cloudformation/
 ## Make Changes to the AWS Organization
 
 1. Select the `organization-formation` repository in the [AWS CodeCommit](https://console.aws.amazon.com/codecommit/) console. 
-1. Edit the `organization.yml` file by adding the code snippet below to the bottom of the file (you will want to change the values for `RootEmail` and `AccountOwnerEmail` to your email address):
+1. Edit the `organization.yml` file by adding the code snippet below to the bottom of the file (change the values for `RootEmail` and `AccountOwnerEmail` to your email address):
 ```
 MyNewAccount:
     Type: OC::ORG::Account
@@ -78,8 +78,3 @@ MyNewAccount:
 ```
 aws cloudformation delete-stack --stack-name organization-formation-build
 ```
-
-
-
-
-

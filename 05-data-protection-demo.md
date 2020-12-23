@@ -22,7 +22,7 @@ aws cloudformation create-stack --stack-name csoa-5-macie-demo \
 
 * Ensure the CloudFormation stack is complete by going to the [AWS CloudFormation Console](https://console.aws.amazon.com/cloudformation/).
 * Then, go to the [Amazon Macie Console](https://console.aws.amazon.com/macie/) and click on **Findings** to see the sensitive data found by Macie. 
-* Once finished reviewing, delete the CloudFormation stack with the command below.
+* Once you've completed the demo, delete the CloudFormation stack with the command below.
 
 ```
 aws cloudformation delete-stack --stack-name csoa-5-macie-demo

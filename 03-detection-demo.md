@@ -34,7 +34,7 @@ After the CloudFormation stacks (main and nested stacks) are complete, go to the
 # Delete CloudFormation Stacks
 
 
-* Once your review is complete, delete the CloudFormation stacks with the command below.
+* Once you've completed the demo, delete the CloudFormation stacks with the command below.
 
 ```
 aws cloudformation delete-stack --stack-name csoa-3-securityhub

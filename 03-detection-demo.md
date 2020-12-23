@@ -3,10 +3,10 @@
 * Get the latest code from AWS Samples by running the command below. 
 
 ```
-mkdir security-hub
-cd security-hub
+mkdir ~/environment/csoa-3
+cd ~/environment/csoa-3
 git clone https://github.com/aws-samples/aws-security-hub-workshop.git
-cd aws-security-hub-workshop/templates
+cd ~/environment/csoa-3/aws-security-hub-workshop/templates
 ```
 
 * Launch a CloudFormation stack by running the command below. 

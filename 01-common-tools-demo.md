@@ -1,7 +1,7 @@
 # Setup AWS Cloud9
 
 1. Go to the [AWS Cloud9 console](https://us-east-1.console.aws.amazon.com/cloud9/) and select **Create environment**.
-1. Enter a **Name** and **Description**.
+1. Enter a **Name** and **Description** (such as `csoa-` and your intitials).
 1. Select **Next step**.
 1. Select **Create a new instance for environment (EC2)**.
 1. Select **t2.micro**.

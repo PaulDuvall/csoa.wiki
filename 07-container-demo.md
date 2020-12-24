@@ -1,6 +1,6 @@
 # Deploying Container Security Checks in a Pipeline
 
-This demo is based on [Container DevSecOps with AWS CodePipeline using Hadolint and Anchore Engine](https://aws.amazon.com/blogs/containers/container-devsecops-with-aws-codepipeline-using-hadolint-and-anchore-engine/) published by AWS.
+This demo is based on [Container DevSecOps with AWS CodePipeline using Hadolint and Anchore Engine](https://aws.amazon.com/blogs/containers/container-devsecops-with-aws-codepipeline-using-hadolint-and-anchore-engine/) published by AWS. [Hadolint](https://github.com/hadolint/hadolint) is an open source Dockerfile linter that helps you adhere to best practices when writing Docker files. [Anchore Engine](https://github.com/anchore/anchore-engine) is an open source tool that performs automated container image validation and certification.
 
 * Go to the [AWS Console](https://console.aws.amazon.com/console/home) and choose `us-east-2` in the Region selector. The demo only works in **us-east-2**.
 * Go to the [AWS CloudShell Console](https://console.aws.amazon.com/cloudshell/home?region=us-east-2#) and enter the following commands:

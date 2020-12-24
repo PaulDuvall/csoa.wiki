@@ -45,8 +45,24 @@ phases:
         - echo Build completed on `date
 ```
 
-* Go back to [AWS CodePipeline](https://console.aws.amazon.com/codepipeline/) and choose the `container-devsecops-wksp-pipeline` pipeline to see it pickup the new commit changes and run the pipeline.  
+* Go back to [AWS CodePipeline](https://console.aws.amazon.com/codepipeline/) and choose the `container-devsecops-wksp-pipeline` pipeline and click the **Release Change** button.
+* You should receive an error in CodeBuild that looks something like this: 
+```
+It should contain one of the keys 'ignored' or 'trustedRegistries'. For example:
 
+ignored:
+    - DL3000
+    - SC1099
+
+
+The key 'trustedRegistries' should contain the names of the allowed docker registries:
+
+allowedRegistries:
+    - docker.io
+    - my-company.com
+
+Error in $: expected record (:*:), encountered Null
+```
 * Double click on the **configurations** folder and open `hadolint.yml`. Add the following code and commit the changes.
 ```
 ignored: 

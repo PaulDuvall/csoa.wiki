@@ -128,7 +128,10 @@ Add the code snippet below to the `secrets_config.json` file and commit the file
     "Password in URL": "[a-zA-Z]{3,10}://[^/\\s:@]{3,20}:[^/\\s:@]{3,20}@.{1,100}[\"'\\s]"
 }
 ```
+* Go back to [AWS CodePipeline](https://console.aws.amazon.com/codepipeline/) and choose the `container-devsecops-wksp-pipeline` pipeline and click the **Release Change** button. It will fail the `StaticAnalysis-Secrets` stage.
+* Go back to [AWS CodeCommit](https://console.aws.amazon.com/codecommit/) but choose the `container-devsecops-wksp-app` repository. Edit the index.py and remove the `access key` line and commit the changes. 
 * Go back to [AWS CodePipeline](https://console.aws.amazon.com/codepipeline/) and choose the `container-devsecops-wksp-pipeline` pipeline and click the **Release Change** button.
+
 
 As it go through the actions in the pipeline, it will perform static analysis via Hadolint, check for any secrets that have been commited to the source code repository using trufflehog, look for any vulnerabilities via Anchore Engine, and publish the container image to ECR.
 

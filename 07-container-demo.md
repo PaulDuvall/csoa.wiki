@@ -42,7 +42,7 @@ phases:
         - echo "Lint Results:"
         - echo $result | jq . 
         - aws ssm put-parameter --name "codebuild-dockerfile-results" --type "String" --value "$result" --overwrite
-        - echo Build completed on `date
+        - echo Build completed on `date`
 ```
 
 * Go back to [AWS CodePipeline](https://console.aws.amazon.com/codepipeline/) and choose the `container-devsecops-wksp-pipeline` pipeline and click the **Release Change** button.

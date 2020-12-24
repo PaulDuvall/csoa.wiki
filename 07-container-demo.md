@@ -73,7 +73,39 @@ ignored:
   - DL3002
   - DL3007
 ```
+
+
+While you're doing this, modify the `buildspec_secrets.yml` file with the code snippet below and commit your changes to CodeCommit.
+
+```
+version: 0.2
+
+phases:
+  pre_build:
+    commands:
+    - echo "Setting CodeCommit Credentials"
+    - git config --global credential.helper '!aws codecommit credential-helper $@'
+    - git config --global credential.UseHttpPath true
+    - echo "Copying secrets_config.json to the application directory"
+    - cp secrets_config.json $CODEBUILD_SRC_DIR_AppSource/secrets_config.json
+    - echo "Switching to the application directory"
+    - echo "Installing truffleHog"
+    - which pip3 && pip3 --version
+    - which python3 && python3 --version
+    - pip3 install 'truffleHog>=2.1.0,<3.0'
+  build:
+    commands:
+    - echo "Build started on $(date)"
+    - echo "Scanning with truffleHog..."
+    - trufflehog --regex --rules secrets_config.json --entropy=False "$APP_REPO_URL"
+  post_build:
+    commands:
+    - echo "Build completed on $(date)"
+```
+
 * Go back to [AWS CodePipeline](https://console.aws.amazon.com/codepipeline/) and choose the `container-devsecops-wksp-pipeline` pipeline and click the **Release Change** button.
+
+As it go through the actions in the pipeline, it will perform static analysis via Hadolint, check for any secrets that have been commited to the source code repository using trufflehog, look for any vulnerabilities via Anchore Engine, and publish the container image to ECR.
 
 # Additional Resources
 

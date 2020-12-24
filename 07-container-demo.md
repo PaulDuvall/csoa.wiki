@@ -18,7 +18,7 @@ aws cloudformation create-stack --stack-name csoa-7-docker --capabilities CAPABI
 
 * Go to the [AWS CloudFormation console](https://console.aws.amazon.com/cloudformation/). The main stack (`csoa-7-docker` creates several nested stacks (`csoa-7-docker-AnchoreVpcStack-GENERATEDID`, `csoa-7-docker-AnchoreStack-GENERATEDID`, `aws-cloud9-container-devsecops-wksp-ide-GENERATEDID`, and `csoa-7-docker-InitialPipeline-GENERATEDID`). It takes about 10 minutes to launch all of the stacks. 
 * Once the CloudFormation stacks are complete, go to [AWS CodePipeline](https://console.aws.amazon.com/codepipeline/) and choose the `container-devsecops-wksp-pipeline` pipeline. Note that the `Validation` CodeBuild action in the `StaticAnalysis-DockerfileConfiguration` stage has failed. This is because there's no populated buildspec file.  
-* Next, go to [AWS CodeCommit](https://console.aws.amazon.com/codecommit/) and choose the `container-devsecops-wksp-config` repository).
+* Next, go to [AWS CodeCommit](https://console.aws.amazon.com/codecommit/) and choose the `container-devsecops-wksp-config` repository.
 * Double click on the `buildspec_dockerfile.yml` file and add the following code and commit the changes:
 ```
 version: 0.2
@@ -63,7 +63,9 @@ allowedRegistries:
 
 Error in $: expected record (:*:), encountered Null
 ```
-* Double click on the **configurations** folder and open `hadolint.yml`. Add the following code and commit the changes.
+
+* Go back to [AWS CodeCommit](https://console.aws.amazon.com/codecommit/) and choose the `container-devsecops-wksp-config` repository again.
+* Open `hadolint.yml` and replace it with the following code snippet and commit the changes.
 ```
 ignored: 
   - DL3000 
@@ -72,13 +74,10 @@ ignored:
   - DL3007
 ```
 
-https://us-east-2.console.aws.amazon.com/codesuite/codepipeline/pipelines/container-devsecops-wksp-pipeline/view?region=us-east-2
-
-Make changes https://container-devsecops.awssecworkshops.com/01-linting/
-
 # Additional Resources
 
 * [fargate-dev-workshop](https://github.com/aws-samples/amazon-ecs-fargate-workshop-dev-ops-data/tree/master/labs/fargate-dev-workshop)
 * [aws-container-devsecops-workshop](https://container-devsecops.awssecworkshops.com/)
 * [aws-container-devsecops-workshop](https://github.com/aws-samples/aws-container-devsecops-workshop)
 * [integrating-security-testing-into-your-container-build-pipeline-sdd308-aws-reinforce-2019](https://www.slideshare.net/AmazonWebServices/integrating-security-testing-into-your-container-build-pipeline-sdd308-aws-reinforce-2019)
+* Make changes https://container-devsecops.awssecworkshops.com/01-linting/

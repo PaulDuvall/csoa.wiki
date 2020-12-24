@@ -73,6 +73,7 @@ ignored:
   - DL3002
   - DL3007
 ```
+* Go back to [AWS CodePipeline](https://console.aws.amazon.com/codepipeline/) and choose the `container-devsecops-wksp-pipeline` pipeline and click the **Release Change** button.
 
 # Additional Resources
 

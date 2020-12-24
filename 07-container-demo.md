@@ -16,9 +16,10 @@ Now, run the commands to launch the CloudFormation stack.
 aws cloudformation create-stack --stack-name csoa-7-docker --capabilities CAPABILITY_IAM CAPABILITY_AUTO_EXPAND CAPABILITY_NAMED_IAM --disable-rollback --template-body file://container-devsecops-workshop.yml
 ```
 
-* Go to the [AWS CloudFormation console](https://console.aws.amazon.com/cloudformation/). The main stack (`csoa-7-docker` creates several nested stacks (`csoa-7-docker-AnchoreVpcStack-GENERATEDID`, `csoa-7-docker-AnchoreStack-GENERATEDID`, `aws-cloud9-container-devsecops-wksp-ide-GENERATEDID`, and `csoa-7-docker-InitialPipeline-GENERATEDID`). It takes about @todo minutes to launch all of the stacks. 
-* Once the CloudFormation stacks are complete, go to [AWS CodeCommit](https://console.aws.amazon.com/codecommit/) (repository name is `TBD`).
-* Double click on the **configurations** folder and open `buildspec_dockerfile.yml`. Add the following code and commit the changes.
+* Go to the [AWS CloudFormation console](https://console.aws.amazon.com/cloudformation/). The main stack (`csoa-7-docker` creates several nested stacks (`csoa-7-docker-AnchoreVpcStack-GENERATEDID`, `csoa-7-docker-AnchoreStack-GENERATEDID`, `aws-cloud9-container-devsecops-wksp-ide-GENERATEDID`, and `csoa-7-docker-InitialPipeline-GENERATEDID`). It takes about 10 minutes to launch all of the stacks. 
+* Once the CloudFormation stacks are complete, go to [AWS CodePipeline](https://console.aws.amazon.com/codepipeline/) and choose the `container-devsecops-wksp-pipeline` pipeline). Note that the `Validation` CodeBuild action in the `StaticAnalysis-DockerfileConfiguration` stage has failed. This is because there's no populated buildspec file.  
+* Next, go to [AWS CodeCommit](https://console.aws.amazon.com/codecommit/) and choose the `container-devsecops-wksp-config` repository).
+* Double click on the `buildspec_dockerfile.yml` file and add the following code and commit the changes:
 ```
 version: 0.2
 

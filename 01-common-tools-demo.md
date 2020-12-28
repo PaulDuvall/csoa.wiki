@@ -46,9 +46,9 @@
 From your AWS Cloud9 terminal, type the following to setup your directory structure:
 
 ```
-mkdir ~/environment/csoa-lesson1
+mkdir ~/environment/csoa-1
 aws s3 mb s3://csoa-1-$(aws sts get-caller-identity --output text --query 'Account')
-cd ~/environment/csoa-lesson1
+cd ~/environment/csoa-1
 ```
 
 Create empty source files:
@@ -69,15 +69,15 @@ Save the files.
 ## Launch the CloudFormation stack from the CLI
 
 ```
-cd ~/environment/csoa-lesson1
-zip csoa-lesson1-examples.zip *.*
-aws s3 sync ~/environment/csoa-lesson1 s3://csoa-1-$(aws sts get-caller-identity --output text --query 'Account')
+cd ~/environment/csoa-1
+zip csoa-1-examples.zip *.*
+aws s3 sync ~/environment/csoa-1 s3://csoa-1-$(aws sts get-caller-identity --output text --query 'Account')
 ```
 
 From your Cloud9 terminal, type the following (replacing `you@example.com`):
 
 ```
-aws cloudformation create-stack --stack-name csoa-1-cfn-nag-pipeline --template-body file:///home/ec2-user/environment/csoa-lesson1/csoa-1-cfn-nag-pipeline.yml --parameters ParameterKey=EmailAddress,ParameterValue=you@example.com ParameterKey=CodeCommitS3Bucket,ParameterValue=csoa-1-$(aws sts get-caller-identity --output text --query 'Account') ParameterKey=CodeCommitS3Key,ParameterValue=csoa-lesson1-examples.zip --capabilities CAPABILITY_NAMED_IAM --disable-rollback
+aws cloudformation create-stack --stack-name csoa-1-cfn-nag-pipeline --template-body file:///home/ec2-user/environment/csoa-1/csoa-1-cfn-nag-pipeline.yml --parameters ParameterKey=EmailAddress,ParameterValue=you@example.com ParameterKey=CodeCommitS3Bucket,ParameterValue=csoa-1-$(aws sts get-caller-identity --output text --query 'Account') ParameterKey=CodeCommitS3Key,ParameterValue=csoa-1-examples.zip --capabilities CAPABILITY_NAMED_IAM --disable-rollback
 ```
 
 ## Check the status

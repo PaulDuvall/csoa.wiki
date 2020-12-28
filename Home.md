@@ -9,7 +9,7 @@ Category | Services | Example
 **Lesson 2: Identity and Access Management** | AWS IAM, AWS SSO, Amazon Cognito, AWS Directory Service, AWS Resource Access Manager, AWS Organizations | [Deploying AWS Organizations as Code](./02-iam-demo)
 **Lesson 3: Detection & Incident Response** | AWS Security Hub, Amazon GuardDuty, Amazon Inspector, AWS Config, Amazon Detective, CloudEndure Disaster Recovery, AWS IoT Device Defender, AWS CloudTrail| [Deploying AWS Security Hub, Config Console, GuardDuty, Inspector, and Secrets Manager as Code](./03-detection-demo)
 **Lesson 4: Infrastructure Protection** | AWS Shield, AWS WAF, AWS Firewall Manager, Amazon VPC | [Amazon VPC QuickStart](./04-infrastructure-protection-demo)
-**Lesson 5: Data Protection** | Amazon Macie, AWS KMS, AWS CloudHSM, AWS Certificate Manager, AWS Secrets Manager | [Amazon Macie Demo](./05-data-protection-demo)
+**Lesson 5: Data Protection** | Amazon Macie, AWS KMS, AWS CloudHSM, AWS Certificate Manager, AWS Secrets Manager | [Amazon Macie](./05-data-protection-demo)
 **Lesson 6: Compliance** | AWS Artifact, AWS Audit Manager | [Running AWS Audit Manager](./06-compliance-demo)
 **Lesson 7: Container Security** | Hadolint, Anchore Engine | [Container DevSecOps with AWS CodePipeline using Hadolint and Anchore Engine](./07-container-demo)
 

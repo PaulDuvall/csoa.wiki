@@ -27,4 +27,5 @@ aws cloudformation create-stack --stack-name csoa-6-auditmanager --capabilities 
 
 # Other Resources
 
+# [AWS Audit Manager Simplifies Audit Preparation](https://aws.amazon.com/blogs/aws/aws-audit-manager-simplifies-audit-preparation/)
 [Standardized Architecture for PCI DSS Compliance on AWS](https://aws.amazon.com/quickstart/architecture/compliance-pci/)

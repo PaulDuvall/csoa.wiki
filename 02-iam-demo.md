@@ -35,13 +35,13 @@ It will launch a [CloudFormation](https://console.aws.amazon.com/cloudformation/
   MyNewAccount:
     Type: OC::ORG::Account
     Properties:
-      AccountName: csoa1-acct
-      RootEmail: YOUREMAIL+csoa1@youremaildomain.com
-      Alias: org-csoa1
+      AccountName: csoa2-acct
+      RootEmail: YOUREMAIL+csoa2@youremaildomain.com
+      Alias: org-csoa2
       PasswordPolicy: !Ref PasswordPolicy
       Tags:
         BudgetThreshold: 100
-        AccountOwnerEmail: YOUREMAIL+csoa1@youremaildomain.com
+        AccountOwnerEmail: YOUREMAIL+csoa2@youremaildomain.com
 
   PasswordPolicy:
     Type: OC::ORG::PasswordPolicy

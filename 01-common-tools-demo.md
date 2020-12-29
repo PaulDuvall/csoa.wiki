@@ -89,6 +89,8 @@ From your Cloud9 terminal, type the following (replacing `you@example.com`):
 aws cloudformation create-stack --stack-name csoa-1-cfn-nag-pipeline --template-body file:///home/ec2-user/environment/csoa-1/csoa-1-cfn-nag-pipeline.yml --parameters ParameterKey=EmailAddress,ParameterValue=you@example.com ParameterKey=CodeCommitS3Bucket,ParameterValue=csoa-1-$(aws sts get-caller-identity --output text --query 'Account') ParameterKey=CodeCommitS3Key,ParameterValue=csoa-1-examples.zip --capabilities CAPABILITY_NAMED_IAM --disable-rollback
 ```
 
+It takes about 2 minutes to launch the pipeline and related resources in your AWS account. 
+
 ## Check the status
 
 From your Cloud9 terminal, type the following:

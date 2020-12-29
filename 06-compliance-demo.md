@@ -49,6 +49,8 @@ aws iam create-role --role-name AuditRole --assume-role-policy-document file://a
 aws auditmanager create-assessment --cli-input-json file://auditmanager.json
 ```
 
+1. Go to the [AWS Audit Manager console](https://console.aws.amazon.com/auditmanager/home) to see the new assessment.
+
 # Other Resources
 
 * [AWS Audit Manager Simplifies Audit Preparation](https://aws.amazon.com/blogs/aws/aws-audit-manager-simplifies-audit-preparation/)

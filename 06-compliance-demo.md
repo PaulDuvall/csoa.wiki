@@ -25,6 +25,20 @@ The Audit Manager assessment begins. You will need to wait up to 24 hours to vie
 aws cloudformation create-stack --stack-name csoa-6-auditmanager --capabilities CAPABILITY_IAM CAPABILITY_AUTO_EXPAND --disable-rollback --template-body file://audit.yml
 ```
 
+## CLI
+
+Create an empty JSON file:
+
+```
+touch auditmanager.json
+```
+
+1. Copy the contents from **[auditmanager.json](https://raw.githubusercontent.com/PaulDuvall/aws-compliance-workshop/master/lesson2-preventive/buildspec.yml)** to your local **auditmanager.json** file in Cloud9 and save it. 
+
+```
+aws auditmanager create-assessment --cli-input-json file://auditmanager.json
+```
+
 # Other Resources
 
 # [AWS Audit Manager Simplifies Audit Preparation](https://aws.amazon.com/blogs/aws/aws-audit-manager-simplifies-audit-preparation/)

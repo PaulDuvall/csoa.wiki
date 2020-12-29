@@ -33,7 +33,8 @@ Create an empty JSON file:
 touch auditmanager.json
 ```
 
-1. Copy the contents from **[auditmanager.json](https://raw.githubusercontent.com/PaulDuvall/aws-compliance-workshop/master/lesson2-preventive/buildspec.yml)** to your local **auditmanager.json** file in Cloud9 and save it. 
+1. Copy the contents from **[auditmanager.json](https://raw.githubusercontent.com/PaulDuvall/csoa/master/lesson6-compliance/auditmanager.json?token=AAMLKO44U7IJJAPJ7Q4X6OC76R47G)** to your local **auditmanager.json** file in Cloud9 and save it. 
+2. Modify all references to `123456789012` with your AWS account id in the **auditmanager.json** file.
 
 ```
 aws auditmanager create-assessment --cli-input-json file://auditmanager.json

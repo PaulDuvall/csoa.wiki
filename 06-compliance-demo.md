@@ -27,14 +27,24 @@ aws cloudformation create-stack --stack-name csoa-6-auditmanager --capabilities 
 
 ## CLI
 
-Create an empty JSON file:
+
+
+Create two empty JSON files:
 
 ```
 touch auditmanager.json
+touch audit-manager-policy.json
+```
+1. Copy the contents from **[audit-manager-policy.json](https://raw.githubusercontent.com/PaulDuvall/csoa/master/lesson6-compliance/audit-manager-policy.json?token=AAMLKO44U7IJJAPJ7Q4X6OC76R47G)** to your local **audit-manager-policy.json** file in Cloud9 and save it. 
+2. Run the following command to create an IAM Role. 
+
+```
+aws iam create-role --role-name AuditRole --assume-role-policy-document file://audit-manager-policy.json
 ```
 
 1. Copy the contents from **[auditmanager.json](https://raw.githubusercontent.com/PaulDuvall/csoa/master/lesson6-compliance/auditmanager.json?token=AAMLKO44U7IJJAPJ7Q4X6OC76R47G)** to your local **auditmanager.json** file in Cloud9 and save it. 
-2. Modify all references to `123456789012` with your AWS account id in the **auditmanager.json** file.
+1. Create an S3 bucket from the command line: `aws s3 mb s3://csoa-6-$(aws sts get-caller-identity --output text --query 'Account')`
+1. Modify all references to `123456789012` with your AWS account id in the **auditmanager.json** file.
 
 ```
 aws auditmanager create-assessment --cli-input-json file://auditmanager.json

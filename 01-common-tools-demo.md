@@ -48,6 +48,8 @@ Type the following to ensure that **aws-cli/2.x** is installed.
 aws --version
 ```
 
+For more information, see [Installing, updating, and uninstalling the AWS CLI version 2 on Linux](https://docs.aws.amazon.com/cli/latest/userguide/install-cliv2-linux.html#cliv2-linux-install).
+
 # Provision Deployment Pipeline for Preventative Checks
 
 ## Review Files

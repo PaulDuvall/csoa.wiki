@@ -115,7 +115,6 @@ View the [CodeCommit repo](https://us-east-1.console.aws.amazon.com/codesuite/co
 
 ```
 aws cloudformation delete-stack --stack-name csoa-1-cfn-nag-pipeline
-
 ```
 
 ## Other Resources

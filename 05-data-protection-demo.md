@@ -20,6 +20,9 @@ aws cloudformation create-stack --stack-name csoa-5-macie-demo \
    --capabilities CAPABILITY_IAM
 ```
 
+It takes about 2 minutes to launch the Macie resources in your AWS account. 
+
+
 * Ensure the CloudFormation stack is complete by going to the [AWS CloudFormation Console](https://console.aws.amazon.com/cloudformation/).
 * Then, go to the [Amazon Macie Console](https://console.aws.amazon.com/macie/) and click on **Findings** to see the sensitive data found by Macie. 
 * Once you've completed the demo, delete the CloudFormation stack with the command below.

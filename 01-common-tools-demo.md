@@ -42,6 +42,12 @@ unzip awscliv2.zip
 sudo ./aws/install
 ```
 
+Type the following to ensure that **aws-cli/2.x** is installed. 
+
+```
+aws --version
+```
+
 # Provision Deployment Pipeline for Preventative Checks
 
 ## Review Files

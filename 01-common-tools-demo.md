@@ -70,8 +70,6 @@ touch csoa-1-cfn-nag-pipeline.yml
 touch volume-encrypted.yml
 touch volume.yml
 ```
-Save the files.
-
 1. Copy the contents from **[buildspec.yml](https://raw.githubusercontent.com/PaulDuvall/aws-compliance-workshop/master/lesson2-preventive/buildspec.yml)** to your local **buildspec.yml** file in Cloud9 and save it. 
 1. Copy the contents from **[volume.yml](https://raw.githubusercontent.com/PaulDuvall/aws-compliance-workshop/master/lesson2-preventive/volume.yml)** to your local **volume.yml** file in Cloud9 and save it. 
 1. Copy the contents from **[volume-encrypted.yml](https://raw.githubusercontent.com/PaulDuvall/aws-compliance-workshop/master/lesson2-preventive/volume-encrypted.yml)** to your local **volume-encrypted.yml** file in Cloud9 and save it. 

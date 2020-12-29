@@ -1,4 +1,6 @@
-# Setup AWS Cloud9
+# AWS Cloud9
+
+## Launch a Cloud9 Environment
 
 1. Go to the [AWS Cloud9 console](https://console.aws.amazon.com/cloud9/) and select **Create environment**.
 1. Enter a **Name** and **Description** (such as `#csoa-` and your intitials).
@@ -11,7 +13,7 @@
 1. Once your Cloud environment has been launched, open a new terminal in Cloud9.
 
 
-# Configure Cloud9 to use Temporary managed credentials
+## Configure Cloud9 to use Temporary managed credentials
 1. From your [Cloud9](https://console.aws.amazon.com/cloud9/) environment, go to Preferences (the gear icon).
 1. Scroll and choose **AWS Settings**.
 1. Deselect the toggle for **AWS Managed temporary credentials**.
@@ -30,6 +32,15 @@
 1. In the list of instances, choose the instance with the Name that includes your environment name.
 1. Choose **Actions**, **Security**, **Modify IAM Role**.
 1. On the **Modify IAM Role** page, for IAM role, choose the name of the role you identified or that you created in the previous procedure, and then choose **Save**.
+
+## Update your AWS CLI
+1. Open a new terminal tab in Cloud9.
+1. Run the following commands: 
+```
+curl "https://awscli.amazonaws.com/awscli-exe-linux-x86_64.zip" -o "awscliv2.zip"
+unzip awscliv2.zip
+sudo ./aws/install
+```
 
 # Provision Deployment Pipeline for Preventative Checks
 

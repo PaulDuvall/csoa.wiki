@@ -19,6 +19,9 @@ The Audit Manager assessment begins. You will need to wait up to 24 hours to vie
 1. Review the various components in the AWS Audit Manager console. 
 
 ## Provision AWS Audit Manager with CloudFormation (NOT WORKING)
+
+NOTE: At the time of this recording, AWS CloudFormation has provided support for AWS AWS Audit Manager but there are some bugs that prevent it working. 
+
 * [Audit Manager Assessment](https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-auditmanager-assessment.html)
 
 ```

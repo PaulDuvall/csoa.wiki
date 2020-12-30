@@ -18,11 +18,17 @@ The Audit Manager assessment begins. You will need to wait up to 24 hours to vie
 
 1. Review the various components in the AWS Audit Manager console. 
 
-## Provision AWS Audit Manager with CloudFormation (NOT WORKING)
-
-NOTE: At the time of this recording, AWS CloudFormation has provided support for AWS AWS Audit Manager but there are some bugs that prevent it working. 
+## Provision AWS Audit Manager with CloudFormation
 
 * [Audit Manager Assessment](https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-auditmanager-assessment.html)
+
+Create an empty YAML file.
+
+```
+touch audit.yml
+```
+1. Copy the contents from **[audit.yml](https://raw.githubusercontent.com/PaulDuvall/csoa/master/lesson6-compliance/audit.yml?token=AAMLKO7HHUEMM2WG7C6DN4S76XKAY)** to your local **audit.yml** file in Cloud9 and save it. 
+1. Run the command below to launch a CloudFormation stack that generates an Audit Manager assessment. 
 
 ```
 aws cloudformation create-stack --stack-name csoa-6-auditmanager --capabilities CAPABILITY_IAM CAPABILITY_AUTO_EXPAND --disable-rollback --template-body file://audit.yml

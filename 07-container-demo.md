@@ -140,9 +140,9 @@ As it goes through the actions in the pipeline, it will perform static analysis 
 
 # Delete all Resources
 
-Review the resources it created. 
+Review the other resources it created. 
 
-https://us-east-2.console.aws.amazon.com/ecr/repositories?region=us-east-2
+*[ECR Repositories](https://us-east-2.console.aws.amazon.com/ecr/repositories?region=us-east-20
 
 Run the command below to delete the resources provisioned in this demo. 
 

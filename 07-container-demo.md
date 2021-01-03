@@ -142,11 +142,16 @@ As it goes through the actions in the pipeline, it will perform static analysis 
 
 Review the other resources it created. 
 
-*[ECR Repositories](https://us-east-2.console.aws.amazon.com/ecr/repositories?region=us-east-20
+* [ECR Repositories](https://us-east-2.console.aws.amazon.com/ecr/repositories?region=us-east-2)
 
 Go back to the [AWS CloudShell](https://us-east-2.console.aws.amazon.com/cloudshell/home?region=us-east-2#) in the **us-east-2** region and run the command below to delete the resources provisioned in this demo. 
 
 ```
+aws s3api list-buckets --query 'Buckets[?starts_with(Name, `csoa-7-`) == `true`].[Name]' --output text | xargs -I {} aws s3 rb s3://{} --force
+aws s3api list-buckets --query 'Buckets[?starts_with(Name, `container-devsecops-wksp`) == `true`].[Name]' --output text | xargs -I {} aws s3 rb s3://{} --force
+aws ecr delete-repository --repository-name container-devsecops-wksp-anchore --force
+
+
 aws cloudformation delete-stack --stack-name csoa-7-docker
 ```
 

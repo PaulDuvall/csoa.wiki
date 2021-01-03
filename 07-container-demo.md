@@ -132,7 +132,7 @@ Add the code snippet below to the `secrets_config.json` file and commit the file
 }
 ```
 * Go back to [AWS CodePipeline](https://us-east-2.console.aws.amazon.com/codesuite/codepipeline/pipelines?region=us-east-2) and choose the `container-devsecops-wksp-pipeline` pipeline and click the **Release Change** button. It will fail the `StaticAnalysis-Secrets` stage.
-* Go back to [AWS CodeCommit](https://us-east-2.console.aws.amazon.com/codesuite/codecommit/repositories?region=us-east-2) but choose the `container-devsecops-wksp-app` repository. Edit the index.py and remove the `access key` line and commit the changes. 
+* Go back to [AWS CodeCommit](https://us-east-2.console.aws.amazon.com/codesuite/codecommit/repositories?region=us-east-2) but choose the `container-devsecops-wksp-app` repository. Edit the `index.py` and remove the `access key` line and commit the changes. 
 * Go back to [AWS CodePipeline](https://us-east-2.console.aws.amazon.com/codesuite/codepipeline/pipelines?region=us-east-2) and choose the `container-devsecops-wksp-pipeline` pipeline and click the **Release Change** button.
 
 As it goes through the actions in the pipeline, it will perform static analysis via Hadolint, check for any secrets that have been commited to the source code repository using trufflehog, look for any vulnerabilities via Anchore Engine, and publish the container image to ECR.

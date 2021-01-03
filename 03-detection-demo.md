@@ -4,7 +4,7 @@ The code in this demo is from the [AWS Security Hub Workshop](https://security-h
 
 ## Launch a CloudFormation Stack
 
-* Run the following commands to get the latest code from the AWS Security Hub Workshop.
+* From [AWS CloudShell](https://console.aws.amazon.com/cloudshell/home?region=us-east-1), run the following commands to get the latest code from the AWS Security Hub Workshop.
 
 ```
 mkdir ~/environment/csoa-3

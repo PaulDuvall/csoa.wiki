@@ -54,7 +54,7 @@ For more information, see [Installing, updating, and uninstalling the AWS CLI ve
 ## Sync the files with your S3 bucket
 
 
-From your AWS Cloud9 terminal, type the following to setup your directory structure:
+From [AWS CloudShell](https://console.aws.amazon.com/cloudshell/home?region=us-east-1), type the following to setup your directory structure:
 
 ```
 mkdir ~/environment/csoa-1

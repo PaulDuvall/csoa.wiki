@@ -60,6 +60,14 @@ aws auditmanager create-assessment --cli-input-json file://auditmanager.json
 
 1. Go to the [AWS Audit Manager console](https://console.aws.amazon.com/auditmanager/home) to see the new assessment.
 
+# Delete all Resources
+
+Run the command below to delete the resources provisioned in this demo. 
+
+```
+aws cloudformation delete-stack --stack-name csoa-6-auditmanager
+```
+
 # Other Resources
 
 * [AWS Audit Manager Simplifies Audit Preparation](https://aws.amazon.com/blogs/aws/aws-audit-manager-simplifies-audit-preparation/)

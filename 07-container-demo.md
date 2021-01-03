@@ -135,8 +135,15 @@ Add the code snippet below to the `secrets_config.json` file and commit the file
 * Go back to [AWS CodeCommit](https://console.aws.amazon.com/codecommit/) but choose the `container-devsecops-wksp-app` repository. Edit the index.py and remove the `access key` line and commit the changes. 
 * Go back to [AWS CodePipeline](https://console.aws.amazon.com/codepipeline/) and choose the `container-devsecops-wksp-pipeline` pipeline and click the **Release Change** button.
 
+As it goes through the actions in the pipeline, it will perform static analysis via Hadolint, check for any secrets that have been commited to the source code repository using trufflehog, look for any vulnerabilities via Anchore Engine, and publish the container image to ECR.
 
-As it go through the actions in the pipeline, it will perform static analysis via Hadolint, check for any secrets that have been commited to the source code repository using trufflehog, look for any vulnerabilities via Anchore Engine, and publish the container image to ECR.
+# Delete all Resources
+
+Run the command below to delete the resources provisioned in this demo. 
+
+```
+aws cloudformation delete-stack --stack-name csoa-7-docker
+```
 
 # Additional Resources
 

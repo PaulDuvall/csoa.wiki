@@ -20,7 +20,7 @@ It takes about 20 minutes to launch the container security pipeline and related 
 
 
 * Go to the [AWS CloudFormation console](https://console.aws.amazon.com/cloudformation/). The main stack (`csoa-7-docker` creates several nested stacks (`csoa-7-docker-AnchoreVpcStack-GENERATEDID`, `csoa-7-docker-AnchoreStack-GENERATEDID`, `aws-cloud9-container-devsecops-wksp-ide-GENERATEDID`, and `csoa-7-docker-InitialPipeline-GENERATEDID`). It takes about 10 minutes to launch all of the stacks. 
-* Once the CloudFormation stacks are complete, go to [AWS CodePipeline](https://console.aws.amazon.com/codepipeline/) and choose the `container-devsecops-wksp-pipeline` pipeline. Note that the `Validation` CodeBuild action in the `StaticAnalysis-DockerfileConfiguration` stage has failed. This is because there's no populated buildspec file.  
+* Once the CloudFormation stacks are complete, go to [AWS CodePipeline](https://us-east-2.console.aws.amazon.com/codesuite/codepipeline/pipelines?region=us-east-2) and choose the `container-devsecops-wksp-pipeline` pipeline. Note that the `Validation` CodeBuild action in the `StaticAnalysis-DockerfileConfiguration` stage has failed. This is because there's no populated buildspec file.  
 * Next, go to [AWS CodeCommit](https://console.aws.amazon.com/codecommit/) and choose the `container-devsecops-wksp-config` repository.
 * Double click on the `buildspec_dockerfile.yml` file and add the following code and commit the changes:
 ```
@@ -48,7 +48,7 @@ phases:
         - echo Build completed on `date`
 ```
 
-* Go back to [AWS CodePipeline](https://console.aws.amazon.com/codepipeline/) and choose the `container-devsecops-wksp-pipeline` pipeline and click the **Release Change** button.
+* Go back to [AWS CodePipeline](https://us-east-2.console.aws.amazon.com/codesuite/codepipeline/pipelines?region=us-east-2) and choose the `container-devsecops-wksp-pipeline` pipeline and click the **Release Change** button.
 * You should receive an error in CodeBuild that looks something like this: 
 ```
 It should contain one of the keys 'ignored' or 'trustedRegistries'. For example:
@@ -131,9 +131,9 @@ Add the code snippet below to the `secrets_config.json` file and commit the file
     "Password in URL": "[a-zA-Z]{3,10}://[^/\\s:@]{3,20}:[^/\\s:@]{3,20}@.{1,100}[\"'\\s]"
 }
 ```
-* Go back to [AWS CodePipeline](https://console.aws.amazon.com/codepipeline/) and choose the `container-devsecops-wksp-pipeline` pipeline and click the **Release Change** button. It will fail the `StaticAnalysis-Secrets` stage.
+* Go back to [AWS CodePipeline](https://us-east-2.console.aws.amazon.com/codesuite/codepipeline/pipelines?region=us-east-2) and choose the `container-devsecops-wksp-pipeline` pipeline and click the **Release Change** button. It will fail the `StaticAnalysis-Secrets` stage.
 * Go back to [AWS CodeCommit](https://console.aws.amazon.com/codecommit/) but choose the `container-devsecops-wksp-app` repository. Edit the index.py and remove the `access key` line and commit the changes. 
-* Go back to [AWS CodePipeline](https://console.aws.amazon.com/codepipeline/) and choose the `container-devsecops-wksp-pipeline` pipeline and click the **Release Change** button.
+* Go back to [AWS CodePipeline](https://us-east-2.console.aws.amazon.com/codesuite/codepipeline/pipelines?region=us-east-2) and choose the `container-devsecops-wksp-pipeline` pipeline and click the **Release Change** button.
 
 As it goes through the actions in the pipeline, it will perform static analysis via Hadolint, check for any secrets that have been commited to the source code repository using trufflehog, look for any vulnerabilities via Anchore Engine, and publish the container image to ECR.
 

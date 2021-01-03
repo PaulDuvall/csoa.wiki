@@ -16,7 +16,7 @@ Now, run the commands to launch the CloudFormation stack.
 aws cloudformation create-stack --stack-name csoa-7-docker --capabilities CAPABILITY_IAM CAPABILITY_AUTO_EXPAND CAPABILITY_NAMED_IAM --disable-rollback --template-body file://container-devsecops-workshop.yml
 ```
 
-It takes about 20 minutes to launch the container security pipeline and related resources in your AWS account. 
+It takes about 15 minutes to launch the container security pipeline and related resources in your AWS account. 
 
 
 * Go to the [AWS CloudFormation console](https://console.aws.amazon.com/cloudformation/). The main stack (`csoa-7-docker` creates several nested stacks (`csoa-7-docker-AnchoreVpcStack-GENERATEDID`, `csoa-7-docker-AnchoreStack-GENERATEDID`, `aws-cloud9-container-devsecops-wksp-ide-GENERATEDID`, and `csoa-7-docker-InitialPipeline-GENERATEDID`). It takes about 10 minutes to launch all of the stacks. 

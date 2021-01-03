@@ -144,7 +144,7 @@ Review the other resources it created.
 
 *[ECR Repositories](https://us-east-2.console.aws.amazon.com/ecr/repositories?region=us-east-20
 
-Run the command below to delete the resources provisioned in this demo. 
+Go back to the [AWS CloudShell](https://us-east-2.console.aws.amazon.com/cloudshell/home?region=us-east-2#) in the **us-east-2** region and run the command below to delete the resources provisioned in this demo. 
 
 ```
 aws cloudformation delete-stack --stack-name csoa-7-docker

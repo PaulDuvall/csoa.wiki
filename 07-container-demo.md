@@ -149,6 +149,7 @@ Go back to the [AWS CloudShell](https://us-east-2.console.aws.amazon.com/cloudsh
 ```
 aws s3api list-buckets --query 'Buckets[?starts_with(Name, `csoa-7-`) == `true`].[Name]' --output text | xargs -I {} aws s3 rb s3://{} --force
 aws s3api list-buckets --query 'Buckets[?starts_with(Name, `container-devsecops-wksp`) == `true`].[Name]' --output text | xargs -I {} aws s3 rb s3://{} --force
+
 aws ecr delete-repository --repository-name container-devsecops-wksp-anchore --force
 
 

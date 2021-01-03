@@ -160,7 +160,7 @@ aws cloudformation delete-stack --stack-name csoa-7-docker
 
 * [fargate-dev-workshop](https://github.com/aws-samples/amazon-ecs-fargate-workshop-dev-ops-data/tree/master/labs/fargate-dev-workshop)
 * [aws-container-devsecops-workshop](https://container-devsecops.awssecworkshops.com/)
-* [aws-container-devsecops-workshop](https://github.com/aws-samples/aws-container-devsecops-workshop)
+* [aws-container-devsecops-workshop on GitHub](https://github.com/aws-samples/aws-container-devsecops-workshop)
 * [integrating-security-testing-into-your-container-build-pipeline-sdd308-aws-reinforce-2019](https://www.slideshare.net/AmazonWebServices/integrating-security-testing-into-your-container-build-pipeline-sdd308-aws-reinforce-2019)
 * Make changes https://container-devsecops.awssecworkshops.com/01-linting/
 * [OWASP Serverless Top 10](https://owasp.org/www-project-serverless-top-10/)

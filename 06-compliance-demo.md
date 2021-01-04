@@ -34,6 +34,16 @@ touch audit.yml
 aws cloudformation create-stack --stack-name csoa-6-auditmanager --capabilities CAPABILITY_IAM CAPABILITY_AUTO_EXPAND --disable-rollback --template-body file://audit.yml
 ```
 
+# Delete all Resources
+
+Run the command below to delete the resources provisioned in this demo. 
+
+```
+aws cloudformation delete-stack --stack-name csoa-6-auditmanager
+```
+
+# Other Resources
+
 ## CLI
 
 Create two empty JSON files:
@@ -59,16 +69,6 @@ aws auditmanager create-assessment --cli-input-json file://auditmanager.json
 ```
 
 1. Go to the [AWS Audit Manager console](https://console.aws.amazon.com/auditmanager/home) to see the new assessment.
-
-# Delete all Resources
-
-Run the command below to delete the resources provisioned in this demo. 
-
-```
-aws cloudformation delete-stack --stack-name csoa-6-auditmanager
-```
-
-# Other Resources
 
 * [AWS Audit Manager Simplifies Audit Preparation](https://aws.amazon.com/blogs/aws/aws-audit-manager-simplifies-audit-preparation/)
 * [Standardized Architecture for PCI DSS Compliance on AWS](https://aws.amazon.com/quickstart/architecture/compliance-pci/)

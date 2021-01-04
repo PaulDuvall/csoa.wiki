@@ -31,7 +31,7 @@ cd ~/environment/csoa-6
 touch audit-manager-policy.json
 ```
 1. Create an S3 bucket from the command line: `aws s3 mb s3://csoa-6-$(aws sts get-caller-identity --output text --query 'Account')`.
-1. Copy the contents from **[audit-manager-policy.json](https://raw.githubusercontent.com/PaulDuvall/csoa/master/lesson6-compliance/audit-manager-policy.json?token=AAMLKO44U7IJJAPJ7Q4X6OC76R47G)** to your local **audit-manager-policy.json** file in Cloud9 and save it. 
+1. Copy the contents from **[audit-manager-policy.json](https://raw.githubusercontent.com/PaulDuvall/csoa/master/lesson6-compliance/audit-manager-policy.json?token=AAMLKO32S5ORPQAJFWOQ3XC77RZDK)** to your local **audit-manager-policy.json** file in Cloud9 and save it. 
 1. Run the following command to create an IAM Role. 
 
 ```

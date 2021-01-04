@@ -1,7 +1,6 @@
 # AWS Cloud9
 
 ## Launch a Cloud9 Environment
-
 1. Go to the [AWS Cloud9 console](https://console.aws.amazon.com/cloud9/) and select **Create environment**.
 1. Enter a **Name** and **Description** (such as `#csoa-` and your intitials).
 1. Select **Next step**.
@@ -40,30 +39,22 @@ curl "https://awscli.amazonaws.com/awscli-exe-linux-x86_64.zip" -o "awscliv2.zip
 unzip awscliv2.zip
 sudo ./aws/install
 ```
-
 Type the following to ensure that **aws-cli/2.x** is installed. 
-
 ```
 aws --version
 ```
-
 For more information, see [Installing, updating, and uninstalling the AWS CLI version 2 on Linux](https://docs.aws.amazon.com/cli/latest/userguide/install-cliv2-linux.html#cliv2-linux-install).
 
 # Provision Deployment Pipeline for Preventative Checks
 
 ## Sync the files with your S3 bucket
-
-
-From [AWS CloudShell](https://console.aws.amazon.com/cloudshell/home?region=us-east-1), type the following to setup your directory structure:
-
+From your AWS Cloud9 terminal, type the following to setup your directory structure:
 ```
-mkdir ~/csoa-1
+mkdir ~/environment/csoa-1
 aws s3 mb s3://csoa-1-$(aws sts get-caller-identity --output text --query 'Account')
-cd ~/csoa-1
+cd ~/environment/csoa-1
 ```
-
 Create empty source files:
-
 ```
 touch buildspec.yml
 touch csoa-1-cfn-nag-pipeline.yml
@@ -76,15 +67,12 @@ touch volume.yml
 1. Copy the source contents from the [csoa-1-cfn-nag-pipeline.yml](https://raw.githubusercontent.com/PaulDuvall/aws-compliance-workshop/master/lesson2-preventive/ccoa-2-cfn-nag-pipeline.yml) file and save it to your local file in your Cloud9 environment called **csoa-1-cfn-nag-pipeline.yml**. This CloudFormation template provisions a deployment pipeline that runs preventive checks via cfn_nag.
 
 ## Launch the CloudFormation stack from the CLI
-
 ```
-cd ~/csoa-1
+cd ~/environment/csoa-1
 zip csoa-1-examples.zip *.*
-aws s3 sync ~/csoa-1 s3://csoa-1-$(aws sts get-caller-identity --output text --query 'Account')
+aws s3 sync ~/environment/csoa-1 s3://csoa-1-$(aws sts get-caller-identity --output text --query 'Account')
 ```
-
 From your Cloud9 terminal, type the following (replacing `you@example.com`):
-
 ```
 aws cloudformation create-stack --stack-name csoa-1-cfn-nag-pipeline --template-body file:///home/ec2-user/environment/csoa-1/csoa-1-cfn-nag-pipeline.yml --parameters ParameterKey=EmailAddress,ParameterValue=you@example.com ParameterKey=CodeCommitS3Bucket,ParameterValue=csoa-1-$(aws sts get-caller-identity --output text --query 'Account') ParameterKey=CodeCommitS3Key,ParameterValue=csoa-1-examples.zip --capabilities CAPABILITY_NAMED_IAM --disable-rollback
 ```
@@ -94,25 +82,18 @@ It takes about 2 minutes to launch the pipeline and related resources in your AW
 ## Check the status
 
 From your Cloud9 terminal, type the following:
-
 ```aws cloudformation describe-stacks --stack-name csoa-1-cfn-nag-pipeline```
-
 View the [CodeCommit repo](https://us-east-1.console.aws.amazon.com/codesuite/codecommit/repositories/csoa-1-cfn-nag-pipeline/browse?region=us-east-1)
 
 ## Launch Pipeline
-
 1. Go to the [CloudFormation console](https://console.aws.amazon.com/cloudformation/home?region=us-east-1#/stacks) to see the stack being launched.
 1. Once the CloudFormation stack is successful, select the checkbox next to the stack and click the **Outputs** tab. 
 1. From **Outputs**, click on the **PipelineUrl** output to open the pipeline in AWS CodePipeline
-
 # Fix the build 
-
 1. Go to the [CodeCommit repo](https://us-east-1.console.aws.amazon.com/codesuite/codecommit/repositories/cfn-nag-pipeline/browse?region=us-east-1).
 2. Open `buildspec.yml` and change from `volume.yml` to `volume-encrypted.yml` and commit the changes.
 3. Go back to the [pipeline](https://console.aws.amazon.com/codesuite/codepipeline/pipelines?region=us-east-1) you created and watch the change.
-
 # Delete CloudFormation Stack
-
 * Once finished reviewing, delete the CloudFormation stack with the command below. 
 
 ```
@@ -122,4 +103,3 @@ aws cloudformation delete-stack --stack-name csoa-1-cfn-nag-pipeline
 ## Other Resources
 * [Integrating AWS CloudFormation Guard into CI/CD pipelines](https://aws.amazon.com/blogs/devops/integrating-aws-cloudformation-guard/)
 * [Write preventive compliance rules for AWS CloudFormation templates the cfn-guard way](https://aws.amazon.com/blogs/mt/write-preventive-compliance-rules-for-aws-cloudformation-templates-the-cfn-guard-way/)
-

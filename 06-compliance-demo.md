@@ -18,7 +18,7 @@ aws --version
 1. Go to the [AWS Audit Manager console](https://console.aws.amazon.com/auditmanager/home).
 1. Click the **Launch AWS Audit Manager** button.
 1. Click the **Create assessment** button.
-1. Enter a name in the **Assessment name** field (e.g. `csoa-6`).
+1. Enter a name in the **Assessment name** field (e.g. `csoa-6-console`).
 1. Select the **csoa-6-ACCOUNTID** S3 bucket you created from the AWS CLI.
 1. In the **Framework** section, enter `AWS Audit Manager Sample Framework`.
 1. Click the **Next** button.

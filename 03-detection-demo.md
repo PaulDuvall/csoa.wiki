@@ -39,6 +39,7 @@ After the CloudFormation stacks (main and nested stacks) are complete, go to the
 * Once you've completed the demo, delete the CloudFormation stacks with the command below.
 
 ```
+aws s3api list-buckets --query 'Buckets[?starts_with(Name, `csoa-3-`) == `true`].[Name]' --output text | xargs -I {} aws s3 rb s3://{} --force
 aws cloudformation delete-stack --stack-name csoa-3-securityhub
 ```
 

@@ -18,7 +18,7 @@
 1. Sign in to the [IAM console](https://console.aws.amazon.com/iam).
 1. In the navigation bar, choose **Roles**.
 1. Choose **Create role**.
-1. On the *Select type of trusted entity* page, with AWS service already chosen, for Choose the service that will use this role, choose EC2.
+1. On the *Select type of trusted entity* page, with AWS service already chosen, for Choose the service that will use this role, choose **EC2**.
 1. For Select your use case, choose **EC2**.
 1. Choose **Next: Permissions**.
 1. On the *Attach permissions policies* page, in the list of policies, select the box next to **AdministratorAccess**, and then choose **Next: Review**.

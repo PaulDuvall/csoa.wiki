@@ -25,6 +25,8 @@ The Audit Manager assessment begins. You will need to wait up to 24 hours to vie
 Create an empty YAML file.
 
 ```
+mkdir ~/environment/csoa-6
+cd ~/environment/csoa-6
 touch audit.yml
 ```
 1. Copy the contents from **[audit.yml](https://raw.githubusercontent.com/PaulDuvall/csoa/master/lesson6-compliance/audit.yml?token=AAMLKO7HHUEMM2WG7C6DN4S76XKAY)** to your local **audit.yml** file in Cloud9 and save it. 

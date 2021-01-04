@@ -66,6 +66,10 @@ aws auditmanager delete-assessment --assessment-id ASSESSMENT-ID
 aws cloudformation delete-stack --stack-name csoa-6-auditmanager
 ```
 
+1. Go to the [Cloud9](https://console.aws.amazon.com/cloud9/home?region=us-east-1) console and *select* the environment you created in Lesson 1 (e.g. `#csoa-` *yourinitials*.
+2. Click the **Delete** button.
+3. Type `Delete` in the text box and click the **Delete** button. Your environment will be terminated. 
+
 # Other Resources
 
 ## CLI

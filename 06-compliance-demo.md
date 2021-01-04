@@ -39,6 +39,8 @@ aws cloudformation create-stack --stack-name csoa-6-auditmanager --capabilities 
 Run the command below to delete the resources provisioned in this demo. 
 
 ```
+aws auditmanager list-assessments
+aws auditmanager delete-assessment --assessment-id ASSESSMENT-ID
 aws cloudformation delete-stack --stack-name csoa-6-auditmanager
 ```
 

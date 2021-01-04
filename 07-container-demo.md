@@ -6,6 +6,9 @@ This demo is based on [Container DevSecOps with AWS CodePipeline using Hadolint 
 * Go to the [AWS CloudShell Console](https://console.aws.amazon.com/cloudshell/home?region=us-east-2#) and enter the following commands:
 
 ```
+sudo rm -rf ~/environment/csoa-6
+mkdir ~/environment/csoa-6
+cd ~/environment/csoa-6
 git clone https://github.com/aws-samples/aws-container-devsecops-workshop.git
 cd aws-container-devsecops-workshop
 ```

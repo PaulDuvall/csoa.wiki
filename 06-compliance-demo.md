@@ -74,6 +74,7 @@ Run the command below to delete the resources provisioned in this demo.
 aws s3api list-buckets --query 'Buckets[?starts_with(Name, `csoa-6-`) == `true`].[Name]' --output text | xargs -I {} aws s3 rb s3://{} --force
 
 aws iam delete-role --role-name csoa-6-audit-role
+aws iam delete-role --role-name csoa-cloud9-instance-role
 aws auditmanager list-assessments
 aws auditmanager delete-assessment --assessment-id ASSESSMENT-ID
 aws cloudformation delete-stack --stack-name csoa-6-auditmanager

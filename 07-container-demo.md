@@ -150,7 +150,7 @@ Review the other resources it created.
 Go back to the [AWS CloudShell](https://us-east-2.console.aws.amazon.com/cloudshell/home?region=us-east-2#) in the **us-east-2** region and run the command below to delete the resources provisioned in this demo. It takes over 10 minutes for all resources to be deleted from your account.  
 
 ```
-aws s3api list-buckets --query 'Buckets[?starts_with(Name, `csoa-7-`) == `true`].[Name]' --output text | xargs -I {} aws s3 rb s3://{} --force
+aws s3api list-buckets --query 'Buckets[?starts_with(Name, `csoa-`) == `true`].[Name]' --output text | xargs -I {} aws s3 rb s3://{} --force
 aws s3api list-buckets --query 'Buckets[?starts_with(Name, `container-devsecops-wksp`) == `true`].[Name]' --output text | xargs -I {} aws s3 rb s3://{} --force
 
 aws ecr delete-repository --repository-name container-devsecops-wksp-anchore --force

@@ -22,6 +22,19 @@ The Audit Manager assessment begins. You will need to wait up to 24 hours to vie
 
 * [Audit Manager Assessment](https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-auditmanager-assessment.html)
 
+
+Create an empty JSON file:
+
+```
+touch audit-manager-policy.json
+```
+1. Copy the contents from **[audit-manager-policy.json](https://raw.githubusercontent.com/PaulDuvall/csoa/master/lesson6-compliance/audit-manager-policy.json?token=AAMLKO44U7IJJAPJ7Q4X6OC76R47G)** to your local **audit-manager-policy.json** file in Cloud9 and save it. 
+2. Run the following command to create an IAM Role. 
+
+```
+aws iam create-role --role-name AuditRole --assume-role-policy-document file://audit-manager-policy.json
+```
+
 Create an empty YAML file.
 
 ```
@@ -50,17 +63,10 @@ aws cloudformation delete-stack --stack-name csoa-6-auditmanager
 
 ## CLI
 
-Create two empty JSON files:
+Create an empty JSON file:
 
 ```
-touch auditmanager.json
 touch audit-manager-policy.json
-```
-1. Copy the contents from **[audit-manager-policy.json](https://raw.githubusercontent.com/PaulDuvall/csoa/master/lesson6-compliance/audit-manager-policy.json?token=AAMLKO44U7IJJAPJ7Q4X6OC76R47G)** to your local **audit-manager-policy.json** file in Cloud9 and save it. 
-2. Run the following command to create an IAM Role. 
-
-```
-aws iam create-role --role-name AuditRole --assume-role-policy-document file://audit-manager-policy.json
 ```
 
 1. Copy the contents from **[auditmanager.json](https://raw.githubusercontent.com/PaulDuvall/csoa/master/lesson6-compliance/audit-manager-policy.json?token=AAMLKO4KTVC744R7HI5LHNS76R64I)** to your local **auditmanager.json** file in Cloud9 and save it. 

@@ -159,6 +159,10 @@ aws ecr delete-repository --repository-name container-devsecops-wksp-anchore --f
 aws cloudformation delete-stack --stack-name csoa-7-docker
 ```
 
+1. Go to the [Cloud9](https://console.aws.amazon.com/cloud9/home?region=us-east-1) console and *select* the environment you created in Lesson 1 (e.g. `#csoa-` *yourinitials*.
+2. Click the **Delete** button.
+3. Type `Delete` in the text box and click the **Delete** button. Your environment will be terminated. 
+
 # Additional Resources
 
 * [fargate-dev-workshop](https://github.com/aws-samples/amazon-ecs-fargate-workshop-dev-ops-data/tree/master/labs/fargate-dev-workshop)

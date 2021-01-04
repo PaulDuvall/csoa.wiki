@@ -5,8 +5,8 @@ The code in this demo is from the [Amazon Macie Demo](https://github.com/aws-sam
 * From [AWS CloudShell](https://console.aws.amazon.com/cloudshell/home?region=us-east-1), get the latest code from AWS Samples by running the command below. 
 
 ```
-mkdir ~/environment/csoa-5
-cd ~/environment/csoa-5
+mkdir ~/csoa-5
+cd ~/csoa-5
 git clone https://github.com/aws-samples/amazon-macie-demo-with-sample-data.git
 cd amazon-macie-demo-with-sample-data
 ```

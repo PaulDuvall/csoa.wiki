@@ -22,7 +22,7 @@ aws cloudformation create-stack --stack-name csoa-7-docker --capabilities CAPABI
 It takes about 15 minutes to launch the container security pipeline and related resources in your AWS account. 
 
 
-* Go to the [AWS CloudFormation console](https://console.aws.amazon.com/cloudformation/). The main stack (`csoa-7-docker` creates several nested stacks (`csoa-7-docker-AnchoreVpcStack-GENERATEDID`, `csoa-7-docker-AnchoreStack-GENERATEDID`, `aws-cloud9-container-devsecops-wksp-ide-GENERATEDID`, and `csoa-7-docker-InitialPipeline-GENERATEDID`). It takes about 10 minutes to launch all of the stacks. 
+* Go to the [AWS CloudFormation console](https://us-east-2.console.aws.amazon.com/cloudformation/home) in the **us-east-2** region. The main stack (`csoa-7-docker` creates several nested stacks (`csoa-7-docker-AnchoreVpcStack-GENERATEDID`, `csoa-7-docker-AnchoreStack-GENERATEDID`, `aws-cloud9-container-devsecops-wksp-ide-GENERATEDID`, and `csoa-7-docker-InitialPipeline-GENERATEDID`). It takes about 10 minutes to launch all of the stacks. 
 * Once the CloudFormation stacks are complete, go to [AWS CodePipeline](https://us-east-2.console.aws.amazon.com/codesuite/codepipeline/pipelines?region=us-east-2) and choose the `container-devsecops-wksp-pipeline` pipeline. Note that the `Validation` CodeBuild action in the `StaticAnalysis-DockerfileConfiguration` stage has failed. This is because there's no populated buildspec file.  
 * Next, go to [AWS CodeCommit](https://us-east-2.console.aws.amazon.com/codesuite/codecommit/repositories?region=us-east-2) and choose the `container-devsecops-wksp-config` repository.
 * Double click on the `buildspec_dockerfile.yml` file and add the following code and commit the changes:

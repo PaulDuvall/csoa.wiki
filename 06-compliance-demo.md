@@ -26,6 +26,8 @@ The Audit Manager assessment begins. You will need to wait up to 24 hours to vie
 Create an empty JSON file:
 
 ```
+mkdir ~/environment/csoa-6
+cd ~/environment/csoa-6
 touch audit-manager-policy.json
 ```
 1. Create an S3 bucket from the command line: `aws s3 mb s3://csoa-6-$(aws sts get-caller-identity --output text --query 'Account')`.
@@ -39,7 +41,6 @@ aws iam create-role --role-name csoa-6-audit-role --assume-role-policy-document 
 Create an empty YAML file.
 
 ```
-mkdir ~/environment/csoa-6
 cd ~/environment/csoa-6
 touch audit.yml
 ```

@@ -32,7 +32,7 @@ touch audit-manager-policy.json
 2. Run the following command to create an IAM Role. 
 
 ```
-aws iam create-role --role-name AuditRole --assume-role-policy-document file://audit-manager-policy.json
+aws iam create-role --role-name csoa-6-audit-role --assume-role-policy-document file://audit-manager-policy.json
 ```
 
 Create an empty YAML file.
@@ -54,6 +54,7 @@ aws cloudformation create-stack --stack-name csoa-6-auditmanager --capabilities 
 Run the command below to delete the resources provisioned in this demo. 
 
 ```
+aws iam delete-role --role-name csoa-6-audit-role
 aws auditmanager list-assessments
 aws auditmanager delete-assessment --assessment-id ASSESSMENT-ID
 aws cloudformation delete-stack --stack-name csoa-6-auditmanager

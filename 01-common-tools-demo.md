@@ -45,17 +45,6 @@ Type the following to ensure that **aws-cli/2.1x** is installed.
 ```
 aws --version
 ```
-### CloudShell
-1. From [AWS CloudShell](https://console.aws.amazon.com/cloudshell/home?region=us-east-1), run the following commands: 
-```
-curl "https://awscli.amazonaws.com/awscli-exe-linux-x86_64.zip" -o "awscliv2.zip"
-unzip awscliv2.zip
-sudo ./aws/install
-```
-Type the following to ensure that **aws-cli/2.1x** is installed. 
-```
-aws --version
-```
 
 For more information, see [Installing, updating, and uninstalling the AWS CLI version 2 on Linux](https://docs.aws.amazon.com/cli/latest/userguide/install-cliv2-linux.html#cliv2-linux-install).
 

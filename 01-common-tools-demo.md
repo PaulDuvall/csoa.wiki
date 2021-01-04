@@ -57,9 +57,9 @@ For more information, see [Installing, updating, and uninstalling the AWS CLI ve
 From [AWS CloudShell](https://console.aws.amazon.com/cloudshell/home?region=us-east-1), type the following to setup your directory structure:
 
 ```
-mkdir ~/environment/csoa-1
+mkdir ~/csoa-1
 aws s3 mb s3://csoa-1-$(aws sts get-caller-identity --output text --query 'Account')
-cd ~/environment/csoa-1
+cd ~/csoa-1
 ```
 
 Create empty source files:
@@ -78,9 +78,9 @@ touch volume.yml
 ## Launch the CloudFormation stack from the CLI
 
 ```
-cd ~/environment/csoa-1
+cd ~/csoa-1
 zip csoa-1-examples.zip *.*
-aws s3 sync ~/environment/csoa-1 s3://csoa-1-$(aws sts get-caller-identity --output text --query 'Account')
+aws s3 sync ~/csoa-1 s3://csoa-1-$(aws sts get-caller-identity --output text --query 'Account')
 ```
 
 From your Cloud9 terminal, type the following (replacing `you@example.com`):

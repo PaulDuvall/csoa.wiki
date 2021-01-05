@@ -33,3 +33,6 @@ Run the command below to delete the resources provisioned in this demo.
 ```
 aws cloudformation delete-stack --stack-name csoa-5-macie
 ```
+
+# Resources
+* [Use Macie to discover sensitive data as part of automated data pipelines](https://aws.amazon.com/blogs/security/use-macie-to-discover-sensitive-data-as-part-of-automated-data-pipelines/)

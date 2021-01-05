@@ -19,4 +19,5 @@ aws cloudformation delete-stack --stack-name csoa-4-vpc
 
 ## Resources
 * [https://aws-quickstart.github.io/quickstart-aws-vpc/templates/aws-vpc.template.yaml](https://aws-quickstart.github.io/quickstart-aws-vpc/templates/aws-vpc.template.yaml)
+* [Use AWS Firewall Manager to deploy protection at scale in AWS Organizations](https://aws.amazon.com/blogs/security/use-aws-firewall-manager-to-deploy-protection-at-scale-in-aws-organizations/)
 

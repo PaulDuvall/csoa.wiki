@@ -72,3 +72,6 @@ It will launch a [CloudFormation](https://console.aws.amazon.com/cloudformation/
 ```
 aws cloudformation delete-stack --stack-name organization-formation-build
 ```
+
+# Resources
+* [Unit testing IAM policies across multiple accounts](https://aws.amazon.com/blogs/devops/unit-testing-iam-policies-across-multiple-accounts/)

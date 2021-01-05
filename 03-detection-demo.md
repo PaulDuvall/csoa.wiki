@@ -46,4 +46,6 @@ aws cloudformation delete-stack --stack-name csoa-3-securityhub
 
 # Resources
 * [Automated Response and Remediation with AWS Security Hub](https://aws.amazon.com/blogs/security/automated-response-and-remediation-with-aws-security-hub/)
+* [Continuous compliance monitoring with Chef InSpec and AWS Security Hub](https://aws.amazon.com/blogs/security/continuous-compliance-monitoring-with-chef-inspec-and-aws-security-hub/)
+* [Nine AWS Security Hub best practices](https://aws.amazon.com/blogs/security/nine-aws-security-hub-best-practices/)
 

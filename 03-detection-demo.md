@@ -44,4 +44,6 @@ aws s3api list-buckets --query 'Buckets[?starts_with(Name, `csoa-3-`) == `true`]
 aws cloudformation delete-stack --stack-name csoa-3-securityhub
 ```
 
+# Resources
+* [Automated Response and Remediation with AWS Security Hub](https://aws.amazon.com/blogs/security/automated-response-and-remediation-with-aws-security-hub/)
 

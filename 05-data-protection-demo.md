@@ -36,3 +36,4 @@ aws cloudformation delete-stack --stack-name csoa-5-macie
 
 # Resources
 * [Use Macie to discover sensitive data as part of automated data pipelines](https://aws.amazon.com/blogs/security/use-macie-to-discover-sensitive-data-as-part-of-automated-data-pipelines/)
+* [Amazon Macie Demo with Sample Data](https://github.com/aws-samples/amazon-macie-demo-with-sample-data)

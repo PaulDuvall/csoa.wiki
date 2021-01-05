@@ -159,7 +159,7 @@ aws ecr delete-repository --repository-name container-devsecops-wksp-anchore --f
 aws cloudformation delete-stack --stack-name csoa-7-docker
 ```
 
-# Additional Resources
+# Resources
 
 * [fargate-dev-workshop](https://github.com/aws-samples/amazon-ecs-fargate-workshop-dev-ops-data/tree/master/labs/fargate-dev-workshop)
 * [aws-container-devsecops-workshop](https://container-devsecops.awssecworkshops.com/)
@@ -167,3 +167,4 @@ aws cloudformation delete-stack --stack-name csoa-7-docker
 * [integrating-security-testing-into-your-container-build-pipeline-sdd308-aws-reinforce-2019](https://www.slideshare.net/AmazonWebServices/integrating-security-testing-into-your-container-build-pipeline-sdd308-aws-reinforce-2019)
 * Make changes https://container-devsecops.awssecworkshops.com/01-linting/
 * [OWASP Serverless Top 10](https://owasp.org/www-project-serverless-top-10/)
+* [Zero Trust architectures: An AWS perspective](https://aws.amazon.com/blogs/security/zero-trust-architectures-an-aws-perspective/)

@@ -110,3 +110,4 @@ aws auditmanager create-assessment --cli-input-json file://auditmanager.json
 * [AWS Audit Manager Simplifies Audit Preparation](https://aws.amazon.com/blogs/aws/aws-audit-manager-simplifies-audit-preparation/)
 * [Standardized Architecture for PCI DSS Compliance on AWS](https://aws.amazon.com/quickstart/architecture/compliance-pci/)
 * [DevSecOps for auto healing PCI DSS 3.2.1 violations in AWS using custom AWS Config conformance packs, AWS Systems Manager and AWS CodePipeline](https://aws.amazon.com/blogs/mt/devsecops-auto-healing-pci-dss-3-2-1-violations-aws-using-custom-aws-config-conformance-packs-aws-systems-manager-aws-codepipeline/)
+* [Automate FedRAMP controls in your AWS environment using AWS Config conformance packs](https://aws.amazon.com/blogs/mt/automate-fedramp-controls-aws-environment-using-aws-config-conformance-packs/)

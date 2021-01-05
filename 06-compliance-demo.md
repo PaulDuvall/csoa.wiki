@@ -106,5 +106,7 @@ aws auditmanager create-assessment --cli-input-json file://auditmanager.json
 
 1. Go to the [AWS Audit Manager console](https://console.aws.amazon.com/auditmanager/home) to see the new assessment.
 
+# Resources
 * [AWS Audit Manager Simplifies Audit Preparation](https://aws.amazon.com/blogs/aws/aws-audit-manager-simplifies-audit-preparation/)
 * [Standardized Architecture for PCI DSS Compliance on AWS](https://aws.amazon.com/quickstart/architecture/compliance-pci/)
+* [DevSecOps for auto healing PCI DSS 3.2.1 violations in AWS using custom AWS Config conformance packs, AWS Systems Manager and AWS CodePipeline](https://aws.amazon.com/blogs/mt/devsecops-auto-healing-pci-dss-3-2-1-violations-aws-using-custom-aws-config-conformance-packs-aws-systems-manager-aws-codepipeline/)

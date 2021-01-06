@@ -16,7 +16,7 @@ cd ~/environment/csoa-3/aws-security-hub-workshop/templates
 * Launch the CloudFormation stack by running the command below.
 
 ```
-aws cloudformation create-stack --stack-name csoa-3-securityhub --capabilities CAPABILITY_IAM CAPABILITY_AUTO_EXPAND --disable-rollback --template-body file://sechub-workshop-setup-template.json --parameters ParameterKey=EnableGuardDuty,ParameterValue="No-GuardDuty is already enabled" ParameterKey=EnableSecurityHub,ParameterValue="No-Security Hub is already enabled" ParameterKey=EnableConfig,ParameterValue="Yes-Enable Config"
+aws cloudformation create-stack --stack-name csoa-3-securityhub --capabilities CAPABILITY_IAM CAPABILITY_AUTO_EXPAND --disable-rollback --template-body file://sechub-workshop-setup-template.json --parameters ParameterKey=EnableGuardDuty,ParameterValue="Yes-Enable GuardDuty" ParameterKey=EnableSecurityHub,ParameterValue="Yes-Enable Security Hub" ParameterKey=EnableConfig,ParameterValue="Yes-Enable Config"
 ```
 
 It takes about 4 minutes to launch AWS Security Hub and related stack resources in your AWS account. 

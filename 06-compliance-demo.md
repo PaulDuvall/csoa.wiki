@@ -75,26 +75,6 @@ aws cloudformation delete-stack --stack-name csoa-6-auditmanager
 2. Click the **Delete** button.
 3. Type `Delete` in the text box and click the **Delete** button. Your environment will be terminated. 
 
-# Other Resources
-
-## CLI
-
-Create an empty JSON file:
-
-```
-touch audit-manager-policy.json
-```
-
-1. Copy the contents from **[auditmanager.json](https://raw.githubusercontent.com/PaulDuvall/csoa/master/lesson6-compliance/audit-manager-policy.json?token=AAMLKO4KTVC744R7HI5LHNS76R64I)** to your local **auditmanager.json** file in Cloud9 and save it. 
-1. Modify all references to `123456789012` with your AWS account id in the **auditmanager.json** file. You can get your AWS account id by typing `aws sts get-caller-identity --output text --query 'Account'` from the CLI.
-1. Run the command below to create an AWS Audit Manager assessment. 
-
-```
-aws auditmanager create-assessment --cli-input-json file://auditmanager.json
-```
-
-1. Go to the [AWS Audit Manager console](https://console.aws.amazon.com/auditmanager/home) to see the new assessment.
-
 # Resources
 * [AWS Audit Manager Simplifies Audit Preparation](https://aws.amazon.com/blogs/aws/aws-audit-manager-simplifies-audit-preparation/)
 * [Standardized Architecture for PCI DSS Compliance on AWS](https://aws.amazon.com/quickstart/architecture/compliance-pci/)

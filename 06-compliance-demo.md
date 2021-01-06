@@ -56,7 +56,7 @@ aws cloudformation create-stack --stack-name csoa-6-auditmanager --capabilities 
 It takes less than 1 minute to launch the stack and the Audit Manager assessment begins. You will need to wait up to 24 hours to view collected evidence. You can visit the [Audit Manager](https://console.aws.amazon.com/auditmanager) console to see the assessment configuration.
 
 # View the Source Files
-* TBD
+* In your [Cloud9](https://console.aws.amazon.com/cloud9/) environment, go to the **csoa-6** directory and review the **audit.yml** and **audit-manager-policy.json** files. 
 
 # Delete all Resources
 

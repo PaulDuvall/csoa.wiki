@@ -26,7 +26,7 @@ It takes about 2 minutes to launch the Macie resources in your AWS account.
 * Once you've completed the demo, delete the CloudFormation stack with the command below.
 
 # View the Source Files
-* TBD
+* In your [Cloud9](https://console.aws.amazon.com/cloud9/) environment, go to the **csoa-5** directory and open the **macie.yaml** file and review its contents. 
 
 # Delete CloudFormation Stack
 * Once your review is complete, delete the CloudFormation stack with the command below.

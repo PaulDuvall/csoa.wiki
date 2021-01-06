@@ -11,7 +11,7 @@
 1. Review best practices and select **Create environment**.
 1. Once your Cloud environment has been launched, open a new terminal in Cloud9.
 
-## Configure Cloud9 to use Temporary managed credentials
+## Configure Cloud9 to Disable Temporary managed credentials
 1. From your [Cloud9](https://console.aws.amazon.com/cloud9/) environment, go to Preferences (the gear icon).
 1. Scroll and choose **AWS Settings**.
 1. Deselect the toggle for **AWS Managed temporary credentials**.

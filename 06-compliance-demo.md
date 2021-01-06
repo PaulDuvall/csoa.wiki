@@ -1,17 +1,6 @@
 # AWS Audit Manager
 
-### Update AWS version in CloudShell
-1. From [AWS CloudShell](https://console.aws.amazon.com/cloudshell/home?region=us-east-1), run the following commands: 
-```
-curl "https://awscli.amazonaws.com/awscli-exe-linux-x86_64.zip" -o "awscliv2.zip"
-unzip awscliv2.zip
-sudo ./aws/install --bin-dir /usr/local/bin --install-dir /usr/local/aws-cli --update
-```
-Type the following to ensure that **aws-cli/2.1x** is installed. 
-```
-aws --version
-```
-
+In this example, you will create an AWS Audit Manager assessment from the AWS Management Console and by launching a CloudFormation Stack. 
 
 ## Create an Assessment with the Console
 1. From your [Cloud9](https://console.aws.amazon.com/cloud9/) terminal and type: `aws s3 mb s3://csoa-6-$(aws sts get-caller-identity --output text --query 'Account')`.
@@ -19,7 +8,7 @@ aws --version
 1. Click the **Launch AWS Audit Manager** button.
 1. Click the **Create assessment** button.
 1. Enter a name in the **Assessment name** field (e.g. `csoa-6-console`).
-1. Select the **csoa-6-ACCOUNTID** S3 bucket you created from the AWS CLI.
+1. Select the **csoa-6-ACCOUNTID** S3 bucket you created in a previous step.
 1. In the **Framework** section, enter `AWS Audit Manager Sample Framework`.
 1. Click the **Next** button.
 1. From the **AWS accounts** pane, choose your current AWS account and click **Next**.

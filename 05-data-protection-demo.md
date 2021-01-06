@@ -2,11 +2,11 @@
 
 The code in this demo is from the [Amazon Macie Demo](https://github.com/aws-samples/amazon-macie-demo-with-sample-data) authored by AWS. It demonstrates using AWS CloudFormation to launch Amazon Macie with sample data that gets analyzed by Macie to classify its sensitivity.
 
-* From [AWS CloudShell](https://console.aws.amazon.com/cloudshell/home?region=us-east-1), get the latest code from AWS Samples by running the command below. 
+* From your [Cloud9](https://console.aws.amazon.com/cloud9/) terminal, get the latest code from AWS Samples by running the command below. 
 
 ```
-mkdir ~/csoa-5
-cd ~/csoa-5
+mkdir ~/environment/csoa-5
+cd ~/environment/csoa-5
 git clone https://github.com/aws-samples/amazon-macie-demo-with-sample-data.git
 cd amazon-macie-demo-with-sample-data
 ```

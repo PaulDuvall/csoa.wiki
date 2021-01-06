@@ -4,13 +4,13 @@ The code in this demo is from the [AWS Security Hub Workshop](https://security-h
 
 ## Launch a CloudFormation Stack
 
-* From [AWS CloudShell](https://console.aws.amazon.com/cloudshell/home?region=us-east-1), run the following commands to get the latest code from the AWS Security Hub Workshop.
+* From your [Cloud9](https://console.aws.amazon.com/cloud9/) terminal, run the following commands to get the latest code from the AWS Security Hub Workshop.
 
 ```
-mkdir ~/csoa-3
-cd ~/csoa-3
+mkdir ~/environment/csoa-3
+cd ~/environment/csoa-3
 git clone https://github.com/aws-samples/aws-security-hub-workshop.git
-cd ~/csoa-3/aws-security-hub-workshop/templates
+cd ~/environment/csoa-3/aws-security-hub-workshop/templates
 ```
 
 * Launch the CloudFormation stack by running the command below.

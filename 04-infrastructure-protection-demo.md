@@ -2,7 +2,7 @@
 
 The code in this demo is from the [Amazon VPC Quick Start Reference Deployment](https://github.com/aws-quickstart/quickstart-aws-vpc) authored by AWS.
 
-* From [AWS CloudShell](https://console.aws.amazon.com/cloudshell/home?region=us-east-1), Launch the CloudFormation stack by running the command below.
+* From your [Cloud9](https://console.aws.amazon.com/cloud9/) terminal, launch the CloudFormation stack by running the command below.
 
 ```
 aws cloudformation create-stack --stack-name csoa-4-vpc --capabilities CAPABILITY_IAM CAPABILITY_AUTO_EXPAND --disable-rollback --template-url https://public-pmd.s3.amazonaws.com/aws-vpc.template.yaml --parameters ParameterKey=AvailabilityZones,ParameterValue=us-east-1d\\,us-east-1e

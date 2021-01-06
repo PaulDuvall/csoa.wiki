@@ -98,7 +98,7 @@ View the [CodeCommit repo](https://us-east-1.console.aws.amazon.com/codesuite/co
 3. Go back to the [pipeline](https://console.aws.amazon.com/codesuite/codepipeline/pipelines?region=us-east-1) you created and watch the change.
 
 # View the Source Files
-* TBD
+* In your [Cloud9](https://console.aws.amazon.com/cloud9/) environment, go to the **csoa-1** directory and open each of the files to review the contents. 
 
 # Delete CloudFormation Stack
 * Once finished reviewing, delete the CloudFormation stack with the command below. 

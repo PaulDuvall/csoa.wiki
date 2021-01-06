@@ -13,7 +13,15 @@ It takes about 4 minutes to launch the VPC resources in your AWS account.
 * Go to the [Amazon VPC Console](https://console.aws.amazon.com/vpc/) to see the resources that were provisioned including **Subnets**, **Route Tables**, **Internet Gateways**, **Endpoints**, **Network ACLs**, and **Security Groups**.
 
 # View the Source Files
-* TBD
+* In your [Cloud9](https://console.aws.amazon.com/cloud9/) terminal, run the following command to get the **aws-vpc.template.yaml** downloaded to your environment.
+
+```
+mkdir ~/environment/csoa-4
+cd ~/environment/csoa-4
+aws s3 cp s3://public-pmd.s3.amazonaws.com/aws-vpc.template.yaml aws-vpc.template.yaml
+```
+
+* Go to the **csoa-4** directory and open the **aws-vpc.template.yaml** file and review its contents. 
 
 # Delete CloudFormation Stack
 * Once your review is complete, delete the CloudFormation stack with the command below. 

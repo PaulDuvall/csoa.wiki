@@ -33,7 +33,7 @@ After the CloudFormation stacks (main and nested stacks) are complete, go to the
 * Go to the [AWS Secrets Manager Console](https://console.aws.amazon.com/secretsmanager/).
 
 # View the Source Files
-* TBD
+* In your [Cloud9](https://console.aws.amazon.com/cloud9/) environment, go to the **csoa-3/aws-security-hub-workshop/templates** directory and open each of the files to review the contents. 
 
 # Delete CloudFormation Stacks
 

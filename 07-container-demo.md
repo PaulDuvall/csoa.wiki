@@ -140,7 +140,7 @@ Add the code snippet below to the `secrets_config.json` file and commit the file
 As it goes through the actions in the pipeline, it will perform static analysis via Hadolint, check for any secrets that have been commited to the source code repository using trufflehog, look for any vulnerabilities via Anchore Engine, and publish the container image to ECR.
 
 # View the Source Files
-* TBD
+* Go to [AWS CodeCommit](https://us-east-2.console.aws.amazon.com/codesuite/codecommit/repositories?region=us-east-2) and review all of the source files in each of the repositories.
 
 # Delete all Resources
 

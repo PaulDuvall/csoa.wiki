@@ -67,7 +67,7 @@ touch volume.yml
 1. Copy the contents from **[buildspec.yml](https://raw.githubusercontent.com/PaulDuvall/aws-compliance-workshop/master/lesson2-preventive/buildspec.yml)** to your local **buildspec.yml** file in Cloud9 and save it. 
 1. Copy the contents from **[volume.yml](https://raw.githubusercontent.com/PaulDuvall/aws-compliance-workshop/master/lesson2-preventive/volume.yml)** to your local **volume.yml** file in Cloud9 and save it. 
 1. Copy the contents from **[volume-encrypted.yml](https://raw.githubusercontent.com/PaulDuvall/aws-compliance-workshop/master/lesson2-preventive/volume-encrypted.yml)** to your local **volume-encrypted.yml** file in Cloud9 and save it. 
-1. Copy the source contents from the [csoa-1-cfn-nag-pipeline.yml](https://raw.githubusercontent.com/PaulDuvall/aws-compliance-workshop/master/lesson2-preventive/ccoa-2-cfn-nag-pipeline.yml) file and save it to your local file in your Cloud9 environment called **csoa-1-cfn-nag-pipeline.yml**. This CloudFormation template provisions a deployment pipeline that runs preventive checks via cfn_nag.
+1. Copy the source contents from the **[csoa-1-cfn-nag-pipeline.yml](https://raw.githubusercontent.com/PaulDuvall/aws-compliance-workshop/master/lesson2-preventive/ccoa-2-cfn-nag-pipeline.yml)** file and save it to your local file in your Cloud9 environment called **csoa-1-cfn-nag-pipeline.yml**. This CloudFormation template provisions a deployment pipeline that runs preventive checks via cfn_nag.
 
 ## Launch the CloudFormation stack from the CLI
 ```

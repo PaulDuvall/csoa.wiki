@@ -139,21 +139,20 @@ Add the code snippet below to the `secrets_config.json` file and commit the file
 
 As it goes through the actions in the pipeline, it will perform static analysis via Hadolint, check for any secrets that have been commited to the source code repository using trufflehog, look for any vulnerabilities via Anchore Engine, and publish the container image to ECR.
 
+# View the Source Files
+* TBD
 
 # Delete all Resources
 
-Review the other resources it created. 
-
-* [ECR Repositories](https://us-east-2.console.aws.amazon.com/ecr/repositories?region=us-east-2)
-
-Go back to [AWS CloudShell](https://us-east-2.console.aws.amazon.com/cloudshell/home?region=us-east-2#) in the **us-east-2** region and run the command below to delete the resources provisioned in this demo. It takes over 10 minutes for all resources to be deleted from your account.
+* Go back to [AWS CloudShell](https://us-east-2.console.aws.amazon.com/cloudshell/home?region=us-east-2#) in the **us-east-2** region and run the command below to delete the resources provisioned in this demo. It takes over 10 minutes for all resources to be deleted from your account.
 
 ```
 aws s3api list-buckets --query 'Buckets[?starts_with(Name, `csoa-`) == `true`].[Name]' --output text | xargs -I {} aws s3 rb s3://{} --force
 aws s3api list-buckets --query 'Buckets[?starts_with(Name, `container-devsecops-wksp`) == `true`].[Name]' --output text | xargs -I {} aws s3 rb s3://{} --force
 
-aws ecr delete-repository --repository-name container-devsecops-wksp-anchore --force
+# Wait until the S3 buckets have been terminated
 
+aws ecr delete-repository --repository-name container-devsecops-wksp-anchore --force
 
 aws cloudformation delete-stack --stack-name csoa-7-docker
 ```

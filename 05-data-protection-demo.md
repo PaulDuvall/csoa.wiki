@@ -13,7 +13,6 @@ cd amazon-macie-demo-with-sample-data
 
 * Launch a CloudFormation stack by running the command below. 
 
-
 ```
 aws cloudformation create-stack --stack-name csoa-5-macie \
    --template-body file://macie.yaml \
@@ -26,9 +25,11 @@ It takes about 2 minutes to launch the Macie resources in your AWS account.
 * Then, go to the [Amazon Macie Console](https://console.aws.amazon.com/macie/) and click on **Findings** to see the sensitive data found by Macie. 
 * Once you've completed the demo, delete the CloudFormation stack with the command below.
 
-# Delete all Resources
+# View the Source Files
+* TBD
 
-Run the command below to delete the resources provisioned in this demo. 
+# Delete CloudFormation Stack
+* Once your review is complete, delete the CloudFormation stack with the command below.
 
 ```
 aws cloudformation delete-stack --stack-name csoa-5-macie

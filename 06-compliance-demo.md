@@ -55,6 +55,9 @@ aws cloudformation create-stack --stack-name csoa-6-auditmanager --capabilities 
 
 It takes less than 1 minute to launch the stack and the Audit Manager assessment begins. You will need to wait up to 24 hours to view collected evidence. You can visit the [Audit Manager](https://console.aws.amazon.com/auditmanager) console to see the assessment configuration.
 
+# View the Source Files
+* TBD
+
 # Delete all Resources
 
 Run the command below to delete the resources provisioned in this demo. 

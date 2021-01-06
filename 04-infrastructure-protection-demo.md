@@ -11,6 +11,11 @@ It takes about 4 minutes to launch the VPC resources in your AWS account.
 
 * Ensure the CloudFormation stack is complete by going to the [AWS CloudFormation Console](https://console.aws.amazon.com/cloudformation/).
 * Go to the [Amazon VPC Console](https://console.aws.amazon.com/vpc/) to see the resources that were provisioned including **Subnets**, **Route Tables**, **Internet Gateways**, **Endpoints**, **Network ACLs**, and **Security Groups**.
+
+# View the Source Files
+* TBD
+
+# Delete CloudFormation Stack
 * Once your review is complete, delete the CloudFormation stack with the command below. 
 
 ```

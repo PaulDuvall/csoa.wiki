@@ -32,9 +32,10 @@ After the CloudFormation stacks (main and nested stacks) are complete, go to the
 * Go to the [Amazon Inspector Console](https://console.aws.amazon.com/inspector/).
 * Go to the [AWS Secrets Manager Console](https://console.aws.amazon.com/secretsmanager/).
 
+# View the Source Files
+* TBD
 
 # Delete CloudFormation Stacks
-
 
 * Once you've completed the demo, delete the CloudFormation stacks with the commands below.
 

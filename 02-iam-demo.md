@@ -5,9 +5,8 @@ This demo is based on [Managing AWS Organizations using the open source org-form
 
 ## Enable AWS Organizations
 
-To begin, go to [AWS Organizations](https://console.aws.amazon.com/organizations/) and enable Organizations for your AWS Account. 
-
-From your [Cloud9](https://console.aws.amazon.com/cloud9/) terminal, run the following commands: 
+1. To begin, go to [AWS Organizations](https://console.aws.amazon.com/organizations/) and **enable Organizations** for your AWS Account. 
+1. From your [Cloud9](https://console.aws.amazon.com/cloud9/) terminal, run the following commands: 
 
 ## Install org-formation
 
@@ -23,9 +22,9 @@ org-formation init-pipeline organization.yml --region us-east-1
 
 It will launch a [CloudFormation](https://console.aws.amazon.com/cloudformation/) stack (called `organization-formation-build`) that automatically provisions CodeCommit, CodePipeline, and CodeBuild resources. Once the CloudFormation stack is complete, view the provisioned AWS Developer Tools by going to each of the service links below and finding the `organization-formation*` resources in each of the services. 
 
-* Go to [AWS CodeCommit](https://console.aws.amazon.com/codecommit/) (repository name is `organization-formation`).
-* Go to [AWS CodePipeline](https://console.aws.amazon.com/codepipeline/) (pipeline name is `orgformation-pipeline`).
-* Go to [AWS CodeBuild](https://console.aws.amazon.com/codebuild/) (build project name is `orgformation-build`).
+1. Go to [AWS CodeCommit](https://console.aws.amazon.com/codecommit/) (repository name is `organization-formation`).
+1. Go to [AWS CodePipeline](https://console.aws.amazon.com/codepipeline/) (pipeline name is `orgformation-pipeline`).
+1. Go to [AWS CodeBuild](https://console.aws.amazon.com/codebuild/) (build project name is `orgformation-build`).
 
 ## Add a new Member AWS Account to the AWS Organization
 

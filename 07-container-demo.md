@@ -167,6 +167,6 @@ You can verify the stacks have been terminated by going to the [CloudFormation C
 * [aws-container-devsecops-workshop](https://container-devsecops.awssecworkshops.com/)
 * [aws-container-devsecops-workshop on GitHub](https://github.com/aws-samples/aws-container-devsecops-workshop)
 * [integrating-security-testing-into-your-container-build-pipeline-sdd308-aws-reinforce-2019](https://www.slideshare.net/AmazonWebServices/integrating-security-testing-into-your-container-build-pipeline-sdd308-aws-reinforce-2019)
-* Make changes https://container-devsecops.awssecworkshops.com/01-linting/
+* See [https://container-devsecops.awssecworkshops.com/01-linting/](https://container-devsecops.awssecworkshops.com/01-linting/)
 * [OWASP Serverless Top 10](https://owasp.org/www-project-serverless-top-10/)
 * [Zero Trust architectures: An AWS perspective](https://aws.amazon.com/blogs/security/zero-trust-architectures-an-aws-perspective/)

@@ -159,7 +159,7 @@ aws ecr delete-repository --repository-name container-devsecops-wksp-anchore --f
 aws cloudformation delete-stack --stack-name csoa-7-docker
 ```
 
-You can verify the stacks have been terminated by going to the [CloudFormation Console](https://us-east-2.console.aws.amazon.com/cloudformation/home?region=us-east-2#/) in the **us-east-2** region.  
+You can verify the stacks have been terminated by going to the [CloudFormation Console](https://us-east-2.console.aws.amazon.com/cloudformation/home?region=us-east-2#/stacks) in the **us-east-2** region.  
 
 # Resources
 

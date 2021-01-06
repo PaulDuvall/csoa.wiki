@@ -147,7 +147,7 @@ Review the other resources it created.
 
 * [ECR Repositories](https://us-east-2.console.aws.amazon.com/ecr/repositories?region=us-east-2)
 
-Go back to the [AWS CloudShell](https://us-east-2.console.aws.amazon.com/cloudshell/home?region=us-east-2#) in the **us-east-2** region and run the command below to delete the resources provisioned in this demo. It takes over 10 minutes for all resources to be deleted from your account.  
+Go back to [AWS CloudShell](https://us-east-2.console.aws.amazon.com/cloudshell/home?region=us-east-2#) in the **us-east-2** region and run the command below to delete the resources provisioned in this demo. It takes over 10 minutes for all resources to be deleted from your account.
 
 ```
 aws s3api list-buckets --query 'Buckets[?starts_with(Name, `csoa-`) == `true`].[Name]' --output text | xargs -I {} aws s3 rb s3://{} --force
@@ -158,6 +158,8 @@ aws ecr delete-repository --repository-name container-devsecops-wksp-anchore --f
 
 aws cloudformation delete-stack --stack-name csoa-7-docker
 ```
+
+You can verify the stacks have been terminated by going to the [CloudFormation Console](https://us-east-2.console.aws.amazon.com/cloudformation/home?region=us-east-2#/) in the **us-east-2** region.  
 
 # Resources
 

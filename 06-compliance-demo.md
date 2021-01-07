@@ -46,7 +46,7 @@ Create an empty YAML file.
 cd ~/environment/csoa-6
 touch audit.yml
 ```
-1. Copy the contents from **[audit.yml](https://raw.githubusercontent.com/PaulDuvall/csoa/master/lesson6-compliance/audit.yml?token=AAMLKO7HHUEMM2WG7C6DN4S76XKAY)** to your local **audit.yml** file in Cloud9 and save it. 
+1. Copy the contents from **[audit.yml](https://raw.githubusercontent.com/PaulDuvall/csoa/master/lesson6-compliance/audit.yml?token=AAMLKO5AX44ACCT4OGUY773AAC6GK)** to your local **audit.yml** file in Cloud9 and save it. 
 1. Run the command below to launch a CloudFormation stack that generates an Audit Manager assessment. 
 
 ```

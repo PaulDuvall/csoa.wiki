@@ -18,7 +18,7 @@ It takes about 4 minutes to launch the VPC resources in your AWS account.
 ```
 mkdir ~/environment/csoa-4
 cd ~/environment/csoa-4
-aws s3 cp s3://public-pmd.s3.amazonaws.com/aws-vpc.template.yaml aws-vpc.template.yaml
+aws s3 cp s3://public-pmd/aws-vpc.template.yaml aws-vpc.template.yaml
 ```
 
 * Go to the **csoa-4** directory and open the **aws-vpc.template.yaml** file and review its contents. 

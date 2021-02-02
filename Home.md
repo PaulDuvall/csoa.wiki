@@ -1,7 +1,7 @@
-Welcome to the Continuous Security on AWS Workshop. 
+Welcome to the Continuous Security on AWS LiveLessons course. 
 # Demos
 
-A list of the demos for the Continuous Security on AWS LiveLessons course.
+Here is a list of the demos used in the course. 
 
 Category | Services | Example
 ---------- | ------------ | ------------

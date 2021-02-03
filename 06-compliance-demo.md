@@ -71,7 +71,7 @@ aws iam remove-role-from-instance-profile --instance-profile-name instance-profi
 aws iam delete-role --role-name csoa-cloud9-instance-role
 aws auditmanager list-assessments
 aws auditmanager delete-assessment --assessment-id ASSESSMENT-ID
-aws cloudformation delete-stack --stack-name csoa-6-auditmanager
+aws cloudformation delete-stack --stack-name csoa-6-auditmanager --region us-east-1
 ```
 
 1. Go to the [Cloud9](https://console.aws.amazon.com/cloud9/home?region=us-east-1) console and *select* the environment you created in Lesson 1 (e.g. `#csoa-` *yourinitials*).

@@ -4,6 +4,7 @@
 sudo rm -rf ~/environment/csoa-7
 mkdir ~/environment/csoa-7
 cd csoa-7
+aws s3 mb s3://csoa-7-$(aws sts get-caller-identity --output text --query 'Account')
 git clone https://github.com/PaulDuvall/csoa.git
 cd csoa
 zip csoa-lesson7.zip *.*

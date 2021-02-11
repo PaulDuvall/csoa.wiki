@@ -1,20 +1,21 @@
 # Deploying Container Security Checks in a Pipeline
 
 ```
+aws s3api list-buckets --query 'Buckets[?starts_with(Name, `csoa-7-`) == `true`].[Name]' --output text | xargs -I {} aws s3 rb s3://{} --force
 sudo rm -rf ~/environment/csoa-7
 mkdir ~/environment/csoa-7
 cd csoa-7
 aws s3 mb s3://csoa-7-$(aws sts get-caller-identity --output text --query 'Account')
 git clone https://github.com/PaulDuvall/csoa.git
 cd csoa
-zip csoa-lesson7.zip *.*
+zip csoa-lesson7.zip *.* -x '*.git*'
 aws s3 sync ~/environment/csoa s3://csoa-7-$(aws sts get-caller-identity --output text --query 'Account')
 ```
 
 Now, run the commands to launch the CloudFormation stack.
 
 ```
-aws cloudformation create-stack --stack-name csoa-7-pipeline --capabilities CAPABILITY_IAM CAPABILITY_AUTO_EXPAND CAPABILITY_NAMED_IAM --disable-rollback --template-body file://csoa-7-pipeline.yml
+aws cloudformation create-stack --stack-name csoa-7-pipeline --template-body file:///home/ec2-user/environment/csoa-7/csoa-7-pipeline.yml --parameters ParameterKey=EmailAddress,ParameterValue=you@example.com --capabilities CAPABILITY_NAMED_IAM --disable-rollback
 ```
 
 It takes about 2 minutes to launch the container security pipeline and related resources in your AWS account. 

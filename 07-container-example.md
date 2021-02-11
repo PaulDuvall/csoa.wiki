@@ -9,7 +9,7 @@ aws s3 mb s3://csoa-7-$(aws sts get-caller-identity --output text --query 'Accou
 git clone https://github.com/PaulDuvall/csoa.git
 cd csoa
 zip csoa-lesson7.zip *.* -x '*.git*'
-aws s3 sync ~/environment/csoa s3://csoa-7-$(aws sts get-caller-identity --output text --query 'Account')
+aws s3 sync ~/environment/csoa-7/csoa s3://csoa-7-$(aws sts get-caller-identity --output text --query 'Account')
 ```
 
 Now, run the commands to launch the CloudFormation stack.

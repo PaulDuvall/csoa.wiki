@@ -15,7 +15,7 @@ aws s3 sync ~/environment/csoa-7/csoa s3://csoa-7-$(aws sts get-caller-identity 
 Now, run the commands to launch the CloudFormation stack.
 
 ```
-aws cloudformation create-stack --stack-name csoa-7-pipeline --template-body file:///home/ec2-user/environment/csoa-7/csoa-7-pipeline.yml --parameters ParameterKey=EmailAddress,ParameterValue=you@example.com --capabilities CAPABILITY_NAMED_IAM --disable-rollback
+aws cloudformation create-stack --stack-name csoa-7-pipeline --template-body file:///home/ec2-user/environment/csoa-7/lesson7-deployment-arch/csoa-7-pipeline.yml --parameters ParameterKey=EmailAddress,ParameterValue=you@example.com --capabilities CAPABILITY_NAMED_IAM --disable-rollback
 ```
 
 It takes about 2 minutes to launch the container security pipeline and related resources in your AWS account. 

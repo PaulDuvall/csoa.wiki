@@ -1,6 +1,9 @@
 # Deploying Container Security Checks in a Pipeline
 
 ```
+sudo rm -rf ~/environment/csoa-7
+mkdir ~/environment/csoa-7
+cd csoa-7
 git clone https://github.com/PaulDuvall/csoa.git
 cd csoa
 zip csoa-lesson7.zip *.*

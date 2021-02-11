@@ -8,14 +8,14 @@ This demo is based on [Container DevSecOps with AWS CodePipeline using Hadolint 
 ```
 mkdir ~/csoa-7
 cd ~/csoa-7
-git clone https://github.com/aws-samples/aws-container-devsecops-workshop.git
+git clone https://github.com/PaulDuvall/aws-container-devsecops-workshop.git
 cd aws-container-devsecops-workshop
 ```
 
 Now, run the commands to launch the CloudFormation stack.
 
 ```
-aws cloudformation create-stack --stack-name csoa-7-docker --capabilities CAPABILITY_IAM CAPABILITY_AUTO_EXPAND CAPABILITY_NAMED_IAM --disable-rollback --template-body file://container-devsecops-workshop.yml
+aws cloudformation create-stack --stack-name csoa-7-docker --capabilities CAPABILITY_IAM CAPABILITY_AUTO_EXPAND CAPABILITY_NAMED_IAM --disable-rollback --template-body file://container-devsecops-workshop.yml --region us-east-1
 ```
 
 It takes about 15 minutes to launch the container security pipeline and related resources in your AWS account. 

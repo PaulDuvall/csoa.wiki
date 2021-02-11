@@ -154,7 +154,7 @@ aws s3api list-buckets --query 'Buckets[?starts_with(Name, `container-devsecops-
 
 aws ecr delete-repository --repository-name container-devsecops-wksp-anchore --force
 
-aws cloudformation delete-stack --stack-name csoa-7-pipeline
+aws cloudformation delete-stack --stack-name csoa-7-pipeline --region us-east-1
 ```
 
 You can verify the stacks have been terminated by going to the [CloudFormation Console](https://us-east-2.console.aws.amazon.com/cloudformation/home?region=us-east-2#/stacks) in the **us-east-2** region.  

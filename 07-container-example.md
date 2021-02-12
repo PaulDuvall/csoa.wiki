@@ -161,6 +161,7 @@ You can verify the stacks have been terminated by going to the [CloudFormation C
 
 # Resources
 
+* [Error: "Cannot connect to the Docker daemon" when running a build](https://docs.aws.amazon.com/codebuild/latest/userguide/troubleshooting.html#troubleshooting-cannot-connect-to-docker-daemon)
 * [aws-container-devsecops-workshop](https://container-devsecops.awssecworkshops.com/)
 * [aws-container-devsecops-workshop on GitHub](https://github.com/aws-samples/aws-container-devsecops-workshop)
 * [integrating-security-testing-into-your-container-build-pipeline-sdd308-aws-reinforce-2019](https://www.slideshare.net/AmazonWebServices/integrating-security-testing-into-your-container-build-pipeline-sdd308-aws-reinforce-2019)

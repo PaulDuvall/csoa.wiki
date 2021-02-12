@@ -110,6 +110,7 @@ As it goes through the actions in the [pipeline](https://us-east-2.console.aws.a
 
 ```
 cd ~
+sudo rm -rf csoa-7-container-devsecops
 git clone https://git-codecommit.us-east-2.amazonaws.com/v1/repos/csoa-7-container-devsecops
 
 cd csoa-7-container-devsecops

@@ -97,9 +97,9 @@ CMD python ./index.py
 
 `Reason: AWS API Key`
 
-* From the same [AWS CodeCommit](https://us-east-2.console.aws.amazon.com/codesuite/codecommit/repositories/csoa-7-container-devsecops/browse?region=us-east-2) repository, double click on the `index.py` file and remove the line that starts with `access_key` and commit the file to CodeCommit.
+* From the same [AWS CodeCommit](https://us-east-2.console.aws.amazon.com/codesuite/codecommit/repositories/csoa-7-container-devsecops/browse?region=us-east-2) repository, double click on the `index.py` file and remove the line that starts with `access_key` and commit the file to CodeCommit. 
 
-As it goes through the actions in the [pipeline](https://us-east-2.console.aws.amazon.com/codesuite/codepipeline/pipelines?region=us-east-2), it will perform static analysis of the Dockerfile via Hadolint and check for any secrets that have been commited to the source code repository using trufflehog.
+As it goes through the actions in the [pipeline](https://us-east-2.console.aws.amazon.com/codesuite/codepipeline/pipelines?region=us-east-2), it will perform static analysis of the Dockerfile via Hadolint and check for any secrets that have been commited to the source code repository using trufflehog. It will fail again because the access keys are still in your Git history. To fix this, run the following steps: 
 
 1. Go to the [IAM Console](https://console.aws.amazon.com/iam/).
 1. Click on your current userid.

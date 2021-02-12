@@ -152,9 +152,9 @@ aws s3api list-buckets --query 'Buckets[?starts_with(Name, `container-devsecops-
 
 # Wait until the S3 buckets have been terminated
 
-aws ecr delete-repository --repository-name container-devsecops-wksp-anchore --force
+aws ecr delete-repository --repository-name container-devsecops-wksp-anchore --force --region us-east-1
 
-aws cloudformation delete-stack --stack-name csoa-7-docker
+aws cloudformation delete-stack --stack-name csoa-7-docker --region us-east-1
 ```
 
 You can verify the stacks have been terminated by going to the [CloudFormation Console](https://us-east-2.console.aws.amazon.com/cloudformation/home?region=us-east-2#/stacks) in the **us-east-2** region.  

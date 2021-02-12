@@ -2,20 +2,20 @@
 
 ```
 aws s3api list-buckets --query 'Buckets[?starts_with(Name, `csoa-7-`) == `true`].[Name]' --output text | xargs -I {} aws s3 rb s3://{} --force
-sudo rm -rf ~/environment/csoa-7
-mkdir ~/environment/csoa-7
-cd ~/environment/csoa-7
+sudo rm -rf ~/csoa-7
+mkdir ~/csoa-7
+cd ~/csoa-7
 aws s3 mb s3://csoa-7-$(aws sts get-caller-identity --output text --query 'Account')
 git clone https://github.com/PaulDuvall/csoa.git
 cd csoa/lesson7-deployment-arch
 zip csoa-lesson7.zip *.* -x '*.git*'
-aws s3 sync ~/environment/csoa-7/csoa/lesson7-deployment-arch s3://csoa-7-$(aws sts get-caller-identity --output text --query 'Account')
+aws s3 sync ~/csoa-7/csoa/lesson7-deployment-arch s3://csoa-7-$(aws sts get-caller-identity --output text --query 'Account')
 ```
 
 Now, run the commands to launch the CloudFormation stack.
 
 ```
-aws cloudformation create-stack --stack-name csoa-7-pipeline --template-body file:///home/ec2-user/environment/csoa-7/csoa/lesson7-deployment-arch/csoa-7-pipeline.yml --parameters ParameterKey=EmailAddress,ParameterValue=you@example.com ParameterKey=CodeCommitS3Bucket,ParameterValue=csoa-7-$(aws sts get-caller-identity --output text --query 'Account') ParameterKey=CodeCommitS3Key,ParameterValue=csoa-lesson7.zip --capabilities CAPABILITY_NAMED_IAM --disable-rollback --region us-east-1
+aws cloudformation create-stack --stack-name csoa-7-pipeline --template-body file:///home/ec2-user/csoa-7/csoa/lesson7-deployment-arch/csoa-7-pipeline.yml --parameters ParameterKey=EmailAddress,ParameterValue=you@example.com ParameterKey=CodeCommitS3Bucket,ParameterValue=csoa-7-$(aws sts get-caller-identity --output text --query 'Account') ParameterKey=CodeCommitS3Key,ParameterValue=csoa-lesson7.zip --capabilities CAPABILITY_NAMED_IAM --disable-rollback --region us-east-1
 ```
 
 It takes about 2 minutes to launch the container security pipeline and related resources in your AWS account. 

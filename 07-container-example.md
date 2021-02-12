@@ -128,9 +128,11 @@ git filter-branch --force --index-filter \
   --prune-empty --tag-name-filter cat -- --all
 
 git push origin --force --all
+
+# Prompt to enter username and password
 ```
 
-It should successfully pass all stages in the [pipeline](https://us-east-2.console.aws.amazon.com/codesuite/codepipeline/pipelines?region=us-east-2).
+CodePipeline will intitate a new pipeline run and it should successfully pass all stages in the [pipeline](https://us-east-2.console.aws.amazon.com/codesuite/codepipeline/pipelines?region=us-east-2).
 
 # View the Source Files
 * Go to [AWS CodeCommit](https://us-east-2.console.aws.amazon.com/codesuite/codecommit/repositories/csoa-7-container-devsecops/browse?region=us-east-2) and review all of the source files in each of the repositories.

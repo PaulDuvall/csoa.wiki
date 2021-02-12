@@ -53,7 +53,7 @@ CMD /usr/games/fortune | /usr/games/cowsay
 ```
 
 * Go back to [AWS CodePipeline](https://us-east-2.console.aws.amazon.com/codesuite/codepipeline/pipelines?region=us-east-2) to see the pipeline running.
-* You should receive an error in CodeBuild that looks something like this: 
+* You should receive an error in the **DockerLint** CodeBuild action that looks something like this: 
 
 ```
 Ranges can only match single chars (mentioned due to duplicates).

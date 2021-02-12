@@ -22,7 +22,7 @@ It takes about 2 minutes to launch the container security pipeline and related r
 
 * Go to the [AWS CloudFormation console](https://us-east-2.console.aws.amazon.com/cloudformation/home) in the **us-east-2** region.
 * Once the CloudFormation stack is complete, go to [AWS CodePipeline](https://us-east-2.console.aws.amazon.com/codesuite/codepipeline/pipelines?region=us-east-2) and choose the `csoa-7-container-devsecops` pipeline.  
-* Next, go to [AWS CodeCommit](https://us-east-2.console.aws.amazon.com/codesuite/codecommit/repositories?region=us-east-2) and choose the `csoa-7-container-devsecops` repository.
+* Next, go to **csoa-7-container-devsecops** [AWS CodeCommit](https://us-east-2.console.aws.amazon.com/codesuite/codecommit/repositories/csoa-7-container-devsecops/browse?region=us-east-2) repository.
 * Create a new `Dockerfile` file and add the following code and commit the changes:
 ```
 # ===== Flawed Dockerfile, do not use for running a Docker Container =====

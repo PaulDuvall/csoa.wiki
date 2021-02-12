@@ -99,7 +99,15 @@ CMD python ./index.py
 
 * From the same [AWS CodeCommit](https://us-east-2.console.aws.amazon.com/codesuite/codecommit/repositories/csoa-7-container-devsecops/browse?region=us-east-2) repository, double click on the `index.py` file and remove the line that starts with `access_key` and commit the file to CodeCommit.
 
-As it goes through the actions in the [pipeline](https://us-east-2.console.aws.amazon.com/codesuite/codepipeline/pipelines?region=us-east-2), it will perform static analysis of the Dockerfile via Hadolint and check for any secrets that have been commited to the source code repository using trufflehog
+As it goes through the actions in the [pipeline](https://us-east-2.console.aws.amazon.com/codesuite/codepipeline/pipelines?region=us-east-2), it will perform static analysis of the Dockerfile via Hadolint and check for any secrets that have been commited to the source code repository using trufflehog.
+
+```
+git filter-branch --force --index-filter \
+  "git rm --cached --ignore-unmatch index.py" \
+  --prune-empty --tag-name-filter cat -- --all
+
+git push origin --force --all
+```
 
 # View the Source Files
 * Go to [AWS CodeCommit](https://us-east-2.console.aws.amazon.com/codesuite/codecommit/repositories?region=us-east-2) and review all of the source files in each of the repositories.

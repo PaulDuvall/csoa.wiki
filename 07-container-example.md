@@ -56,20 +56,16 @@ CMD /usr/games/fortune | /usr/games/cowsay
 * You should receive an error in CodeBuild that looks something like this: 
 
 ```
-It should contain one of the keys 'ignored' or 'trustedRegistries'. For example:
+Ranges can only match single chars (mentioned due to duplicates).
 
-ignored:
-    - DL3000
-    - SC1099
+Pin versions in apt get install. Instead of `apt-get install <package>` use `apt-get install <package>=<version>
 
+Delete the apt-get lists after installing something
 
-The key 'trustedRegistries' should contain the names of the allowed docker registries:
+Pin versions in pip. Instead of `pip install <package>` use `pip install <package>==<version>
 
-allowedRegistries:
-    - docker.io
-    - my-company.com
+Avoid additional packages by specifying `--no-install-recommends`
 
-Error in $: expected record (:*:), encountered Null
 ```
 
 * Go back to [AWS CodeCommit](https://us-east-2.console.aws.amazon.com/codesuite/codecommit/repositories?region=us-east-2) and choose the `csoa-7-container-devsecops` repository again.

@@ -37,7 +37,7 @@ RUN apt-get update \
 CMD /usr/games/fortune | /usr/games/cowsay
 ```
 
-* From the same [AWS CodeCommit](https://us-east-2.console.aws.amazon.com/codesuite/codecommit/repositories?region=us-east-2) repository, double click on the `secrets_config.json` file and add the following code snippet and commit the file to CodeCommit:
+* From the same [AWS CodeCommit](https://us-east-2.console.aws.amazon.com/codesuite/codecommit/repositories/csoa-7-container-devsecops/browse?region=us-east-2) repository, double click on the `secrets_config.json` file and add the following code snippet and commit the file to CodeCommit:
 
 ```
 {

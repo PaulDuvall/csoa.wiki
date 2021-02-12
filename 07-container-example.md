@@ -68,7 +68,7 @@ Avoid additional packages by specifying `--no-install-recommends`
 
 ```
 
-* Go back to [AWS CodeCommit](https://us-east-2.console.aws.amazon.com/codesuite/codecommit/repositories?region=us-east-2) and choose the `csoa-7-container-devsecops` repository again.
+* Go back to [AWS CodeCommit](https://us-east-2.console.aws.amazon.com/codesuite/codecommit/repositories/csoa-7-container-devsecops/browse?region=us-east-2) again.
 * Double click on the `Dockerfile` file and replace the contents of the file with the following code snippet and commit the changes:
 
 ```
@@ -123,7 +123,7 @@ git push origin --force --all
 It should successfully pass all stages in the [pipeline](https://us-east-2.console.aws.amazon.com/codesuite/codepipeline/pipelines?region=us-east-2).
 
 # View the Source Files
-* Go to [AWS CodeCommit](https://us-east-2.console.aws.amazon.com/codesuite/codecommit/repositories?region=us-east-2) and review all of the source files in each of the repositories.
+* Go to [AWS CodeCommit](https://us-east-2.console.aws.amazon.com/codesuite/codecommit/repositories/csoa-7-container-devsecops/browse?region=us-east-2) and review all of the source files in each of the repositories.
 
 # Delete all Resources
 

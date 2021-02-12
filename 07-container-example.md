@@ -74,7 +74,7 @@ Avoid additional packages by specifying `--no-install-recommends`
 ```
 FROM python:latest
 
-LABEL maintainer="Sasquatch"
+LABEL maintainer="CSOA"
 
 COPY . /app
 

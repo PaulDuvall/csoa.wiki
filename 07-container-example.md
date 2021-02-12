@@ -101,13 +101,26 @@ CMD python ./index.py
 
 As it goes through the actions in the [pipeline](https://us-east-2.console.aws.amazon.com/codesuite/codepipeline/pipelines?region=us-east-2), it will perform static analysis of the Dockerfile via Hadolint and check for any secrets that have been commited to the source code repository using trufflehog.
 
+1. Go to the [IAM Console](https://console.aws.amazon.com/iam/).
+1. Click on your current userid.
+1. Select the **Security credentials** tab.
+1. Within the *HTTPS Git credentials for AWS CodeCommit* section, click on the **Generate credentials** button.
+1. Click the **Download credentials** button and save the file.
+1. From [AWS CloudShell](https://us-east-2.console.aws.amazon.com/cloudshell/home?region=us-east-2#), type the following:
+
 ```
+git clone https://git-codecommit.us-east-2.amazonaws.com/v1/repos/csoa-7-container-devsecops
+
+cd csoa-7-container-devsecops
+
 git filter-branch --force --index-filter \
   "git rm --cached --ignore-unmatch index.py" \
   --prune-empty --tag-name-filter cat -- --all
 
 git push origin --force --all
 ```
+
+It should successfully pass all stages in the [pipeline](https://us-east-2.console.aws.amazon.com/codesuite/codepipeline/pipelines?region=us-east-2).
 
 # View the Source Files
 * Go to [AWS CodeCommit](https://us-east-2.console.aws.amazon.com/codesuite/codecommit/repositories?region=us-east-2) and review all of the source files in each of the repositories.

@@ -15,7 +15,7 @@ cd aws-container-devsecops-workshop
 Now, run the commands to launch the CloudFormation stack.
 
 ```
-aws cloudformation create-stack --stack-name csoa-7-docker --capabilities CAPABILITY_IAM CAPABILITY_AUTO_EXPAND CAPABILITY_NAMED_IAM --disable-rollback --template-body file://container-devsecops-workshop.yml --region us-east-1
+aws cloudformation create-stack --stack-name csoa-7-docker --capabilities CAPABILITY_IAM CAPABILITY_AUTO_EXPAND CAPABILITY_NAMED_IAM --disable-rollback --template-body file://container-devsecops-workshop.yml --region us-east-2
 ```
 
 It takes about 15 minutes to launch the container security pipeline and related resources in your AWS account. 
@@ -152,9 +152,9 @@ aws s3api list-buckets --query 'Buckets[?starts_with(Name, `container-devsecops-
 
 # Wait until the S3 buckets have been terminated
 
-aws ecr delete-repository --repository-name container-devsecops-wksp-anchore --force --region us-east-1
+aws ecr delete-repository --repository-name container-devsecops-wksp-anchore --force --region us-east-2
 
-aws cloudformation delete-stack --stack-name csoa-7-docker --region us-east-1
+aws cloudformation delete-stack --stack-name csoa-7-docker --region us-east-2
 ```
 
 You can verify the stacks have been terminated by going to the [CloudFormation Console](https://us-east-2.console.aws.amazon.com/cloudformation/home?region=us-east-2#/stacks) in the **us-east-2** region.  

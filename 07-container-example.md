@@ -109,6 +109,7 @@ As it goes through the actions in the [pipeline](https://us-east-2.console.aws.a
 1. From [AWS CloudShell](https://us-east-2.console.aws.amazon.com/cloudshell/home?region=us-east-2#), type the following:
 
 ```
+cd ~
 git clone https://git-codecommit.us-east-2.amazonaws.com/v1/repos/csoa-7-container-devsecops
 
 cd csoa-7-container-devsecops

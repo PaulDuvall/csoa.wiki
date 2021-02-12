@@ -113,6 +113,10 @@ cd ~
 sudo rm -rf csoa-7-container-devsecops
 git clone https://git-codecommit.us-east-2.amazonaws.com/v1/repos/csoa-7-container-devsecops
 
+# Prompt to enter username and password
+```
+
+```
 cd csoa-7-container-devsecops
 
 git config --global user.name "NAME"

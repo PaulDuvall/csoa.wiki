@@ -15,42 +15,38 @@ aws s3 sync ~/csoa-7/csoa/lesson7-deployment-arch s3://csoa-7-$(aws sts get-call
 Now, run the commands to launch the CloudFormation stack.
 
 ```
-aws cloudformation create-stack --stack-name csoa-7-pipeline --template-body file:///home/cloudshell-user/csoa-7/csoa/lesson7-deployment-arch/csoa-7-pipeline.yml --parameters ParameterKey=EmailAddress,ParameterValue=you@example.com ParameterKey=CodeCommitS3Bucket,ParameterValue=csoa-7-$(aws sts get-caller-identity --output text --query 'Account') ParameterKey=CodeCommitS3Key,ParameterValue=csoa-lesson7.zip --capabilities CAPABILITY_NAMED_IAM --disable-rollback --region us-east-2
+aws cloudformation create-stack --stack-name csoa-7-container-devsecops --template-body file:///home/cloudshell-user/csoa-7/csoa/lesson7-deployment-arch/csoa-7-container-devsecops.yml --parameters ParameterKey=EmailAddress,ParameterValue=you@example.com ParameterKey=CodeCommitS3Bucket,ParameterValue=csoa-7-$(aws sts get-caller-identity --output text --query 'Account') ParameterKey=CodeCommitS3Key,ParameterValue=csoa-lesson7.zip --capabilities CAPABILITY_NAMED_IAM --disable-rollback --region us-east-2
 ```
 
 It takes about 2 minutes to launch the container security pipeline and related resources in your AWS account. 
 
 
-* Go to the [AWS CloudFormation console](https://us-east-2.console.aws.amazon.com/cloudformation/home) in the **us-east-2** region. The main stack (`csoa-7-docker` creates several nested stacks (`csoa-7-docker-AnchoreVpcStack-GENERATEDID`, `csoa-7-docker-AnchoreStack-GENERATEDID`, `aws-cloud9-container-devsecops-wksp-ide-GENERATEDID`, and `csoa-7-docker-InitialPipeline-GENERATEDID`). It takes about 10 minutes to launch all of the stacks. 
-* Once the CloudFormation stacks are complete, go to [AWS CodePipeline](https://us-east-2.console.aws.amazon.com/codesuite/codepipeline/pipelines?region=us-east-2) and choose the `container-devsecops-wksp-pipeline` pipeline. Note that the `Validation` CodeBuild action in the `StaticAnalysis-DockerfileConfiguration` stage has failed. This is because there's no populated buildspec file.  
-* Next, go to [AWS CodeCommit](https://us-east-2.console.aws.amazon.com/codesuite/codecommit/repositories?region=us-east-2) and choose the `container-devsecops-wksp-config` repository.
-* Double click on the `buildspec_dockerfile.yml` file and add the following code and commit the changes:
+* Go to the [AWS CloudFormation console](https://us-east-2.console.aws.amazon.com/cloudformation/home) in the **us-east-2** region.
+* Once the CloudFormation stack is complete, go to [AWS CodePipeline](https://us-east-2.console.aws.amazon.com/codesuite/codepipeline/pipelines?region=us-east-2) and choose the `csoa-7-container-devsecops` pipeline.  
+* Next, go to [AWS CodeCommit](https://us-east-2.console.aws.amazon.com/codesuite/codecommit/repositories?region=us-east-2) and choose the `csoa-7-container-devsecops` repository.
+* Double click on the `Dockerfile` file and add the following code and commit the changes:
 ```
-version: 0.2
+FROM python:latest
 
-phases:
-    pre_build:
-        commands:
-        - echo "Copying hadolint.yml to the application directory"
-        - cp hadolint.yml $CODEBUILD_SRC_DIR_AppSource/hadolint.yml
-        - echo "Switching to the application directory"
-        - cd $CODEBUILD_SRC_DIR_AppSource
-        - echo "Pulling the hadolint docker image"
-        - docker pull hadolint/hadolint:v1.16.2
-    build:
-        commands:
-        - echo "Build started on $(date)"
-        - echo "Scanning with Hadolint..."        
-        - result=`docker run --rm -i -v ${PWD}/hadolint.yml:/.hadolint.yaml hadolint/hadolint:v1.16.2 hadolint -f json - < Dockerfile`
-    post_build:
-        commands:
-        - echo "Lint Results:"
-        - echo $result | jq . 
-        - aws ssm put-parameter --name "codebuild-dockerfile-results" --type "String" --value "$result" --overwrite
-        - echo Build completed on `date`
+LABEL maintainer="Sasquatch"
+
+COPY . /app
+
+WORKDIR /app
+RUN pip install -r requirements.txt
+
+ENV APACHE_RUN_USER www-data
+ENV APACHE_RUN_GROUP www-data
+ENV APACHE_LOG_DIR /var/log/apache2
+
+EXPOSE 5000
+
+USER root
+
+CMD python ./index.py
 ```
 
-* Go back to [AWS CodePipeline](https://us-east-2.console.aws.amazon.com/codesuite/codepipeline/pipelines?region=us-east-2) and choose the `container-devsecops-wksp-pipeline` pipeline and click the **Release Change** button.
+* Go back to [AWS CodePipeline](https://us-east-2.console.aws.amazon.com/codesuite/codepipeline/pipelines?region=us-east-2) to see the pipeline running.
 * You should receive an error in CodeBuild that looks something like this: 
 ```
 It should contain one of the keys 'ignored' or 'trustedRegistries'. For example:
@@ -69,7 +65,7 @@ allowedRegistries:
 Error in $: expected record (:*:), encountered Null
 ```
 
-* Go back to [AWS CodeCommit](https://us-east-2.console.aws.amazon.com/codesuite/codecommit/repositories?region=us-east-2) and choose the `container-devsecops-wksp-config` repository again.
+* Go back to [AWS CodeCommit](https://us-east-2.console.aws.amazon.com/codesuite/codecommit/repositories?region=us-east-2) and choose the `csoa-7-container-devsecops` repository again.
 * Open `hadolint.yml` and replace it with the following code snippet and commit the changes.
 ```
 ignored: 
@@ -78,36 +74,6 @@ ignored:
   - DL3002
   - DL3007
 ```
-
-
-While you're doing this, modify the `buildspec_secrets.yml` file with the code snippet below and commit your changes to CodeCommit.
-
-```
-version: 0.2
-
-phases:
-  pre_build:
-    commands:
-    - echo "Setting CodeCommit Credentials"
-    - git config --global credential.helper '!aws codecommit credential-helper $@'
-    - git config --global credential.UseHttpPath true
-    - echo "Copying secrets_config.json to the application directory"
-    - cp secrets_config.json $CODEBUILD_SRC_DIR_AppSource/secrets_config.json
-    - echo "Switching to the application directory"
-    - echo "Installing truffleHog"
-    - which pip3 && pip3 --version
-    - which python3 && python3 --version
-    - pip3 install 'truffleHog>=2.1.0,<3.0'
-  build:
-    commands:
-    - echo "Build started on $(date)"
-    - echo "Scanning with truffleHog..."
-    - trufflehog --regex --rules secrets_config.json --entropy=False "$APP_REPO_URL"
-  post_build:
-    commands:
-    - echo "Build completed on $(date)"
-```
-
 
 Add the code snippet below to the `secrets_config.json` file and commit the file. 
 
@@ -133,11 +99,11 @@ Add the code snippet below to the `secrets_config.json` file and commit the file
     "Password in URL": "[a-zA-Z]{3,10}://[^/\\s:@]{3,20}:[^/\\s:@]{3,20}@.{1,100}[\"'\\s]"
 }
 ```
-* Go back to [AWS CodePipeline](https://us-east-2.console.aws.amazon.com/codesuite/codepipeline/pipelines?region=us-east-2) and choose the `container-devsecops-wksp-pipeline` pipeline and click the **Release Change** button. It will fail the `StaticAnalysis-Secrets` stage.
-* Go back to [AWS CodeCommit](https://us-east-2.console.aws.amazon.com/codesuite/codecommit/repositories?region=us-east-2) but choose the `container-devsecops-wksp-app` repository. Edit the `index.py` and remove the `access key` line and commit the changes. 
-* Go back to [AWS CodePipeline](https://us-east-2.console.aws.amazon.com/codesuite/codepipeline/pipelines?region=us-east-2) and choose the `container-devsecops-wksp-pipeline` pipeline and click the **Release Change** button.
+* Go back to [AWS CodePipeline](https://us-east-2.console.aws.amazon.com/codesuite/codepipeline/pipelines?region=us-east-2) and choose the `csoa-7-container-devsecops` pipeline and click the **Release Change** button. It will fail the `StaticAnalysis-Secrets` stage.
+* Go back to [AWS CodeCommit](https://us-east-2.console.aws.amazon.com/codesuite/codecommit/repositories?region=us-east-2) but choose the `csoa-7-container-devsecops` repository. Edit the `index.py` and remove the `access key` line and commit the changes. 
+* Go back to [AWS CodePipeline](https://us-east-2.console.aws.amazon.com/codesuite/codepipeline/pipelines?region=us-east-2) to see the pipeline running.
 
-As it goes through the actions in the pipeline, it will perform static analysis via Hadolint, check for any secrets that have been commited to the source code repository using trufflehog, look for any vulnerabilities via Anchore Engine, and publish the container image to ECR.
+As it goes through the actions in the pipeline, it will perform static analysis of the Dockerfile via Hadolint and check for any secrets that have been commited to the source code repository using trufflehog
 
 # View the Source Files
 * Go to [AWS CodeCommit](https://us-east-2.console.aws.amazon.com/codesuite/codecommit/repositories?region=us-east-2) and review all of the source files in each of the repositories.
@@ -154,7 +120,7 @@ aws s3api list-buckets --query 'Buckets[?starts_with(Name, `container-devsecops-
 
 aws ecr delete-repository --repository-name container-devsecops-wksp-anchore --force
 
-aws cloudformation delete-stack --stack-name csoa-7-pipeline --region us-east-2
+aws cloudformation delete-stack --stack-name csoa-7-container-devsecops --region us-east-2
 ```
 
 You can verify the stacks have been terminated by going to the [CloudFormation Console](https://us-east-2.console.aws.amazon.com/cloudformation/home?region=us-east-2#/stacks) in the **us-east-2** region.  

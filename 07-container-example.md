@@ -93,7 +93,7 @@ CMD python ./index.py
 ```
 
 * Go back to [AWS CodePipeline](https://us-east-2.console.aws.amazon.com/codesuite/codepipeline/pipelines?region=us-east-2) to see the pipeline running.
-* You should receive an error in the **Secrets** CodeBuild action that looks something like this: 
+* The **DockerLint** action should now be successful, but you should be receiving an error in the **Secrets** CodeBuild action that looks something like this: 
 
 `Reason: AWS API Key`
 

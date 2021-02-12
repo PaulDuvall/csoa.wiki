@@ -20,11 +20,60 @@ aws cloudformation create-stack --stack-name csoa-7-container-devsecops --templa
 
 It takes about 2 minutes to launch the container security pipeline and related resources in your AWS account. 
 
-
 * Go to the [AWS CloudFormation console](https://us-east-2.console.aws.amazon.com/cloudformation/home) in the **us-east-2** region.
 * Once the CloudFormation stack is complete, go to [AWS CodePipeline](https://us-east-2.console.aws.amazon.com/codesuite/codepipeline/pipelines?region=us-east-2) and choose the `csoa-7-container-devsecops` pipeline.  
 * Next, go to [AWS CodeCommit](https://us-east-2.console.aws.amazon.com/codesuite/codecommit/repositories?region=us-east-2) and choose the `csoa-7-container-devsecops` repository.
-* Double click on the `Dockerfile` file and add the following code and commit the changes:
+* Create a new `Dockerfile` file and add the following code and commit the changes:
+```
+# ===== Flawed Dockerfile, do not use for running a Docker Container =====
+
+FROM continuumio/miniconda:latest
+RUN apt-get update \
+&& apt-get install -y \
+   gcc \
+   fortunes \
+   cowsay \
+&& pip install apache-airflow[crypto,postgres]
+CMD /usr/games/fortune | /usr/games/cowsay
+```
+
+* From the same [AWS CodeCommit](https://us-east-2.console.aws.amazon.com/codesuite/codecommit/repositories?region=us-east-2) repository, double click on the `secrets_config.json` file and add the following code snippet and commit the file to CodeCommit:
+
+```
+{
+    "Slack Token": "(xox[p|b|o|a]-[0-9]{12}-[0-9]{12}-[0-9]{12}-[a-z0-9]{32})",
+    "GitHub": "[g|G][i|I][t|T][h|H][u|U][b|B].*['|\"][0-9a-zA-Z]{35,40}['|\"]",
+    "Google Oauth": "(\"client_secret\":\"[a-zA-Z0-9-_]{24}\")",
+    "Generic Secret": "[s|S][e|E][c|C][r|R][e|E][t|T].*['|\"][0-9a-zA-Z]{32,45}['|\"]",
+    "Slack Webhook": "https://hooks.slack.com/services/T[a-zA-Z0-9_]{8}/B[a-zA-Z0-9_]{8}/[a-zA-Z0-9_]{24}",
+    "Google (GCP) Service-account": "\"type\": \"service_account\"",
+    "Password in URL": "[a-zA-Z]{3,10}://[^/\\s:@]{3,20}:[^/\\s:@]{3,20}@.{1,100}[\"'\\s]"
+}
+```
+
+* Go back to [AWS CodePipeline](https://us-east-2.console.aws.amazon.com/codesuite/codepipeline/pipelines?region=us-east-2) to see the pipeline running.
+* You should receive an error in CodeBuild that looks something like this: 
+
+```
+It should contain one of the keys 'ignored' or 'trustedRegistries'. For example:
+
+ignored:
+    - DL3000
+    - SC1099
+
+
+The key 'trustedRegistries' should contain the names of the allowed docker registries:
+
+allowedRegistries:
+    - docker.io
+    - my-company.com
+
+Error in $: expected record (:*:), encountered Null
+```
+
+* Go back to [AWS CodeCommit](https://us-east-2.console.aws.amazon.com/codesuite/codecommit/repositories?region=us-east-2) and choose the `csoa-7-container-devsecops` repository again.
+* Double click on the `Dockerfile` file and replace the contents of the file with the following code snippet and commit the changes:
+
 ```
 FROM python:latest
 
@@ -44,35 +93,6 @@ EXPOSE 5000
 USER root
 
 CMD python ./index.py
-```
-
-* Go back to [AWS CodePipeline](https://us-east-2.console.aws.amazon.com/codesuite/codepipeline/pipelines?region=us-east-2) to see the pipeline running.
-* You should receive an error in CodeBuild that looks something like this: 
-```
-It should contain one of the keys 'ignored' or 'trustedRegistries'. For example:
-
-ignored:
-    - DL3000
-    - SC1099
-
-
-The key 'trustedRegistries' should contain the names of the allowed docker registries:
-
-allowedRegistries:
-    - docker.io
-    - my-company.com
-
-Error in $: expected record (:*:), encountered Null
-```
-
-* Go back to [AWS CodeCommit](https://us-east-2.console.aws.amazon.com/codesuite/codecommit/repositories?region=us-east-2) and choose the `csoa-7-container-devsecops` repository again.
-* Open `hadolint.yml` and replace it with the following code snippet and commit the changes.
-```
-ignored: 
-  - DL3000 
-  - DL3025 
-  - DL3002
-  - DL3007
 ```
 
 Add the code snippet below to the `secrets_config.json` file and commit the file. 

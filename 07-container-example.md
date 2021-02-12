@@ -15,7 +15,7 @@ aws s3 sync ~/csoa-7/csoa/lesson7-deployment-arch s3://csoa-7-$(aws sts get-call
 Now, run the commands to launch the CloudFormation stack.
 
 ```
-aws cloudformation create-stack --stack-name csoa-7-pipeline --template-body file:///home/ec2-user/csoa-7/csoa/lesson7-deployment-arch/csoa-7-pipeline.yml --parameters ParameterKey=EmailAddress,ParameterValue=you@example.com ParameterKey=CodeCommitS3Bucket,ParameterValue=csoa-7-$(aws sts get-caller-identity --output text --query 'Account') ParameterKey=CodeCommitS3Key,ParameterValue=csoa-lesson7.zip --capabilities CAPABILITY_NAMED_IAM --disable-rollback --region us-east-1
+aws cloudformation create-stack --stack-name csoa-7-pipeline --template-body file:///home/ec2-user/csoa-7/csoa/lesson7-deployment-arch/csoa-7-pipeline.yml --parameters ParameterKey=EmailAddress,ParameterValue=you@example.com ParameterKey=CodeCommitS3Bucket,ParameterValue=csoa-7-$(aws sts get-caller-identity --output text --query 'Account') ParameterKey=CodeCommitS3Key,ParameterValue=csoa-lesson7.zip --capabilities CAPABILITY_NAMED_IAM --disable-rollback --region us-east-2
 ```
 
 It takes about 2 minutes to launch the container security pipeline and related resources in your AWS account. 
@@ -154,7 +154,7 @@ aws s3api list-buckets --query 'Buckets[?starts_with(Name, `container-devsecops-
 
 aws ecr delete-repository --repository-name container-devsecops-wksp-anchore --force
 
-aws cloudformation delete-stack --stack-name csoa-7-pipeline --region us-east-1
+aws cloudformation delete-stack --stack-name csoa-7-pipeline --region us-east-2
 ```
 
 You can verify the stacks have been terminated by going to the [CloudFormation Console](https://us-east-2.console.aws.amazon.com/cloudformation/home?region=us-east-2#/stacks) in the **us-east-2** region.  

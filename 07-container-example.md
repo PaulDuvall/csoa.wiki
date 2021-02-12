@@ -116,6 +116,8 @@ git clone https://git-codecommit.us-east-2.amazonaws.com/v1/repos/csoa-7-contain
 # Prompt to enter username and password
 ```
 
+Complete the remaining steps. 
+
 ```
 cd csoa-7-container-devsecops
 

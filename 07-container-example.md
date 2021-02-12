@@ -92,35 +92,14 @@ USER root
 CMD python ./index.py
 ```
 
-Add the code snippet below to the `secrets_config.json` file and commit the file. 
-
-```
-{
-    "Slack Token": "(xox[p|b|o|a]-[0-9]{12}-[0-9]{12}-[0-9]{12}-[a-z0-9]{32})",
-    "RSA private key": "-----BEGIN RSA PRIVATE KEY-----",
-    "SSH (OPENSSH) private key": "-----BEGIN OPENSSH PRIVATE KEY-----",
-    "SSH (DSA) private key": "-----BEGIN DSA PRIVATE KEY-----",
-    "SSH (EC) private key": "-----BEGIN EC PRIVATE KEY-----",
-    "PGP private key block": "-----BEGIN PGP PRIVATE KEY BLOCK-----",
-    "Facebook Oauth": "[f|F][a|A][c|C][e|E][b|B][o|O][o|O][k|K].*['|\"][0-9a-f]{32}['|\"]",
-    "Twitter Oauth": "[t|T][w|W][i|I][t|T][t|T][e|E][r|R].*['|\"][0-9a-zA-Z]{35,44}['|\"]",
-    "GitHub": "[g|G][i|I][t|T][h|H][u|U][b|B].*['|\"][0-9a-zA-Z]{35,40}['|\"]",
-    "Google Oauth": "(\"client_secret\":\"[a-zA-Z0-9-_]{24}\")",
-    "AWS API Key": "AKIA[0-9A-Z]{16}",
-    "Heroku API Key": "[h|H][e|E][r|R][o|O][k|K][u|U].*[0-9A-F]{8}-[0-9A-F]{4}-[0-9A-F]{4}-[0-9A-F]{4}-[0-9A-F]{12}",
-    "Generic Secret": "[s|S][e|E][c|C][r|R][e|E][t|T].*['|\"][0-9a-zA-Z]{32,45}['|\"]",
-    "Generic API Key": "[a|A][p|P][i|I][_]?[k|K][e|E][y|Y].*['|\"][0-9a-zA-Z]{32,45}['|\"]",
-    "Slack Webhook": "https://hooks.slack.com/services/T[a-zA-Z0-9_]{8}/B[a-zA-Z0-9_]{8}/[a-zA-Z0-9_]{24}",
-    "Google (GCP) Service-account": "\"type\": \"service_account\"",
-    "Twilio API Key": "SK[a-z0-9]{32}",
-    "Password in URL": "[a-zA-Z]{3,10}://[^/\\s:@]{3,20}:[^/\\s:@]{3,20}@.{1,100}[\"'\\s]"
-}
-```
-* Go back to [AWS CodePipeline](https://us-east-2.console.aws.amazon.com/codesuite/codepipeline/pipelines?region=us-east-2) and choose the `csoa-7-container-devsecops` pipeline and click the **Release Change** button. It will fail the `StaticAnalysis-Secrets` stage.
-* Go back to [AWS CodeCommit](https://us-east-2.console.aws.amazon.com/codesuite/codecommit/repositories?region=us-east-2) but choose the `csoa-7-container-devsecops` repository. Edit the `index.py` and remove the `access key` line and commit the changes. 
 * Go back to [AWS CodePipeline](https://us-east-2.console.aws.amazon.com/codesuite/codepipeline/pipelines?region=us-east-2) to see the pipeline running.
+* You should receive an error in CodeBuild that looks something like this: 
 
-As it goes through the actions in the pipeline, it will perform static analysis of the Dockerfile via Hadolint and check for any secrets that have been commited to the source code repository using trufflehog
+`Reason: AWS API Key`
+
+* From the same [AWS CodeCommit](https://us-east-2.console.aws.amazon.com/codesuite/codecommit/repositories/csoa-7-container-devsecops/browse?region=us-east-2) repository, double click on the `index.py` file and remove the line that starts with `access_key` and commit the file to CodeCommit.
+
+As it goes through the actions in the [pipeline](https://us-east-2.console.aws.amazon.com/codesuite/codepipeline/pipelines?region=us-east-2), it will perform static analysis of the Dockerfile via Hadolint and check for any secrets that have been commited to the source code repository using trufflehog
 
 # View the Source Files
 * Go to [AWS CodeCommit](https://us-east-2.console.aws.amazon.com/codesuite/codecommit/repositories?region=us-east-2) and review all of the source files in each of the repositories.
@@ -131,11 +110,8 @@ As it goes through the actions in the pipeline, it will perform static analysis 
 
 ```
 aws s3api list-buckets --query 'Buckets[?starts_with(Name, `csoa-`) == `true`].[Name]' --output text | xargs -I {} aws s3 rb s3://{} --force
-aws s3api list-buckets --query 'Buckets[?starts_with(Name, `container-devsecops-wksp`) == `true`].[Name]' --output text | xargs -I {} aws s3 rb s3://{} --force
 
 # Wait until the S3 buckets have been terminated
-
-aws ecr delete-repository --repository-name container-devsecops-wksp-anchore --force
 
 aws cloudformation delete-stack --stack-name csoa-7-container-devsecops --region us-east-2
 ```

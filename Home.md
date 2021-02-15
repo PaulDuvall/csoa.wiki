@@ -11,7 +11,7 @@ Category | Services | Example
 **Lesson 4: Infrastructure Protection** | AWS Shield, AWS WAF, AWS Firewall Manager, Amazon VPC | [Amazon VPC QuickStart](./04-infrastructure-protection-demo)
 **Lesson 5: Data Protection** | Amazon Macie, AWS KMS, AWS CloudHSM, AWS Certificate Manager, AWS Secrets Manager | [Amazon Macie](./05-data-protection-demo)
 **Lesson 6: Compliance** | AWS Artifact, AWS Audit Manager | [Running AWS Audit Manager](./06-compliance-demo)
-**Lesson 7: Container Security** | Hadolint, Anchore Engine | [Container DevSecOps with AWS CodePipeline using Hadolint and Anchore Engine](./07-container-demo)
+**Lesson 7: Container Security** | Hadolint, Trufflehog | [Container DevSecOps with AWS CodePipeline using Hadolint and Trufflehog](./07-container-demo)
 
 # Additional Resources
 

@@ -118,7 +118,7 @@ git clone https://git-codecommit.us-east-2.amazonaws.com/v1/repos/csoa-7-contain
 # Prompt to enter username and password
 ```
 
-Complete the remaining steps. 
+Complete the next set of steps. 
 
 ```
 cd csoa-7-container-devsecops
@@ -127,6 +127,11 @@ git config --global user.name "NAME"
 git config --global user.email your@email.com
 git commit --amend --reset-author
 
+```
+
+Complete the remaining steps. 
+
+```
 git filter-branch --force --index-filter \
   "git rm --cached --ignore-unmatch index.py" \
   --prune-empty --tag-name-filter cat -- --all

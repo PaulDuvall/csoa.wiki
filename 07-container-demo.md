@@ -1,5 +1,7 @@
 # Deploying Container Security Checks in a Pipeline
 
+From your [AWS CloudShell Environment](https://us-east-2.console.aws.amazon.com/cloudshell/home?region=us-east-2#) in the **us-east-2** region, run the following commands: 
+
 ```
 aws s3api list-buckets --query 'Buckets[?starts_with(Name, `csoa-7-`) == `true`].[Name]' --output text | xargs -I {} aws s3 rb s3://{} --force
 sudo rm -rf ~/csoa-7
